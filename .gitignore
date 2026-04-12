@@ -1,0 +1,7 @@
+git rm -r --cached .
+
+git add .
+resources/raw_data/init_normal_data.pkl
+resources/raw_data/init_tumor_data.pkl
+resources/preprocessed_data/
+resources/

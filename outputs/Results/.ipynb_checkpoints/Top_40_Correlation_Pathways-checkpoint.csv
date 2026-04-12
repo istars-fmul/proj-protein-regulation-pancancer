@@ -1,0 +1,401 @@
+pathway,Cancer,Rank,Median_PAL
+Nitrogen metabolism,BRCA,1,933.9936523868332
+Lysine biosynthesis,BRCA,2,926.8628758537978
+Vascular smooth muscle contraction,BRCA,3,926.203283417519
+Proximal tubule bicarbonate reclamation,BRCA,4,920.031407236002
+D glutamine and d glutamate metabolism,BRCA,5,920.031407236002
+Thiamine metabolism,BRCA,6,917.9160676512
+Biotin metabolism,BRCA,7,915.6261362095504
+Valine leucine and isoleucine biosynthesis,BRCA,8,914.5657397364045
+Vitamin b6 metabolism,BRCA,9,914.46069548766
+Riboflavin metabolism,BRCA,10,914.175538262838
+Lysine degradation,BRCA,11,913.0733469479458
+Mineral absorption,BRCA,12,909.7271338704148
+Pantothenate and coa biosynthesis,BRCA,13,906.50403833798
+Systemic lupus erythematosus,BRCA,14,906.3264447444328
+Fatty acid elongation,BRCA,15,905.8440004897824
+Sulfur relay system,BRCA,16,902.8345692508605
+Base excision repair,BRCA,17,902.5331687167584
+Endocytosis,BRCA,18,902.3108878997746
+Arrhythmogenic right ventricular cardiomyopathy arvc,BRCA,19,899.3503334923629
+Signaling pathways regulating pluripotency of stem cells,BRCA,20,899.0970036996704
+Regulation of autophagy,BRCA,21,882.9667469871524
+Snare interactions in vesicular transport,BRCA,22,882.8676067120716
+Propanoate metabolism,BRCA,23,878.5555888916905
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,BRCA,24,878.2729531767877
+Type ii diabetes mellitus,BRCA,25,876.3108043911476
+Protein export,BRCA,26,869.8192232304469
+Lipoic acid metabolism,BRCA,27,866.0503026870275
+Pyruvate metabolism,BRCA,28,865.42906024501
+Terpenoid backbone biosynthesis,BRCA,29,865.2255395615745
+Steroid biosynthesis,BRCA,30,864.0270313763926
+Pertussis,BRCA,31,862.8421852919447
+Mismatch repair,BRCA,32,861.1890543299376
+Ubiquinone and other terpenoid quinone biosynthesis,BRCA,33,861.024400703444
+Citrate cycle tca cycle,BRCA,34,857.9961069625173
+Dna replication,BRCA,35,854.8781440159463
+Cytosolic dna sensing,BRCA,36,853.6133627667537
+Amino sugar and nucleotide sugar metabolism,BRCA,37,853.4158290918045
+Inositol phosphate metabolism,BRCA,38,848.5192714669887
+Hepatitis c,BRCA,39,845.8302017695104
+Valine leucine and isoleucine degradation,BRCA,40,842.9873451998196
+Valine leucine and isoleucine biosynthesis,CCRCC,1,923.394002030154
+Nitrogen metabolism,CCRCC,2,915.3122021250232
+Type ii diabetes mellitus,CCRCC,3,915.0525169794064
+Fatty acid elongation,CCRCC,4,913.5628239154356
+Bile secretion,CCRCC,5,908.1534780978892
+Systemic lupus erythematosus,CCRCC,6,901.7913469162314
+Sulfur relay system,CCRCC,7,900.2198815898771
+Lysine degradation,CCRCC,8,899.7822199806418
+Proximal tubule bicarbonate reclamation,CCRCC,9,898.9788046749399
+D glutamine and d glutamate metabolism,CCRCC,10,898.9788046749399
+Riboflavin metabolism,CCRCC,11,897.052138699825
+Thiamine metabolism,CCRCC,12,896.1793184397644
+Endocytosis,CCRCC,13,896.0525146740322
+D arginine and d ornithine metabolism,CCRCC,14,895.7349749701918
+Lysine biosynthesis,CCRCC,15,895.0401989627469
+Ubiquinone and other terpenoid quinone biosynthesis,CCRCC,16,884.5900389924506
+Citrate cycle tca cycle,CCRCC,17,873.6399388096576
+Mineral absorption,CCRCC,18,869.2667069478558
+Regulation of autophagy,CCRCC,19,866.18787443805
+Lipoic acid metabolism,CCRCC,20,861.484036458741
+Non homologous end joining,CCRCC,21,860.3060448522216
+Biotin metabolism,CCRCC,22,858.7599688898538
+Fructose and mannose metabolism,CCRCC,23,851.0651063385594
+Valine leucine and isoleucine degradation,CCRCC,24,849.8380718260134
+Glyoxylate and dicarboxylate metabolism,CCRCC,25,847.4813656828512
+Amino sugar and nucleotide sugar metabolism,CCRCC,26,847.1838380799202
+Terpenoid backbone biosynthesis,CCRCC,27,837.5046177939103
+Pyruvate metabolism,CCRCC,28,836.383319015164
+Propanoate metabolism,CCRCC,29,826.8400711956
+Glycolysis gluconeogenesis,CCRCC,30,826.8042268047633
+Protein export,CCRCC,31,823.1532248113508
+Glycine serine and threonine metabolism,CCRCC,32,823.0049327676054
+Cytosolic dna sensing,CCRCC,33,820.9443664227667
+Hepatitis c,CCRCC,34,819.0849950190726
+African trypanosomiasis,CCRCC,35,818.1527518322664
+Synthesis and degradation of ketone bodies,CCRCC,36,817.8891541933136
+Pentose phosphate,CCRCC,37,815.9486942429153
+Sulfur metabolism,CCRCC,38,815.3359381516623
+Porphyrin and chlorophyll metabolism,CCRCC,39,815.1328737375107
+Peroxisome,CCRCC,40,813.1863815451879
+Vascular smooth muscle contraction,COAD,1,898.1154626675299
+Sulfur relay system,COAD,2,890.6051979887204
+Riboflavin metabolism,COAD,3,889.9976829596716
+Systemic lupus erythematosus,COAD,4,884.030020864048
+Lysine biosynthesis,COAD,5,880.924476189233
+Valine leucine and isoleucine biosynthesis,COAD,6,875.7749964051711
+Type ii diabetes mellitus,COAD,7,864.4128624201047
+Fatty acid elongation,COAD,8,862.8236402702751
+Thiamine metabolism,COAD,9,845.7718930508472
+Mineral absorption,COAD,10,844.4307172203227
+Biotin metabolism,COAD,11,841.7417212303042
+Fatty acid biosynthesis,COAD,12,841.4794565511247
+Citrate cycle tca cycle,COAD,13,825.0357720981832
+Amino sugar and nucleotide sugar metabolism,COAD,14,822.7275963656214
+Ubiquinone and other terpenoid quinone biosynthesis,COAD,15,820.9374915413886
+Propanoate metabolism,COAD,16,809.8223026856681
+Lysine degradation,COAD,17,808.6496372138097
+Valine leucine and isoleucine degradation,COAD,18,796.5236882752686
+Pyruvate metabolism,COAD,19,795.1217800481736
+Steroid biosynthesis,COAD,20,794.8585648480135
+Terpenoid backbone biosynthesis,COAD,21,789.8721518115717
+Sulfur metabolism,COAD,22,783.9175841434935
+Bladder cancer,COAD,23,781.5405983216991
+African trypanosomiasis,COAD,24,779.4794787637366
+Fructose and mannose metabolism,COAD,25,775.1080395850126
+Endocytosis,COAD,26,774.338393022569
+Protein export,COAD,27,773.151696510522
+Snare interactions in vesicular transport,COAD,28,771.127268393627
+Huntington s disease,COAD,29,769.3673392425898
+Proteasome,COAD,30,764.1503949536796
+Epithelial cell signaling in helicobacter pylori infection,COAD,31,758.8386867030224
+Thyroid cancer,COAD,32,753.9357107625788
+Dna replication,COAD,33,751.4521617348404
+Shigellosis,COAD,34,751.3991736500891
+Porphyrin and chlorophyll metabolism,COAD,35,750.9317746234982
+Spliceosome,COAD,36,750.8531266105347
+Cell adhesion molecules cams,COAD,37,747.6587289433062
+Glycolysis gluconeogenesis,COAD,38,743.1726906982859
+Pentose phosphate,COAD,39,738.9230432965167
+Butirosin and neomycin biosynthesis,COAD,40,726.1669725286333
+D arginine and d ornithine metabolism,GBM,1,938.951704907956
+Nitrogen metabolism,GBM,2,919.99448200616
+Valine leucine and isoleucine biosynthesis,GBM,3,918.5489556444486
+Legionellosis,GBM,4,908.8821020815548
+Lysine biosynthesis,GBM,5,908.3493613765462
+Systemic lupus erythematosus,GBM,6,908.2823425303104
+African trypanosomiasis,GBM,7,906.5172371708632
+Signaling pathways regulating pluripotency of stem cells,GBM,8,905.1608060465576
+Fatty acid elongation,GBM,9,904.5421005147996
+Huntington s disease,GBM,10,904.297780341322
+Thiamine metabolism,GBM,11,904.207808501024
+Lysine degradation,GBM,12,901.4119073748697
+D glutamine and d glutamate metabolism,GBM,13,901.0692990781693
+Proximal tubule bicarbonate reclamation,GBM,14,901.0692990781693
+Alzheimer s disease,GBM,15,896.7163676857839
+Vascular smooth muscle contraction,GBM,16,895.0195478776928
+Sulfur relay system,GBM,17,894.9015262564666
+Riboflavin metabolism,GBM,18,892.0051748393957
+Pertussis,GBM,19,891.423944048005
+Basal cell carcinoma,GBM,20,891.1157828620939
+Fatty acid biosynthesis,GBM,21,888.5496656696738
+Ppar signaling,GBM,22,884.0028362875175
+Regulation of autophagy,GBM,23,882.8035515717925
+Biotin metabolism,GBM,24,879.5193403185822
+Mineral absorption,GBM,25,869.7905031829291
+Propanoate metabolism,GBM,26,864.6712026249658
+Snare interactions in vesicular transport,GBM,27,858.0533608216942
+Lipoic acid metabolism,GBM,28,855.8112559417589
+Alanine aspartate and glutamate metabolism,GBM,29,854.3799887148017
+Dna replication,GBM,30,854.1564120802034
+Inositol phosphate metabolism,GBM,31,854.10757923563
+Endocytosis,GBM,32,847.7504936203404
+Toxoplasmosis,GBM,33,846.2293436901531
+Amino sugar and nucleotide sugar metabolism,GBM,34,844.6377469938593
+Fructose and mannose metabolism,GBM,35,844.0647064311709
+Valine leucine and isoleucine degradation,GBM,36,843.6486261198903
+Terpenoid backbone biosynthesis,GBM,37,841.6053973101574
+Ubiquinone and other terpenoid quinone biosynthesis,GBM,38,839.5873233356509
+Fatty acid degradation,GBM,39,836.0461184504557
+Base excision repair,GBM,40,828.5251117575506
+Signaling pathways regulating pluripotency of stem cells,HNSCC,1,948.8657621280648
+Type ii diabetes mellitus,HNSCC,2,941.6347605523524
+Riboflavin metabolism,HNSCC,3,928.0665489283948
+Valine leucine and isoleucine biosynthesis,HNSCC,4,926.542533270318
+Thiamine metabolism,HNSCC,5,925.8202024283968
+Sulfur relay system,HNSCC,6,922.5345067450346
+Vascular smooth muscle contraction,HNSCC,7,917.168706401333
+Fatty acid biosynthesis,HNSCC,8,916.8694082734124
+Biotin metabolism,HNSCC,9,916.2320138688506
+Nitrogen metabolism,HNSCC,10,914.6955793764164
+Fatty acid elongation,HNSCC,11,910.6199550584444
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,HNSCC,12,909.9160400740255
+Vitamin b6 metabolism,HNSCC,13,909.286467687858
+Lysine degradation,HNSCC,14,904.1895780281246
+Mineral absorption,HNSCC,15,900.5640167493378
+Systemic lupus erythematosus,HNSCC,16,895.6486445220693
+Lysine biosynthesis,HNSCC,17,887.3450209697371
+Fructose and mannose metabolism,HNSCC,18,887.2032382403299
+Propanoate metabolism,HNSCC,19,877.9949564607023
+Mismatch repair,HNSCC,20,875.253938598029
+Ubiquinone and other terpenoid quinone biosynthesis,HNSCC,21,870.4126488193717
+Citrate cycle tca cycle,HNSCC,22,867.1478044690849
+Dna replication,HNSCC,23,867.1153714821577
+Lipoic acid metabolism,HNSCC,24,861.9764747846555
+Cytosolic dna sensing,HNSCC,25,861.9412702559758
+Endocytosis,HNSCC,26,860.996138905341
+Amino sugar and nucleotide sugar metabolism,HNSCC,27,859.8364494780382
+Cardiac muscle contraction,HNSCC,28,857.9141095095348
+Base excision repair,HNSCC,29,856.6999431709635
+Small cell lung cancer,HNSCC,30,852.4710610137276
+Valine leucine and isoleucine degradation,HNSCC,31,845.6449333469685
+Pantothenate and coa biosynthesis,HNSCC,32,837.5604673694255
+Pentose phosphate,HNSCC,33,836.5730596943282
+Non homologous end joining,HNSCC,34,834.7805101066747
+Ecm receptor interaction,HNSCC,35,833.3087621502266
+Hepatitis c,HNSCC,36,833.2941424966602
+Bladder cancer,HNSCC,37,831.6478745319168
+Steroid biosynthesis,HNSCC,38,828.1673407523142
+Spliceosome,HNSCC,39,827.8399547920602
+Terpenoid backbone biosynthesis,HNSCC,40,827.6893747479041
+Signaling pathways regulating pluripotency of stem cells,LSCC,1,948.5610354257952
+Lysine biosynthesis,LSCC,2,932.0852444886676
+Nitrogen metabolism,LSCC,3,930.4544468230793
+Riboflavin metabolism,LSCC,4,929.6715937485592
+Vascular smooth muscle contraction,LSCC,5,928.9812634021872
+Mineral absorption,LSCC,6,925.9201125421904
+Valine leucine and isoleucine biosynthesis,LSCC,7,925.8766866668832
+Proximal tubule bicarbonate reclamation,LSCC,8,925.3283734785108
+D glutamine and d glutamate metabolism,LSCC,9,925.3283734785108
+Fatty acid elongation,LSCC,10,924.3575671766508
+Lysine degradation,LSCC,11,922.8361730051035
+Thiamine metabolism,LSCC,12,922.8106320930508
+Sulfur relay system,LSCC,13,918.1930296555452
+Pantothenate and coa biosynthesis,LSCC,14,916.7980560984108
+Vitamin b6 metabolism,LSCC,15,916.7566857496892
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,LSCC,16,915.902061059644
+Type ii diabetes mellitus,LSCC,17,912.3193041349074
+Systemic lupus erythematosus,LSCC,18,912.1604097676692
+Fatty acid biosynthesis,LSCC,19,905.8121561402844
+Snare interactions in vesicular transport,LSCC,20,899.9850956046007
+Arrhythmogenic right ventricular cardiomyopathy arvc,LSCC,21,899.8454032416712
+Endocytosis,LSCC,22,899.5088354563327
+Dna replication,LSCC,23,899.3797465589388
+Biotin metabolism,LSCC,24,899.1395105701747
+Ubiquinone and other terpenoid quinone biosynthesis,LSCC,25,894.9335497169109
+Base excision repair,LSCC,26,893.2519638785764
+Lipoic acid metabolism,LSCC,27,885.0546950163324
+Regulation of autophagy,LSCC,28,881.4777434009898
+Mismatch repair,LSCC,29,881.0731626033701
+Citrate cycle tca cycle,LSCC,30,876.3105525381503
+Nucleotide excision repair,LSCC,31,874.0030242379227
+Terpenoid backbone biosynthesis,LSCC,32,873.5341859008713
+Propanoate metabolism,LSCC,33,870.7051585356467
+Homologous recombination,LSCC,34,869.313022007917
+Fructose and mannose metabolism,LSCC,35,859.2410361759471
+Amino sugar and nucleotide sugar metabolism,LSCC,36,858.9345299978492
+Ecm receptor interaction,LSCC,37,856.4952443172956
+Spliceosome,LSCC,38,854.1740934337058
+Pyruvate metabolism,LSCC,39,850.8965087400908
+Porphyrin and chlorophyll metabolism,LSCC,40,845.6013652249387
+Riboflavin metabolism,LUAD,1,929.3648440277398
+Phenylalanine tyrosine and tryptophan biosynthesis,LUAD,2,927.8404911110216
+Valine leucine and isoleucine biosynthesis,LUAD,3,920.7370388352213
+Nitrogen metabolism,LUAD,4,918.1008456000064
+Vascular smooth muscle contraction,LUAD,5,912.87877959274
+Thiamine metabolism,LUAD,6,912.5064942843406
+Lysine biosynthesis,LUAD,7,912.270908589472
+Sulfur relay system,LUAD,8,911.3524270321844
+Proximal tubule bicarbonate reclamation,LUAD,9,910.2397040280408
+D glutamine and d glutamate metabolism,LUAD,10,910.2397040280408
+Mineral absorption,LUAD,11,910.1182541296472
+Pantothenate and coa biosynthesis,LUAD,12,900.3477118338502
+Fatty acid elongation,LUAD,13,900.2634073443053
+Systemic lupus erythematosus,LUAD,14,896.8754138587096
+Endocytosis,LUAD,15,896.8016757862923
+Biotin metabolism,LUAD,16,895.0663850923976
+Legionellosis,LUAD,17,893.1551485804029
+Fatty acid biosynthesis,LUAD,18,892.7973616406683
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,LUAD,19,891.7732850949445
+Autoimmune thyroid disease,LUAD,20,890.5260937498509
+Graft versus host disease,LUAD,21,890.5260937498509
+Regulation of autophagy,LUAD,22,881.0873104000553
+Signaling pathways regulating pluripotency of stem cells,LUAD,23,878.3278440805352
+Base excision repair,LUAD,24,873.856869571903
+Biosynthesis of unsaturated fatty acids,LUAD,25,871.5294319009658
+Terpenoid backbone biosynthesis,LUAD,26,866.4213868038435
+Ubiquinone and other terpenoid quinone biosynthesis,LUAD,27,865.7240983849861
+Arrhythmogenic right ventricular cardiomyopathy arvc,LUAD,28,865.4487205884342
+Propanoate metabolism,LUAD,29,862.6005641759323
+Pertussis,LUAD,30,861.5046393365867
+Citrate cycle tca cycle,LUAD,31,861.1710938471286
+Lipoic acid metabolism,LUAD,32,860.6548396641559
+Fructose and mannose metabolism,LUAD,33,856.5406324768777
+Dna replication,LUAD,34,856.5319508752582
+Amino sugar and nucleotide sugar metabolism,LUAD,35,849.62422765235
+Lysine degradation,LUAD,36,849.5902460836119
+Pentose phosphate,LUAD,37,842.2013866791806
+Cysteine and methionine metabolism,LUAD,38,832.4939209040938
+Mismatch repair,LUAD,39,831.8711391839864
+Porphyrin and chlorophyll metabolism,LUAD,40,831.3355146408074
+Valine leucine and isoleucine biosynthesis,OV,1,945.5490718492506
+Nitrogen metabolism,OV,2,942.4804644732102
+D glutamine and d glutamate metabolism,OV,3,941.928006227722
+Proximal tubule bicarbonate reclamation,OV,4,941.928006227722
+Riboflavin metabolism,OV,5,939.6550300015368
+Pantothenate and coa biosynthesis,OV,6,934.4061082200913
+Thiamine metabolism,OV,7,930.7459549761622
+Sulfur relay system,OV,8,929.3581350839128
+Mineral absorption,OV,9,925.933775123736
+Fatty acid biosynthesis,OV,10,925.5020021451032
+Signaling pathways regulating pluripotency of stem cells,OV,11,923.755271047008
+Lysine biosynthesis,OV,12,923.6918631121014
+Ubiquinone and other terpenoid quinone biosynthesis,OV,13,920.8389227719872
+Type ii diabetes mellitus,OV,14,906.1862657713046
+Biotin metabolism,OV,15,903.0248994686382
+Citrate cycle tca cycle,OV,16,898.2228260500424
+Propanoate metabolism,OV,17,897.2887417181208
+Pyruvate metabolism,OV,18,888.8135511050478
+Mismatch repair,OV,19,887.0219773304445
+Dna replication,OV,20,879.1152254477165
+Endocytosis,OV,21,875.4179869511447
+Lysine degradation,OV,22,873.6334054715147
+Amino sugar and nucleotide sugar metabolism,OV,23,873.3461216959098
+Fructose and mannose metabolism,OV,24,872.1980021895341
+Protein export,OV,25,870.9588529122849
+Cytosolic dna sensing,OV,26,868.7458045036673
+Porphyrin and chlorophyll metabolism,OV,27,857.694100387462
+Terpenoid backbone biosynthesis,OV,28,847.0811519738425
+Cell adhesion molecules cams,OV,29,845.973823913955
+Shigellosis,OV,30,845.0177549172361
+Hepatitis c,OV,31,843.4276900374265
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,OV,32,840.5058238527178
+Valine leucine and isoleucine degradation,OV,33,838.0279910021322
+Sulfur metabolism,OV,34,836.342449126335
+African trypanosomiasis,OV,35,832.4918424541081
+Glycolysis gluconeogenesis,OV,36,832.2621534944517
+Huntington s disease,OV,37,825.3062111174686
+Basal transcription factors,OV,38,822.6466195911408
+Small cell lung cancer,OV,39,818.0596336670928
+Systemic lupus erythematosus,OV,40,817.2803815267132
+Mineral absorption,PDAC,1,911.4104787734576
+Valine leucine and isoleucine biosynthesis,PDAC,2,907.665519305966
+Vascular smooth muscle contraction,PDAC,3,904.8666369386034
+Fatty acid biosynthesis,PDAC,4,904.7657649777464
+Riboflavin metabolism,PDAC,5,899.0033839605378
+Thiamine metabolism,PDAC,6,892.9343538250064
+Endocytosis,PDAC,7,888.9215044884944
+Fatty acid elongation,PDAC,8,884.2137113969784
+Sulfur relay system,PDAC,9,881.533316282659
+Nitrogen metabolism,PDAC,10,881.1966404848913
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,PDAC,11,879.8575031544623
+Systemic lupus erythematosus,PDAC,12,878.4018314951138
+Basal cell carcinoma,PDAC,13,878.2318846953931
+Non homologous end joining,PDAC,14,873.9424328851422
+Biotin metabolism,PDAC,15,865.4334725446203
+Citrate cycle tca cycle,PDAC,16,863.7994542228904
+Propanoate metabolism,PDAC,17,861.2996255191247
+Protein export,PDAC,18,858.0068004973293
+Fructose and mannose metabolism,PDAC,19,850.2144022514409
+Ubiquinone and other terpenoid quinone biosynthesis,PDAC,20,848.8922408696883
+D glutamine and d glutamate metabolism,PDAC,21,847.401783058529
+Proximal tubule bicarbonate reclamation,PDAC,22,847.401783058529
+Type ii diabetes mellitus,PDAC,23,845.7904031884677
+Terpenoid backbone biosynthesis,PDAC,24,844.1780193939741
+Pertussis,PDAC,25,837.7387119679989
+Amino sugar and nucleotide sugar metabolism,PDAC,26,836.244963928804
+Lysine degradation,PDAC,27,835.434656292732
+Lipoic acid metabolism,PDAC,28,835.3225696888691
+Pentose phosphate,PDAC,29,826.9138649474755
+Valine leucine and isoleucine degradation,PDAC,30,825.6475880398648
+Cell adhesion molecules cams,PDAC,31,819.8602613271444
+Dna replication,PDAC,32,818.131371201118
+Shigellosis,PDAC,33,817.8997554172219
+Mismatch repair,PDAC,34,815.4940811580716
+Spliceosome,PDAC,35,811.4944144130485
+Folate biosynthesis,PDAC,36,810.8971830798093
+African trypanosomiasis,PDAC,37,808.0648153371575
+Sulfur metabolism,PDAC,38,805.495002514297
+Hepatitis c,PDAC,39,804.0352605489649
+One carbon pool by folate,PDAC,40,802.175520707773
+Nitrogen metabolism,UCEC,1,933.954760515807
+Vascular smooth muscle contraction,UCEC,2,926.101116562204
+Riboflavin metabolism,UCEC,3,925.4573563516244
+Valine leucine and isoleucine biosynthesis,UCEC,4,925.350542652943
+African trypanosomiasis,UCEC,5,922.4514284433736
+Fatty acid elongation,UCEC,6,916.8952023986805
+Sulfur relay system,UCEC,7,916.1656629140956
+Biotin metabolism,UCEC,8,915.8310850985852
+Lysine degradation,UCEC,9,915.1615822203414
+Thiamine metabolism,UCEC,10,912.7488729641484
+Pantothenate and coa biosynthesis,UCEC,11,911.5626114560962
+Arrhythmogenic right ventricular cardiomyopathy arvc,UCEC,12,907.602696211737
+Systemic lupus erythematosus,UCEC,13,906.130327439366
+Lysine biosynthesis,UCEC,14,905.9588626657024
+Type ii diabetes mellitus,UCEC,15,903.082073847837
+Endocytosis,UCEC,16,896.4311012457888
+Mineral absorption,UCEC,17,895.848594148215
+Regulation of autophagy,UCEC,18,887.2745403336293
+Vitamin b6 metabolism,UCEC,19,886.0583533394031
+Ubiquinone and other terpenoid quinone biosynthesis,UCEC,20,881.0360172690717
+Dna replication,UCEC,21,868.5923550061937
+Citrate cycle tca cycle,UCEC,22,868.2985596531003
+Terpenoid backbone biosynthesis,UCEC,23,867.3019056767411
+Lipoic acid metabolism,UCEC,24,867.139926344087
+Fructose and mannose metabolism,UCEC,25,864.4051190909854
+Amino sugar and nucleotide sugar metabolism,UCEC,26,857.2637579553625
+Valine leucine and isoleucine degradation,UCEC,27,842.4372670248637
+Spliceosome,UCEC,28,840.6768989861873
+Mismatch repair,UCEC,29,837.6654037275506
+Propanoate metabolism,UCEC,30,836.9928832604483
+Cysteine and methionine metabolism,UCEC,31,834.7714719537881
+Cell adhesion molecules cams,UCEC,32,834.6701456875845
+Pentose phosphate,UCEC,33,831.268094412729
+Sulfur metabolism,UCEC,34,825.8757144945063
+Small cell lung cancer,UCEC,35,824.1405074127625
+Base excision repair,UCEC,36,822.6157911437001
+Hepatitis c,UCEC,37,821.039895747159
+Non homologous end joining,UCEC,38,818.2073438985906
+Hepatitis b,UCEC,39,815.399464226142
+Toxoplasmosis,UCEC,40,810.2740777361262
