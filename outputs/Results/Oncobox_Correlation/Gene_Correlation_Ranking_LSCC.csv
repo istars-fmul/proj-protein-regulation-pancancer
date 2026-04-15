@@ -305,7 +305,6 @@ ADAM9,0.8794254306896944,Not found in KEGG
 CLC,0.8793314762337928,Not found in KEGG
 BRF2,0.879234457495455,Not found in KEGG
 FRMD6,0.8790343413725076,Hippo signaling pathway
-RTL1,0.878940457358398,Not found in KEGG
 EPSTI1,0.8788820830828894,Not found in KEGG
 PLS1,0.8787060973889855,Not found in KEGG
 BCAR3,0.878573029479436,Not found in KEGG
@@ -873,7 +872,6 @@ CSE1L,0.823813453194607,Salmonella infection
 CEP97,0.8236900923120574,Not found in KEGG
 TTC39B,0.8234840544192343,Not found in KEGG
 DACH1,0.8234072265556505,Not found in KEGG
-H2BW1,0.8233610679354985,Alcoholism; Neutrophil extracellular trap formation; Systemic lupus erythematosus; Viral carcinogenesis
 NCEH1,0.8233563943058458,Bile secretion; Cholesterol metabolism; Cortisol synthesis and secretion; Cushing syndrome
 FLNB,0.822947843696188,Focal adhesion; Mapk signaling pathway; Proteoglycans in cancer; Salmonella infection
 PADI1,0.8227865112403071,Not found in KEGG
@@ -11452,7 +11450,6 @@ SCNN1A,0.09442855096284727,Aldosterone-regulated sodium reabsorption; Taste tran
 ARL5A,0.0943432345342799,Not found in KEGG
 ARMC2,0.09423872195171423,Not found in KEGG
 RFNG,0.09403383144787902,Human papillomavirus infection; Notch signaling pathway; Other types of o-glycan biosynthesis
-MYH6,0.09390551063906945,Adrenergic signaling in cardiomyocytes; Cardiac muscle contraction; Dilated cardiomyopathy; Hypertrophic cardiomyopathy; Thyroid hormone signaling pathway; Viral myocarditis; Cgmp-pkg signaling pathway
 MT-ND5,0.09349321334457243,Not found in KEGG
 PPP1R7,0.09329479954700383,Not found in KEGG
 NOD1,0.09304715440646928,Epithelial cell signaling in helicobacter pylori infection; Nod-like receptor signaling pathway; Pertussis; Salmonella infection; Shigellosis
@@ -11504,7 +11501,6 @@ PCNX3,0.08628629587424691,Not found in KEGG
 MAPK1IP1L,0.08624212335822998,Not found in KEGG
 PNPLA7,0.08612046451096575,Glycerophospholipid metabolism
 RAB11FIP4,0.08581166833346744,Endocytosis
-APCS,0.08562884858284837,Not found in KEGG
 C19orf53,0.08556647091968585,Not found in KEGG
 NRAP,0.0855392101958224,Not found in KEGG
 ZSCAN25,0.08532358498529419,Not found in KEGG
@@ -11755,7 +11751,6 @@ AJM1,0.0556605804510031,Not found in KEGG
 TMEM212,0.055640396914700026,Not found in KEGG
 UXT,0.05552589188101842,Not found in KEGG
 SELE,0.05551356670440266,Age-rage signaling pathway in diabetic complications; African trypanosomiasis; Cell adhesion molecules; Fluid shear stress and atherosclerosis; Lipid and atherosclerosis; Malaria; Tnf signaling pathway
-LECT2,0.05547661551255983,Not found in KEGG
 PSMA3,0.055311111677082594,Alzheimer disease; Amyotrophic lateral sclerosis; Huntington disease; Parkinson disease; Pathways of neurodegeneration; Prion disease; Proteasome; Spinocerebellar ataxia
 RAB11A,0.05516650701242447,Endocrine and other factor-regulated calcium reabsorption; Endocytosis; Influenza a; Pancreatic secretion; Vasopressin-regulated water reabsorption
 FLG2,0.05506174369138525,Not found in KEGG
@@ -11972,7 +11967,6 @@ FZD10,0.019315671795575348,Alzheimer disease; Basal cell carcinoma; Breast cance
 TNR,0.019276925532377132,Ecm-receptor interaction; Focal adhesion; Human papillomavirus infection; Micrornas in cancer; Pi3k-akt signaling pathway
 ATXN2,0.01895884816929997,Amyotrophic lateral sclerosis; Pathways of neurodegeneration; Spinocerebellar ataxia
 ANAPC13,0.018836958694180745,Cell cycle; Oocyte meiosis; Progesterone-mediated oocyte maturation; Ubiquitin mediated proteolysis
-SEMG2,0.018633379065850924,Not found in KEGG
 ERMAP,0.018459337674836502,Not found in KEGG
 IKBKG,0.018372294685204578,Acute myeloid leukemia; Adipocytokine signaling pathway; Apoptosis; B cell receptor signaling pathway; C-type lectin receptor signaling pathway; Chagas disease; Chemokine signaling pathway; Chronic myeloid leukemia; Coronavirus disease; Cytosolic dna-sensing pathway; Epithelial cell signaling in helicobacter pylori infection; Epstein-barr virus infection; Fluid shear stress and atherosclerosis; Hepatitis b; Hepatitis c; Herpes simplex virus 1 infection; Human t-cell leukemia virus 1 infection; Human cytomegalovirus infection; Human immunodeficiency virus 1 infection; Human papillomavirus infection; Il-17 signaling pathway; Influenza a; Kaposi sarcoma-associated herpesvirus infection; Lipid and atherosclerosis; Mapk signaling pathway; Measles; Nf-kappa b signaling pathway; Nod-like receptor signaling pathway; Osteoclast differentiation; Pd-l1 expression and pd-1 checkpoint pathway in cancer; Pi3k-akt signaling pathway; Pancreatic cancer; Pathogenic escherichia coli infection; Pathways in cancer; Primary immunodeficiency; Prostate cancer; Rig-i-like receptor signaling pathway; Ras signaling pathway; Salmonella infection; Shigellosis; Small cell lung cancer; T cell receptor signaling pathway; Tnf signaling pathway; Th1 and th2 cell differentiation; Th17 cell differentiation; Toll-like receptor signaling pathway; Toxoplasmosis; Viral carcinogenesis; Yersinia infection
 PABPC5,0.018335555983790205,Rna degradation; Rna transport; Mrna surveillance pathway
@@ -12072,7 +12066,6 @@ STATH,3.0303325553288418e-18,Salivary secretion
 DEFA6,2.0712387217398687e-18,Nod-like receptor signaling pathway; Staphylococcus aureus infection; Transcriptional misregulation in cancer
 GNG14,-9.177858231335106e-19,Not found in KEGG
 MFRP,-2.774995320865059e-18,Not found in KEGG
-FAM47A,-1.0122398823447896e-17,Not found in KEGG
 WDR63,-0.00011931761183875639,Not found in KEGG
 CPB1,-0.0003237602044858078,Pancreatic secretion; Protein digestion and absorption
 ATP5PF,-0.00048818173701311446,Alzheimer disease; Amyotrophic lateral sclerosis; Diabetic cardiomyopathy; Huntington disease; Oxidative phosphorylation; Parkinson disease; Pathways of neurodegeneration; Prion disease; Thermogenesis
@@ -12175,7 +12168,6 @@ NDUFA13,-0.018288161582216408,Alzheimer disease; Amyotrophic lateral sclerosis; 
 IL17D,-0.01847494243236215,C-type lectin receptor signaling pathway; Cytokine-cytokine receptor interaction; Il-17 signaling pathway; Jak-stat signaling pathway; Th17 cell differentiation
 ATP6V1F,-0.018807442663877703,Collecting duct acid secretion; Epithelial cell signaling in helicobacter pylori infection; Human papillomavirus infection; Oxidative phosphorylation; Phagosome; Rheumatoid arthritis; Synaptic vesicle cycle; Vibrio cholerae infection; Mtor signaling pathway
 HYAL3,-0.019322553362725828,Glycosaminoglycan degradation; Lysosome
-CSN2,-0.01937424419219254,Prolactin signaling pathway
 MYH7,-0.02020536741571842,Adrenergic signaling in cardiomyocytes; Cardiac muscle contraction; Dilated cardiomyopathy; Hypertrophic cardiomyopathy; Thyroid hormone signaling pathway; Viral myocarditis; Cgmp-pkg signaling pathway
 PAOX,-0.02058249902829314,Peroxisome
 ATP5MF,-0.020794511850911968,Oxidative phosphorylation; Thermogenesis
@@ -12420,7 +12412,6 @@ CCDC34,-0.08606740174534824,Not found in KEGG
 VAX2,-0.08667674473300939,Not found in KEGG
 SATB2,-0.0874868267315125,Not found in KEGG
 SEC23B,-0.08782581672302651,Protein processing in endoplasmic reticulum
-SMYD1,-0.0882533817662603,Lysine degradation
 KDELR1,-0.08864995542662829,Vibrio cholerae infection
 RPL23A,-0.08949393399363886,Coronavirus disease; Ribosome
 PDSS1,-0.09047971000768505,Terpenoid backbone biosynthesis
@@ -12464,7 +12455,6 @@ RGL3,-0.10028222075923324,Not found in KEGG
 PCDHB3,-0.10029861627731065,Not found in KEGG
 GPR161,-0.10034032830415798,Hedgehog signaling pathway
 AFF3,-0.1004921895261795,Not found in KEGG
-SERPINA7,-0.10090089689569114,Thyroid hormone synthesis
 LRR1,-0.10092591317249669,Not found in KEGG
 ST3GAL6,-0.10157390364738257,Glycosphingolipid biosynthesis
 FAM171B,-0.10158074395033923,Not found in KEGG

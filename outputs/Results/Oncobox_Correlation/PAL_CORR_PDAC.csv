@@ -1,289 +1,289 @@
 pathway,database,Tumor_Value,Norm_Baseline
-Abc transporters,KEGG Adjusted 1.123,536.3618505537133,-4.7689125375944226e-14
-Ampk signaling,KEGG Adjusted 1.123,-99.169125897734,8.205996268968552e-15
-Acute myeloid leukemia,KEGG Adjusted 1.123,634.4139529622227,-5.602753403340908e-14
-Adherens junction,KEGG Adjusted 1.123,-279.1022334716088,2.391249591500338e-14
-Adipocytokine signaling,KEGG Adjusted 1.123,-202.50496977441443,1.8369144589252595e-14
-Adrenergic signaling in cardiomyocytes,KEGG Adjusted 1.123,332.2925807294359,-2.950558817986857e-14
-African trypanosomiasis,KEGG Adjusted 1.123,808.0648153371575,-6.908054375445423e-14
-Alanine aspartate and glutamate metabolism,KEGG Adjusted 1.123,757.2096801566336,-6.51808356392834e-14
-Alcoholism,KEGG Adjusted 1.123,450.8685642265244,-3.9968028886505654e-14
-Aldosterone regulated sodium reabsorption,KEGG Adjusted 1.123,423.3830721993966,-3.70074341541719e-14
-Allograft rejection,KEGG Adjusted 1.123,455.3284056434268,-3.885780586188049e-14
-Alzheimer s disease,KEGG Adjusted 1.123,604.190036468167,-5.1810407815840666e-14
-Amino sugar and nucleotide sugar metabolism,KEGG Adjusted 1.123,836.244963928804,-7.229359230117299e-14
-Aminoacyl trna biosynthesis,KEGG Adjusted 1.123,528.0940036015826,-4.6629367034256594e-14
-Amoebiasis,KEGG Adjusted 1.123,395.2777741012568,-3.4540271877227115e-14
-Amphetamine addiction,KEGG Adjusted 1.123,408.47964489520183,-3.6267285471088455e-14
-Amyotrophic lateral sclerosis als,KEGG Adjusted 1.123,-738.2954025407222,6.575936376625929e-14
-Antigen processing and presentation,KEGG Adjusted 1.123,313.960601635321,-2.6798486801296892e-14
-Apoptosis,KEGG Adjusted 1.123,495.3970791727435,-4.2743586448068546e-14
-Arachidonic acid metabolism,KEGG Adjusted 1.123,526.1036781683614,-4.5125193904119283e-14
-Arginine and proline metabolism,KEGG Adjusted 1.123,751.1554334322701,-6.451862105368836e-14
-Arrhythmogenic right ventricular cardiomyopathy arvc,KEGG Adjusted 1.123,744.4954692740015,-6.476300976980084e-14
-Ascorbate and aldarate metabolism,KEGG Adjusted 1.123,384.1847128154678,-3.3306690738754715e-14
-Asthma,KEGG Adjusted 1.123,480.3174558743425,-4.144832625267252e-14
-Autoimmune thyroid disease,KEGG Adjusted 1.123,280.19065017890006,-2.5905203907920333e-14
-Axon guidance,KEGG Adjusted 1.123,-251.84400050729505,2.1814908554038168e-14
-B cell receptor signaling,KEGG Adjusted 1.123,671.8474983342139,-5.862756673897759e-14
-Bacterial invasion of epithelial cells,KEGG Adjusted 1.123,756.2016961765114,-6.575936376625928e-14
-Basal cell carcinoma,KEGG Adjusted 1.123,878.2318846953931,-7.771561172376098e-14
-Basal transcription factors,KEGG Adjusted 1.123,703.4671096657408,-6.389950297287013e-14
-Base excision repair,KEGG Adjusted 1.123,789.0014190045664,-7.065055611250999e-14
-Bile secretion,KEGG Adjusted 1.123,430.1353655288838,-3.885780586188049e-14
-Biosynthesis of unsaturated fatty acids,KEGG Adjusted 1.123,691.3815254464605,-6.082091352294337e-14
-Biotin metabolism,KEGG Adjusted 1.123,865.4334725446203,-7.771561172376098e-14
-Bladder cancer,KEGG Adjusted 1.123,797.2204391684763,-7.065055611251e-14
-Butanoate metabolism,KEGG Adjusted 1.123,665.3424784664488,-5.6520444890007985e-14
-Butirosin and neomycin biosynthesis,KEGG Adjusted 1.123,747.4239035161785,-6.217248937900879e-14
-Caffeine metabolism,KEGG Adjusted 1.123,541.755303207515,-4.6629367034256594e-14
-Calcium signaling,KEGG Adjusted 1.123,378.8673429352634,-3.3044433331362936e-14
-Carbohydrate digestion and absorption,KEGG Adjusted 1.123,459.47925777720496,-3.885780586188049e-14
-Cardiac muscle contraction,KEGG Adjusted 1.123,517.9346078182007,-4.440892098500629e-14
-Cell adhesion molecules cams,KEGG Adjusted 1.123,819.8602613271444,-7.03141248929266e-14
-Cell cycle,KEGG Adjusted 1.123,-232.40351669745263,2.004429804639989e-14
-Central carbon metabolism in cancer,KEGG Adjusted 1.123,737.6293521791155,-6.379639768368438e-14
-Chagas disease american trypanosomiasis,KEGG Adjusted 1.123,583.0582352412331,-5.1553920648435504e-14
-Chemical carcinogenesis,KEGG Adjusted 1.123,519.8032789489175,-4.4408920985006274e-14
-Chemokine signaling,KEGG Adjusted 1.123,504.22310364461697,-4.3818376822971615e-14
-Choline metabolism in cancer,KEGG Adjusted 1.123,623.9819998324998,-5.4809957742020904e-14
-Cholinergic synapse,KEGG Adjusted 1.123,502.3528043916119,-4.426187157777115e-14
-Chronic myeloid leukemia,KEGG Adjusted 1.123,662.5922471266116,-5.868321701590114e-14
-Circadian entrainment,KEGG Adjusted 1.123,228.25518795955065,-2.0651701017502917e-14
-Circadian rhythm,KEGG Adjusted 1.123,-314.243073263758,2.86320674771751e-14
-Citrate cycle tca cycle,KEGG Adjusted 1.123,863.7994542228904,-7.512509133296893e-14
-Cocaine addiction,KEGG Adjusted 1.123,114.51871680832582,-1.0793834961633472e-14
-Collecting duct acid secretion,KEGG Adjusted 1.123,588.6312044022214,-5.181040781584065e-14
-Colorectal cancer,KEGG Adjusted 1.123,795.0969835610641,-7.042977312465839e-14
-Complement and coagulation cascades,KEGG Adjusted 1.123,382.7173321129269,-3.5097373036537206e-14
-Cyanoamino acid metabolism,KEGG Adjusted 1.123,646.4761750322361,-5.5511151231257846e-14
-Cysteine and methionine metabolism,KEGG Adjusted 1.123,738.0180457795938,-6.389950297287013e-14
-Cytokine cytokine receptor interaction,KEGG Adjusted 1.123,246.93843060791497,-2.1760371282653075e-14
-Cytosolic dna sensing,KEGG Adjusted 1.123,785.4505003455137,-6.85725985797891e-14
-Dna replication,KEGG Adjusted 1.123,818.131371201118,-7.12393107467809e-14
+Abc transporters,KEGG Adjusted 1.123,-0.6688920959927559,0.0
+Ampk signaling,KEGG Adjusted 1.123,-7.648098906720048,0.0
+Acute myeloid leukemia,KEGG Adjusted 1.123,1.5195741117926655,0.0
+Adherens junction,KEGG Adjusted 1.123,-1.172635288258549,0.0
+Adipocytokine signaling,KEGG Adjusted 1.123,-0.1704408517681352,0.0
+Adrenergic signaling in cardiomyocytes,KEGG Adjusted 1.123,1.520503209534665,-7.526935760170551e-17
+African trypanosomiasis,KEGG Adjusted 1.123,-2.971398524559434,0.0
+Alanine aspartate and glutamate metabolism,KEGG Adjusted 1.123,8.629232480480969,0.0
+Alcoholism,KEGG Adjusted 1.123,2.0074472974211734,-1.5860328923216522e-16
+Aldosterone regulated sodium reabsorption,KEGG Adjusted 1.123,5.0633837743074945,0.0
+Allograft rejection,KEGG Adjusted 1.123,18.866498608774325,0.0
+Alzheimer s disease,KEGG Adjusted 1.123,8.387654727863952,0.0
+Amino sugar and nucleotide sugar metabolism,KEGG Adjusted 1.123,-5.854836984617209,0.0
+Aminoacyl trna biosynthesis,KEGG Adjusted 1.123,1.4000698202055832,0.0
+Amoebiasis,KEGG Adjusted 1.123,3.236765044770837,0.0
+Amphetamine addiction,KEGG Adjusted 1.123,9.801760059426568,-3.7007434154171886e-16
+Amyotrophic lateral sclerosis als,KEGG Adjusted 1.123,4.447189182185066,0.0
+Antigen processing and presentation,KEGG Adjusted 1.123,1.7414048644107192,0.0
+Apoptosis,KEGG Adjusted 1.123,7.122660915693096,0.0
+Arachidonic acid metabolism,KEGG Adjusted 1.123,-1.458001598295294,0.0
+Arginine and proline metabolism,KEGG Adjusted 1.123,3.5074916813176085,0.0
+Arrhythmogenic right ventricular cardiomyopathy arvc,KEGG Adjusted 1.123,15.241435288807567,0.0
+Ascorbate and aldarate metabolism,KEGG Adjusted 1.123,-0.7328298299335863,0.0
+Asthma,KEGG Adjusted 1.123,8.249489963171804,0.0
+Autoimmune thyroid disease,KEGG Adjusted 1.123,0.0,0.0
+Axon guidance,KEGG Adjusted 1.123,-3.32730035278841,-1.2985064615498906e-16
+B cell receptor signaling,KEGG Adjusted 1.123,3.523057177003905,0.0
+Bacterial invasion of epithelial cells,KEGG Adjusted 1.123,7.377692749637334,0.0
+Basal cell carcinoma,KEGG Adjusted 1.123,7.012406820234787,0.0
+Basal transcription factors,KEGG Adjusted 1.123,9.13945623774358,-4.934324553889586e-16
+Base excision repair,KEGG Adjusted 1.123,6.808558759396834,0.0
+Bile secretion,KEGG Adjusted 1.123,12.490197120895631,0.0
+Biosynthesis of unsaturated fatty acids,KEGG Adjusted 1.123,-8.252470381064132,0.0
+Biotin metabolism,KEGG Adjusted 1.123,-3.6744474318172498,0.0
+Bladder cancer,KEGG Adjusted 1.123,-0.0889686653775203,0.0
+Butanoate metabolism,KEGG Adjusted 1.123,-0.5718497205619936,0.0
+Butirosin and neomycin biosynthesis,KEGG Adjusted 1.123,12.651196917806642,0.0
+Caffeine metabolism,KEGG Adjusted 1.123,-12.058076552894656,0.0
+Calcium signaling,KEGG Adjusted 1.123,-0.7610618151239457,0.0
+Carbohydrate digestion and absorption,KEGG Adjusted 1.123,-6.699086488023413,0.0
+Cardiac muscle contraction,KEGG Adjusted 1.123,5.912253499452726,0.0
+Cell adhesion molecules cams,KEGG Adjusted 1.123,3.279282594704395,0.0
+Cell cycle,KEGG Adjusted 1.123,0.7724266072414433,0.0
+Central carbon metabolism in cancer,KEGG Adjusted 1.123,3.7549459393133153,0.0
+Chagas disease american trypanosomiasis,KEGG Adjusted 1.123,4.965403512840008,0.0
+Chemical carcinogenesis,KEGG Adjusted 1.123,-0.3914007367164483,0.0
+Chemokine signaling,KEGG Adjusted 1.123,2.2820274088020827,-1.181088324069316e-16
+Choline metabolism in cancer,KEGG Adjusted 1.123,3.068261133467826,0.0
+Cholinergic synapse,KEGG Adjusted 1.123,-0.7220795269921404,0.0
+Chronic myeloid leukemia,KEGG Adjusted 1.123,0.9643618878253848,0.0
+Circadian entrainment,KEGG Adjusted 1.123,3.400972972480369,-1.5527594750002186e-16
+Circadian rhythm,KEGG Adjusted 1.123,14.472400203973116,0.0
+Citrate cycle tca cycle,KEGG Adjusted 1.123,-14.051968025539267,0.0
+Cocaine addiction,KEGG Adjusted 1.123,-2.3951131676484065,0.0
+Collecting duct acid secretion,KEGG Adjusted 1.123,2.759648851551589,0.0
+Colorectal cancer,KEGG Adjusted 1.123,4.498155170094241,0.0
+Complement and coagulation cascades,KEGG Adjusted 1.123,-1.0586763403477577,0.0
+Cyanoamino acid metabolism,KEGG Adjusted 1.123,-3.3462326301788603,0.0
+Cysteine and methionine metabolism,KEGG Adjusted 1.123,7.8902453271419954,0.0
+Cytokine cytokine receptor interaction,KEGG Adjusted 1.123,-1.0343260972305337,0.0
+Cytosolic dna sensing,KEGG Adjusted 1.123,4.698960718195286,0.0
+Dna replication,KEGG Adjusted 1.123,14.462517152800988,6.167905692361982e-16
 D arginine and d ornithine metabolism,KEGG Adjusted 1.123,0.0,0.0
-D glutamine and d glutamate metabolism,KEGG Adjusted 1.123,847.401783058529,-7.771561172376098e-14
-Dilated cardiomyopathy,KEGG Adjusted 1.123,347.1999394875581,-2.9890619893754227e-14
-Dopaminergic synapse,KEGG Adjusted 1.123,315.259614824707,-2.7587360005837228e-14
-Dorso ventral axis formation,KEGG Adjusted 1.123,371.01990503034347,-3.3306690738754715e-14
-Drug metabolism cytochrome p450,KEGG Adjusted 1.123,450.4875336354216,-3.885780586188049e-14
-Drug metabolism other enzymes,KEGG Adjusted 1.123,557.9786619859863,-4.830970458504062e-14
-Ecm receptor interaction,KEGG Adjusted 1.123,784.084062811396,-6.788949989661878e-14
-Endocrine and other factor regulated calcium reabsorption,KEGG Adjusted 1.123,652.2349401381107,-5.797831350820264e-14
-Endocytosis,KEGG Adjusted 1.123,888.9215044884944,-7.771561172376098e-14
-Endometrial cancer,KEGG Adjusted 1.123,604.0842413678741,-5.3429483060085684e-14
-Epithelial cell signaling in helicobacter pylori infection,KEGG Adjusted 1.123,775.2937374948807,-6.800116025829086e-14
-Epstein barr virus infection,KEGG Adjusted 1.123,769.2699192805802,-6.782453386800957e-14
-Erbb signaling,KEGG Adjusted 1.123,580.6817508031347,-5.1154579868804685e-14
-Estrogen signaling,KEGG Adjusted 1.123,451.77593983706254,-3.995548399357202e-14
-Ether lipid metabolism,KEGG Adjusted 1.123,567.2055926649248,-4.9455389278756997e-14
-Fanconi anemia,KEGG Adjusted 1.123,-72.97162928943126,6.30126581544008e-15
-Fat digestion and absorption,KEGG Adjusted 1.123,681.101197066298,-6.044547578514745e-14
-Fatty acid biosynthesis,KEGG Adjusted 1.123,904.7657649777464,-7.771561172376098e-14
-Fatty acid degradation,KEGG Adjusted 1.123,756.5329445837605,-6.502734858518776e-14
-Fatty acid elongation,KEGG Adjusted 1.123,884.2137113969784,-7.771561172376098e-14
-Fc epsilon ri signaling,KEGG Adjusted 1.123,747.0453279054191,-6.51808356392834e-14
-Fc gamma r mediated phagocytosis,KEGG Adjusted 1.123,710.717047644001,-6.217248937900878e-14
-Focal adhesion,KEGG Adjusted 1.123,596.7133882995084,-5.2069459854919854e-14
-Folate biosynthesis,KEGG Adjusted 1.123,810.8971830798093,-6.99440505513849e-14
-Foxo signaling,KEGG Adjusted 1.123,-207.9680715351907,1.7853586477080232e-14
-Fructose and mannose metabolism,KEGG Adjusted 1.123,850.2144022514409,-7.270170128996997e-14
-Gabaergic synapse,KEGG Adjusted 1.123,192.09092247608996,-1.626605826776392e-14
-Galactose metabolism,KEGG Adjusted 1.123,733.4449945762876,-6.332383177491637e-14
-Gap junction,KEGG Adjusted 1.123,-314.7562063140168,2.7328566760003863e-14
-Gastric acid secretion,KEGG Adjusted 1.123,272.29870422977945,-2.4286128663675312e-14
-Glioma,KEGG Adjusted 1.123,653.1790454579633,-5.718695957031467e-14
-Glucagon signaling,KEGG Adjusted 1.123,290.19875175177765,-2.5316449273649412e-14
-Glutamatergic synapse,KEGG Adjusted 1.123,154.56999823949806,-1.3816108750890842e-14
-Glutathione metabolism,KEGG Adjusted 1.123,660.9314654323857,-5.686508174909339e-14
-Glycerolipid metabolism,KEGG Adjusted 1.123,717.8266586689057,-6.297644398304769e-14
-Glycerophospholipid metabolism,KEGG Adjusted 1.123,634.8438906136068,-5.5752504062698096e-14
-Glycine serine and threonine metabolism,KEGG Adjusted 1.123,775.8211284272816,-6.727620119370353e-14
-Glycolysis gluconeogenesis,KEGG Adjusted 1.123,792.9565241594925,-6.836636520060177e-14
-Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,KEGG Adjusted 1.123,879.8575031544623,-7.771561172376098e-14
-Glycosaminoglycan biosynthesis heparan sulfate heparin,KEGG Adjusted 1.123,544.8488371002234,-4.857225732735061e-14
-Glycosaminoglycan biosynthesis keratan sulfate,KEGG Adjusted 1.123,652.122768590368,-5.699144859742473e-14
-Glycosaminoglycan degradation,KEGG Adjusted 1.123,696.9779014170272,-6.135443030823235e-14
-Glycosphingolipid biosynthesis ganglio series,KEGG Adjusted 1.123,421.36219771415495,-3.7517881521815646e-14
-Glycosphingolipid biosynthesis globo series,KEGG Adjusted 1.123,741.2175811886921,-6.575936376625929e-14
-Glycosphingolipid biosynthesis lacto and neolacto series,KEGG Adjusted 1.123,478.95557848281936,-4.2236745502044015e-14
-Glycosylphosphatidylinositol gpi anchor biosynthesis,KEGG Adjusted 1.123,553.0120303577801,-5.0684094602452814e-14
-Glyoxylate and dicarboxylate metabolism,KEGG Adjusted 1.123,671.2073951835457,-5.828670879282074e-14
-Gnrh signaling,KEGG Adjusted 1.123,630.8101275675189,-5.5511151231257846e-14
-Graft versus host disease,KEGG Adjusted 1.123,280.19065017890006,-2.5905203907920333e-14
-Hif 1 signaling,KEGG Adjusted 1.123,638.1691897902336,-5.562801681279733e-14
-Htlv i infection,KEGG Adjusted 1.123,-115.86501290457932,9.714451465470124e-15
-Hedgehog signaling,KEGG Adjusted 1.123,-327.6853902645884,3.0222737892573725e-14
-Hematopoietic cell lineage,KEGG Adjusted 1.123,557.98059524194,-4.8237276242334393e-14
-Hepatitis b,KEGG Adjusted 1.123,763.4033952109052,-6.715232469334687e-14
-Hepatitis c,KEGG Adjusted 1.123,804.0352605489649,-7.110151710897282e-14
-Herpes simplex infection,KEGG Adjusted 1.123,-483.9316413254187,4.2972161776667837e-14
-Hippo signaling,KEGG Adjusted 1.123,-103.83590382097098,9.143013143971876e-15
-Histidine metabolism,KEGG Adjusted 1.123,622.8886064931075,-5.298791708438248e-14
-Homologous recombination,KEGG Adjusted 1.123,678.2576146079484,-6.106226635438362e-14
-Huntington s disease,KEGG Adjusted 1.123,785.5456414527739,-6.800116025829086e-14
-Hypertrophic cardiomyopathy hcm,KEGG Adjusted 1.123,347.1999394875581,-2.9890619893754227e-14
-Inflammatory bowel disease ibd,KEGG Adjusted 1.123,682.6515450749644,-6.044547578514745e-14
-Inflammatory mediator regulation of trp channels,KEGG Adjusted 1.123,536.6988961657127,-4.708651769145518e-14
-Influenza a,KEGG Adjusted 1.123,-521.2697373571231,4.5922861473131487e-14
-Inositol phosphate metabolism,KEGG Adjusted 1.123,784.4033645993189,-6.857259857978909e-14
-Insulin secretion,KEGG Adjusted 1.123,487.09411052711056,-4.317533984653387e-14
-Insulin signaling,KEGG Adjusted 1.123,505.8364841610529,-4.457218907686291e-14
-Intestinal immune network for iga production,KEGG Adjusted 1.123,159.5194013004028,-1.5543122344752198e-14
-Jak stat signaling,KEGG Adjusted 1.123,228.7038007835557,-2.039345839559685e-14
-Legionellosis,KEGG Adjusted 1.123,713.75098625675,-6.217248937900879e-14
-Leishmaniasis,KEGG Adjusted 1.123,625.6012535366324,-5.5511151231257846e-14
-Leukocyte transendothelial migration,KEGG Adjusted 1.123,669.0647046169543,-5.814279099333228e-14
-Linoleic acid metabolism,KEGG Adjusted 1.123,371.6505253678447,-3.2158184161556275e-14
-Lipoic acid metabolism,KEGG Adjusted 1.123,835.3225696888691,-7.771561172376098e-14
-Long term depression,KEGG Adjusted 1.123,526.1689854915669,-4.6102481531044654e-14
-Long term potentiation,KEGG Adjusted 1.123,553.4098925175014,-4.8980427556992214e-14
-Lysine biosynthesis,KEGG Adjusted 1.123,455.81846044705594,-3.885780586188049e-14
-Lysine degradation,KEGG Adjusted 1.123,835.434656292732,-7.25345709421769e-14
-Lysosome,KEGG Adjusted 1.123,798.621797291711,-7.007145319355497e-14
-Mapk signaling,KEGG Adjusted 1.123,333.0857514009751,-2.9205229883451585e-14
-Malaria,KEGG Adjusted 1.123,446.53190367467346,-3.885780586188049e-14
+D glutamine and d glutamate metabolism,KEGG Adjusted 1.123,57.77112369056921,0.0
+Dilated cardiomyopathy,KEGG Adjusted 1.123,3.539575909642742,0.0
+Dopaminergic synapse,KEGG Adjusted 1.123,-4.3125435259816545,9.612320559525164e-17
+Dorso ventral axis formation,KEGG Adjusted 1.123,6.114705964513681,0.0
+Drug metabolism cytochrome p450,KEGG Adjusted 1.123,-1.377578120811204,0.0
+Drug metabolism other enzymes,KEGG Adjusted 1.123,4.667475190027991,0.0
+Ecm receptor interaction,KEGG Adjusted 1.123,-0.1323555117031633,0.0
+Endocrine and other factor regulated calcium reabsorption,KEGG Adjusted 1.123,-9.270955676916412,0.0
+Endocytosis,KEGG Adjusted 1.123,7.27874153670575,0.0
+Endometrial cancer,KEGG Adjusted 1.123,-1.2847755441499218,0.0
+Epithelial cell signaling in helicobacter pylori infection,KEGG Adjusted 1.123,-0.8021234524415992,0.0
+Epstein barr virus infection,KEGG Adjusted 1.123,4.435893337320546,0.0
+Erbb signaling,KEGG Adjusted 1.123,2.512883691634756,0.0
+Estrogen signaling,KEGG Adjusted 1.123,5.629902939640722,-1.2544892933617588e-16
+Ether lipid metabolism,KEGG Adjusted 1.123,3.840941093334195,0.0
+Fanconi anemia,KEGG Adjusted 1.123,-0.6875902346300017,0.0
+Fat digestion and absorption,KEGG Adjusted 1.123,-9.477488172095038,0.0
+Fatty acid biosynthesis,KEGG Adjusted 1.123,2.4936940492826363,0.0
+Fatty acid degradation,KEGG Adjusted 1.123,-10.804465345537526,0.0
+Fatty acid elongation,KEGG Adjusted 1.123,-25.954517079845154,0.0
+Fc epsilon ri signaling,KEGG Adjusted 1.123,0.5589516483540385,0.0
+Fc gamma r mediated phagocytosis,KEGG Adjusted 1.123,5.340516865734367,0.0
+Focal adhesion,KEGG Adjusted 1.123,1.1094535047918712,0.0
+Folate biosynthesis,KEGG Adjusted 1.123,14.497345044612157,0.0
+Foxo signaling,KEGG Adjusted 1.123,-3.3760113904347446,0.0
+Fructose and mannose metabolism,KEGG Adjusted 1.123,-2.2480648646552406,0.0
+Gabaergic synapse,KEGG Adjusted 1.123,-1.055580722596679,0.0
+Galactose metabolism,KEGG Adjusted 1.123,-1.5320835149043175,0.0
+Gap junction,KEGG Adjusted 1.123,-2.0184000587361655,0.0
+Gastric acid secretion,KEGG Adjusted 1.123,0.1070509018533718,0.0
+Glioma,KEGG Adjusted 1.123,5.3047370484506295,-2.0947604238210499e-16
+Glucagon signaling,KEGG Adjusted 1.123,3.734810219003332,-1.6821560979169036e-16
+Glutamatergic synapse,KEGG Adjusted 1.123,0.1280659742926481,0.0
+Glutathione metabolism,KEGG Adjusted 1.123,0.9147901152079566,0.0
+Glycerolipid metabolism,KEGG Adjusted 1.123,-2.8965739407037296,0.0
+Glycerophospholipid metabolism,KEGG Adjusted 1.123,-0.306327594473098,0.0
+Glycine serine and threonine metabolism,KEGG Adjusted 1.123,-1.6397290447332802,0.0
+Glycolysis gluconeogenesis,KEGG Adjusted 1.123,3.9018046978439953,0.0
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,KEGG Adjusted 1.123,13.61253271046313,0.0
+Glycosaminoglycan biosynthesis heparan sulfate heparin,KEGG Adjusted 1.123,13.18350680059551,0.0
+Glycosaminoglycan biosynthesis keratan sulfate,KEGG Adjusted 1.123,12.62439625628902,0.0
+Glycosaminoglycan degradation,KEGG Adjusted 1.123,10.676301524291247,0.0
+Glycosphingolipid biosynthesis ganglio series,KEGG Adjusted 1.123,-2.478868458959226,0.0
+Glycosphingolipid biosynthesis globo series,KEGG Adjusted 1.123,-1.814175548828522,0.0
+Glycosphingolipid biosynthesis lacto and neolacto series,KEGG Adjusted 1.123,3.748301086470075,0.0
+Glycosylphosphatidylinositol gpi anchor biosynthesis,KEGG Adjusted 1.123,1.733978280480747,0.0
+Glyoxylate and dicarboxylate metabolism,KEGG Adjusted 1.123,-2.104971468945069,0.0
+Gnrh signaling,KEGG Adjusted 1.123,2.363899987658955,-1.982541115402065e-16
+Graft versus host disease,KEGG Adjusted 1.123,0.0,0.0
+Hif 1 signaling,KEGG Adjusted 1.123,3.94679928903464,0.0
+Htlv i infection,KEGG Adjusted 1.123,-2.83475022711039,0.0
+Hedgehog signaling,KEGG Adjusted 1.123,11.638779481622716,0.0
+Hematopoietic cell lineage,KEGG Adjusted 1.123,1.4725403166439772,0.0
+Hepatitis b,KEGG Adjusted 1.123,1.6871731319028789,0.0
+Hepatitis c,KEGG Adjusted 1.123,4.343284356604187,0.0
+Herpes simplex infection,KEGG Adjusted 1.123,-7.2070944372906895,0.0
+Hippo signaling,KEGG Adjusted 1.123,-1.1451010016288945,0.0
+Histidine metabolism,KEGG Adjusted 1.123,-0.9549519379883484,0.0
+Homologous recombination,KEGG Adjusted 1.123,14.558055580554573,7.930164461608259e-16
+Huntington s disease,KEGG Adjusted 1.123,-8.15774312807914,0.0
+Hypertrophic cardiomyopathy hcm,KEGG Adjusted 1.123,3.539575909642742,0.0
+Inflammatory bowel disease ibd,KEGG Adjusted 1.123,13.534062921296746,0.0
+Inflammatory mediator regulation of trp channels,KEGG Adjusted 1.123,2.1890408687333194,-1.3061447348531254e-16
+Influenza a,KEGG Adjusted 1.123,-3.696217483843345,0.0
+Inositol phosphate metabolism,KEGG Adjusted 1.123,2.1402680623113617,0.0
+Insulin secretion,KEGG Adjusted 1.123,-3.618835575668574,0.0
+Insulin signaling,KEGG Adjusted 1.123,2.98266092984763,0.0
+Intestinal immune network for iga production,KEGG Adjusted 1.123,-7.106360616329142,0.0
+Jak stat signaling,KEGG Adjusted 1.123,2.834725900620213,0.0
+Legionellosis,KEGG Adjusted 1.123,0.120211053930397,0.0
+Leishmaniasis,KEGG Adjusted 1.123,6.520059206067423,0.0
+Leukocyte transendothelial migration,KEGG Adjusted 1.123,1.2738694546316789,0.0
+Linoleic acid metabolism,KEGG Adjusted 1.123,-3.4439293085747926,0.0
+Lipoic acid metabolism,KEGG Adjusted 1.123,-6.716916108043523,0.0
+Long term depression,KEGG Adjusted 1.123,-0.8202129669662945,0.0
+Long term potentiation,KEGG Adjusted 1.123,3.220331120635276,-1.865921049790179e-16
+Lysine biosynthesis,KEGG Adjusted 1.123,18.630866091100735,0.0
+Lysine degradation,KEGG Adjusted 1.123,0.2800870777878254,0.0
+Lysosome,KEGG Adjusted 1.123,10.2639179437436,0.0
+Mapk signaling,KEGG Adjusted 1.123,0.8778840518746914,0.0
+Malaria,KEGG Adjusted 1.123,3.2826134127852806,0.0
 Maturity onset diabetes of the young,KEGG Adjusted 1.123,0.0,0.0
-Measles,KEGG Adjusted 1.123,695.6113828940693,-6.082091352294337e-14
-Melanogenesis,KEGG Adjusted 1.123,800.151371552081,-7.065055611251e-14
-Melanoma,KEGG Adjusted 1.123,468.8778843048525,-4.0902953538821564e-14
-Metabolism of xenobiotics by cytochrome p450,KEGG Adjusted 1.123,521.7558569861704,-4.468647674116256e-14
-Micrornas in cancer,KEGG Adjusted 1.123,-370.93321708832696,3.242439429534398e-14
-Mineral absorption,KEGG Adjusted 1.123,911.4104787734576,-7.771561172376098e-14
-Mismatch repair,KEGG Adjusted 1.123,815.4940811580716,-7.095773244343396e-14
-Morphine addiction,KEGG Adjusted 1.123,190.86236867248948,-1.7033558733975013e-14
-Mucin type o glycan biosynthesis,KEGG Adjusted 1.123,579.2481264738553,-5.0139104337910316e-14
-Nf kappa b signaling,KEGG Adjusted 1.123,602.2515109564139,-5.3092843652866407e-14
-Nod like receptor signaling,KEGG Adjusted 1.123,733.5966892383652,-6.460695432457237e-14
-N glycan biosynthesis,KEGG Adjusted 1.123,686.2650185909936,-6.183822868342271e-14
-Natural killer cell mediated cytotoxicity,KEGG Adjusted 1.123,428.71512658725015,-3.7271772969558834e-14
-Neuroactive ligand receptor interaction,KEGG Adjusted 1.123,101.67001749370216,-9.076275821753108e-15
-Neurotrophin signaling,KEGG Adjusted 1.123,605.3229385637272,-5.377642775528103e-14
-Nicotinate and nicotinamide metabolism,KEGG Adjusted 1.123,713.4855574101593,-6.106226635438362e-14
+Measles,KEGG Adjusted 1.123,10.81418598776108,0.0
+Melanogenesis,KEGG Adjusted 1.123,2.300990092546941,0.0
+Melanoma,KEGG Adjusted 1.123,3.0518294410332705,0.0
+Metabolism of xenobiotics by cytochrome p450,KEGG Adjusted 1.123,-0.608697605208622,0.0
+Micrornas in cancer,KEGG Adjusted 1.123,-4.487807249961199,0.0
+Mineral absorption,KEGG Adjusted 1.123,-23.24515991942498,0.0
+Mismatch repair,KEGG Adjusted 1.123,22.678735187788966,9.654113257610054e-16
+Morphine addiction,KEGG Adjusted 1.123,-0.6358807030240112,0.0
+Mucin type o glycan biosynthesis,KEGG Adjusted 1.123,-0.9448645777961204,0.0
+Nf kappa b signaling,KEGG Adjusted 1.123,6.562682644067495,0.0
+Nod like receptor signaling,KEGG Adjusted 1.123,3.594168633573601,0.0
+N glycan biosynthesis,KEGG Adjusted 1.123,3.735822657174338,0.0
+Natural killer cell mediated cytotoxicity,KEGG Adjusted 1.123,2.014086314571608,0.0
+Neuroactive ligand receptor interaction,KEGG Adjusted 1.123,0.3172532455531853,0.0
+Neurotrophin signaling,KEGG Adjusted 1.123,6.995625201154677,-9.912705577010326e-17
+Nicotinate and nicotinamide metabolism,KEGG Adjusted 1.123,4.755096060309272,0.0
 Nicotine addiction,KEGG Adjusted 1.123,0.0,0.0
-Nitrogen metabolism,KEGG Adjusted 1.123,881.1966404848913,-7.771561172376098e-14
-Non alcoholic fatty liver disease nafld,KEGG Adjusted 1.123,726.2071042994435,-6.476300976980083e-14
-Non homologous end joining,KEGG Adjusted 1.123,873.9424328851422,-7.771561172376098e-14
-Non small cell lung cancer,KEGG Adjusted 1.123,608.4843127549929,-5.3074076299153845e-14
-Notch signaling,KEGG Adjusted 1.123,209.14477924150933,-1.8997149532474907e-14
-Nucleotide excision repair,KEGG Adjusted 1.123,776.5432355408149,-6.944799345527576e-14
-Olfactory transduction,KEGG Adjusted 1.123,5.972750256919106,-4.833060430582151e-16
-One carbon pool by folate,KEGG Adjusted 1.123,802.175520707773,-6.97447797520932e-14
-Oocyte meiosis,KEGG Adjusted 1.123,3.376919076770532,0.0
-Osteoclast differentiation,KEGG Adjusted 1.123,654.6019125974025,-5.765996998859684e-14
-Other glycan degradation,KEGG Adjusted 1.123,678.1796005142941,-6.044547578514745e-14
-Other types of o glycan biosynthesis,KEGG Adjusted 1.123,546.7593510063211,-4.7632149121014796e-14
-Ovarian steroidogenesis,KEGG Adjusted 1.123,352.07979491107665,-3.1661915887458184e-14
-Oxidative phosphorylation,KEGG Adjusted 1.123,621.3111235057963,-5.667980704665274e-14
-Oxytocin signaling,KEGG Adjusted 1.123,36.9958437642627,-3.354630721888965e-15
-Pi3k akt signaling,KEGG Adjusted 1.123,6.188916218683742,-7.401486830834388e-16
-Ppar signaling,KEGG Adjusted 1.123,569.8028849690764,-5.1810407815840666e-14
-Pancreatic cancer,KEGG Adjusted 1.123,524.9483593552955,-4.620928264656059e-14
-Pancreatic secretion,KEGG Adjusted 1.123,741.2408131787205,-6.400109200780317e-14
-Pantothenate and coa biosynthesis,KEGG Adjusted 1.123,749.3161318535809,-6.476300976980084e-14
-Parkinson s disease,KEGG Adjusted 1.123,490.0615465256359,-4.440892098500629e-14
-Pathogenic escherichia coli infection,KEGG Adjusted 1.123,601.7641698490655,-5.2987917084382494e-14
-Pathways in cancer,KEGG Adjusted 1.123,515.9067991661891,-4.5049434268443865e-14
-Pentose and glucuronate interconversions,KEGG Adjusted 1.123,538.6007337995443,-4.6629367034256594e-14
-Pentose phosphate,KEGG Adjusted 1.123,826.9138649474755,-7.065055611251e-14
-Peroxisome,KEGG Adjusted 1.123,717.8273568694552,-6.255158992400273e-14
-Pertussis,KEGG Adjusted 1.123,837.7387119679989,-7.460698725481053e-14
-Phagosome,KEGG Adjusted 1.123,650.6063340304297,-5.756711979537851e-14
-Phenylalanine metabolism,KEGG Adjusted 1.123,642.1394086530394,-5.485807886383128e-14
-Phenylalanine tyrosine and tryptophan biosynthesis,KEGG Adjusted 1.123,549.4478705282179,-4.6629367034256594e-14
-Phosphatidylinositol signaling system,KEGG Adjusted 1.123,726.6839406495793,-6.383782391594654e-14
-Phototransduction,KEGG Adjusted 1.123,-61.97770166625405,5.181040781584066e-15
-Platelet activation,KEGG Adjusted 1.123,169.99091245517428,-1.430747663533675e-14
-Porphyrin and chlorophyll metabolism,KEGG Adjusted 1.123,755.6505415899159,-6.735353016059285e-14
-Primary bile acid biosynthesis,KEGG Adjusted 1.123,519.696813474091,-4.4745352204589665e-14
-Primary immunodeficiency,KEGG Adjusted 1.123,647.2013348765254,-5.612794180049404e-14
-Prion diseases,KEGG Adjusted 1.123,687.6059969548195,-6.135443030823236e-14
-Progesterone mediated oocyte maturation,KEGG Adjusted 1.123,493.02799703828254,-4.2743586448068546e-14
-Prolactin signaling,KEGG Adjusted 1.123,535.390884440848,-4.70777263326629e-14
-Propanoate metabolism,KEGG Adjusted 1.123,861.2996255191247,-7.433667208359745e-14
-Prostate cancer,KEGG Adjusted 1.123,506.86853770626817,-4.4408920985006274e-14
-Proteasome,KEGG Adjusted 1.123,801.6155190485692,-7.065055611250999e-14
-Protein digestion and absorption,KEGG Adjusted 1.123,674.5362896382472,-5.850501107294365e-14
-Protein export,KEGG Adjusted 1.123,858.0068004973293,-7.771561172376098e-14
-Protein processing in endoplasmic reticulum,KEGG Adjusted 1.123,604.2098411567617,-5.3334243339835975e-14
-Proteoglycans in cancer,KEGG Adjusted 1.123,670.2986339217259,-5.854576083189995e-14
-Proximal tubule bicarbonate reclamation,KEGG Adjusted 1.123,847.401783058529,-7.771561172376098e-14
-Purine metabolism,KEGG Adjusted 1.123,670.5544679026492,-5.932863734116767e-14
-Pyrimidine metabolism,KEGG Adjusted 1.123,777.6942704583552,-6.87484257556347e-14
-Pyruvate metabolism,KEGG Adjusted 1.123,789.7149659286204,-6.800116025829086e-14
-Rig i like receptor signaling,KEGG Adjusted 1.123,665.5472929925469,-5.850501107294366e-14
-Rna degradation,KEGG Adjusted 1.123,758.8082049617581,-6.762267513625955e-14
-Rna polymerase,KEGG Adjusted 1.123,743.2342158676889,-6.76877908561789e-14
-Rna transport,KEGG Adjusted 1.123,761.071205429857,-6.857259857978909e-14
-Rap1 signaling,KEGG Adjusted 1.123,600.7205606910094,-5.2399162450111564e-14
-Ras signaling,KEGG Adjusted 1.123,562.9067193102564,-4.9278762888475706e-14
-Regulation of actin cytoskeleton,KEGG Adjusted 1.123,-417.864158912001,3.6459175870406385e-14
-Regulation of autophagy,KEGG Adjusted 1.123,780.998934705971,-6.99440505513849e-14
-Regulation of lipolysis in adipocytes,KEGG Adjusted 1.123,215.77665903355827,-1.9428902930940252e-14
-Renal cell carcinoma,KEGG Adjusted 1.123,784.3853822594087,-6.99440505513849e-14
-Renin angiotensin system,KEGG Adjusted 1.123,636.2860625408964,-5.485807886383128e-14
-Retinol metabolism,KEGG Adjusted 1.123,486.0010247326825,-4.184686785125591e-14
-Retrograde endocannabinoid signaling,KEGG Adjusted 1.123,339.3552936991256,-2.9531932455029164e-14
-Rheumatoid arthritis,KEGG Adjusted 1.123,210.14298763417503,-1.942890293094025e-14
-Riboflavin metabolism,KEGG Adjusted 1.123,899.0033839605378,-7.771561172376098e-14
-Ribosome,KEGG Adjusted 1.123,756.5163124678127,-6.90805437544542e-14
-Ribosome biogenesis in eukaryotes,KEGG Adjusted 1.123,745.1937555580413,-6.63425953739423e-14
-Snare interactions in vesicular transport,KEGG Adjusted 1.123,759.7814053812493,-6.800116025829086e-14
-Salivary secretion,KEGG Adjusted 1.123,536.4845735286438,-4.6629367034256594e-14
-Salmonella infection,KEGG Adjusted 1.123,680.8058510473583,-6.005297269563349e-14
-Selenocompound metabolism,KEGG Adjusted 1.123,685.9482346545476,-6.106226635438363e-14
-Serotonergic synapse,KEGG Adjusted 1.123,389.6951515306322,-3.3843895428089466e-14
-Shigellosis,KEGG Adjusted 1.123,817.8997554172219,-7.149836278586012e-14
+Nitrogen metabolism,KEGG Adjusted 1.123,44.82220773563868,0.0
+Non alcoholic fatty liver disease nafld,KEGG Adjusted 1.123,4.224740793469554,0.0
+Non homologous end joining,KEGG Adjusted 1.123,2.7898935584353612,0.0
+Non small cell lung cancer,KEGG Adjusted 1.123,-0.2756307076508109,0.0
+Notch signaling,KEGG Adjusted 1.123,1.6195526025142348,0.0
+Nucleotide excision repair,KEGG Adjusted 1.123,11.565728283193163,0.0
+Olfactory transduction,KEGG Adjusted 1.123,0.6339736607976583,-2.7617488174755138e-17
+One carbon pool by folate,KEGG Adjusted 1.123,4.652090902078593,0.0
+Oocyte meiosis,KEGG Adjusted 1.123,2.2323039720701003,0.0
+Osteoclast differentiation,KEGG Adjusted 1.123,5.25728697090723,0.0
+Other glycan degradation,KEGG Adjusted 1.123,0.9086963909325368,0.0
+Other types of o glycan biosynthesis,KEGG Adjusted 1.123,8.267147185036837,0.0
+Ovarian steroidogenesis,KEGG Adjusted 1.123,-1.8473776427646076,0.0
+Oxidative phosphorylation,KEGG Adjusted 1.123,-17.16944112182223,0.0
+Oxytocin signaling,KEGG Adjusted 1.123,0.5141238960927649,7.98721600449753e-17
+Pi3k akt signaling,KEGG Adjusted 1.123,0.1408904025034113,0.0
+Ppar signaling,KEGG Adjusted 1.123,38.876715768299945,0.0
+Pancreatic cancer,KEGG Adjusted 1.123,0.2922170876715475,0.0
+Pancreatic secretion,KEGG Adjusted 1.123,-1.303128015710291,0.0
+Pantothenate and coa biosynthesis,KEGG Adjusted 1.123,1.210514693117174,0.0
+Parkinson s disease,KEGG Adjusted 1.123,-6.876450490789978,0.0
+Pathogenic escherichia coli infection,KEGG Adjusted 1.123,2.4232811601773463,0.0
+Pathways in cancer,KEGG Adjusted 1.123,3.050164139369772,0.0
+Pentose and glucuronate interconversions,KEGG Adjusted 1.123,-3.13274353293536,0.0
+Pentose phosphate,KEGG Adjusted 1.123,5.896611257109512,0.0
+Peroxisome,KEGG Adjusted 1.123,-6.458991293877251,0.0
+Pertussis,KEGG Adjusted 1.123,5.3963421278226935,0.0
+Phagosome,KEGG Adjusted 1.123,7.864546683074004,0.0
+Phenylalanine metabolism,KEGG Adjusted 1.123,-1.904697064456718,0.0
+Phenylalanine tyrosine and tryptophan biosynthesis,KEGG Adjusted 1.123,-2.882644886817085,0.0
+Phosphatidylinositol signaling system,KEGG Adjusted 1.123,6.482656172129612,-1.5860328923216522e-16
+Phototransduction,KEGG Adjusted 1.123,-0.6684061035722294,0.0
+Platelet activation,KEGG Adjusted 1.123,1.5715917914352138,0.0
+Porphyrin and chlorophyll metabolism,KEGG Adjusted 1.123,13.912243385306528,0.0
+Primary bile acid biosynthesis,KEGG Adjusted 1.123,-2.6266527026676982,0.0
+Primary immunodeficiency,KEGG Adjusted 1.123,2.768001306090605,0.0
+Prion diseases,KEGG Adjusted 1.123,-5.695901635439977,0.0
+Progesterone mediated oocyte maturation,KEGG Adjusted 1.123,3.026380379756296,0.0
+Prolactin signaling,KEGG Adjusted 1.123,1.6866357814644954,0.0
+Propanoate metabolism,KEGG Adjusted 1.123,-8.890428992622672,0.0
+Prostate cancer,KEGG Adjusted 1.123,3.666881382975436,0.0
+Proteasome,KEGG Adjusted 1.123,16.997604022608574,-5.046468293750712e-16
+Protein digestion and absorption,KEGG Adjusted 1.123,-4.505531843876202,0.0
+Protein export,KEGG Adjusted 1.123,-13.33435989968942,0.0
+Protein processing in endoplasmic reticulum,KEGG Adjusted 1.123,0.5165342375868078,0.0
+Proteoglycans in cancer,KEGG Adjusted 1.123,3.538234904677155,0.0
+Proximal tubule bicarbonate reclamation,KEGG Adjusted 1.123,57.77112369056921,0.0
+Purine metabolism,KEGG Adjusted 1.123,7.3006916316693715,0.0
+Pyrimidine metabolism,KEGG Adjusted 1.123,12.79257247383736,0.0
+Pyruvate metabolism,KEGG Adjusted 1.123,-6.511486051440282,0.0
+Rig i like receptor signaling,KEGG Adjusted 1.123,6.617428723721405,0.0
+Rna degradation,KEGG Adjusted 1.123,14.457479570159478,0.0
+Rna polymerase,KEGG Adjusted 1.123,10.736495201937778,0.0
+Rna transport,KEGG Adjusted 1.123,14.374210797963796,-1.4501119581268598e-31
+Rap1 signaling,KEGG Adjusted 1.123,2.974967233823385,-5.607186993056347e-17
+Ras signaling,KEGG Adjusted 1.123,3.309904760954218,-5.0464682937507114e-17
+Regulation of actin cytoskeleton,KEGG Adjusted 1.123,-2.7268196789251973,0.0
+Regulation of autophagy,KEGG Adjusted 1.123,11.749130578580838,-1.1102230246251563e-15
+Regulation of lipolysis in adipocytes,KEGG Adjusted 1.123,-3.576622540664915,0.0
+Renal cell carcinoma,KEGG Adjusted 1.123,-0.3895642955886451,0.0
+Renin angiotensin system,KEGG Adjusted 1.123,-8.749917724538868,0.0
+Retinol metabolism,KEGG Adjusted 1.123,-3.253665186632875,0.0
+Retrograde endocannabinoid signaling,KEGG Adjusted 1.123,-2.1774820193135205,0.0
+Rheumatoid arthritis,KEGG Adjusted 1.123,0.0,0.0
+Riboflavin metabolism,KEGG Adjusted 1.123,-2.948490264697645,0.0
+Ribosome,KEGG Adjusted 1.123,9.66729697220129,-1.6447748512965286e-16
+Ribosome biogenesis in eukaryotes,KEGG Adjusted 1.123,28.550406145350088,2.7078610356711135e-16
+Snare interactions in vesicular transport,KEGG Adjusted 1.123,-4.216933369460275,0.0
+Salivary secretion,KEGG Adjusted 1.123,18.72610825635514,-7.401486830834377e-16
+Salmonella infection,KEGG Adjusted 1.123,3.2679314193672133,0.0
+Selenocompound metabolism,KEGG Adjusted 1.123,4.198129348721168,0.0
+Serotonergic synapse,KEGG Adjusted 1.123,0.5032801167028073,0.0
+Shigellosis,KEGG Adjusted 1.123,0.2543604812108359,0.0
 Signaling pathways regulating pluripotency of stem cells,KEGG Adjusted 1.123,0.0,0.0
-Small cell lung cancer,KEGG Adjusted 1.123,745.718503300569,-6.50642330710557e-14
-Sphingolipid metabolism,KEGG Adjusted 1.123,632.2484875231634,-5.602753403340908e-14
-Sphingolipid signaling,KEGG Adjusted 1.123,308.2887198152707,-2.6962559169468094e-14
-Spliceosome,KEGG Adjusted 1.123,811.4944144130485,-7.296962016811144e-14
-Staphylococcus aureus infection,KEGG Adjusted 1.123,524.9282781397097,-4.6629367034256594e-14
-Starch and sucrose metabolism,KEGG Adjusted 1.123,571.5070373483458,-4.9196121182931264e-14
-Steroid biosynthesis,KEGG Adjusted 1.123,798.1474904055568,-6.85725985797891e-14
-Steroid hormone biosynthesis,KEGG Adjusted 1.123,492.8329768285102,-4.2311833049603204e-14
-Sulfur metabolism,KEGG Adjusted 1.123,805.495002514297,-6.90805437544542e-14
-Sulfur relay system,KEGG Adjusted 1.123,881.533316282659,-7.771561172376098e-14
-Synaptic vesicle cycle,KEGG Adjusted 1.123,624.2344884707533,-5.5511151231257846e-14
-Synthesis and degradation of ketone bodies,KEGG Adjusted 1.123,737.9311187612096,-6.217248937900879e-14
-Systemic lupus erythematosus,KEGG Adjusted 1.123,878.4018314951138,-7.771561172376098e-14
-Tgf beta signaling,KEGG Adjusted 1.123,227.89180625148097,-1.9769760877097092e-14
-Tnf signaling,KEGG Adjusted 1.123,759.5639454140494,-6.683542608243445e-14
-T cell receptor signaling,KEGG Adjusted 1.123,684.4611696620527,-6.019590734672817e-14
-Taste transduction,KEGG Adjusted 1.123,466.0692865526296,-4.1846867851255924e-14
-Taurine and hypotaurine metabolism,KEGG Adjusted 1.123,560.6787359574631,-4.9455389278756997e-14
-Terpenoid backbone biosynthesis,KEGG Adjusted 1.123,844.1780193939741,-7.401486830834379e-14
-Thiamine metabolism,KEGG Adjusted 1.123,892.9343538250064,-7.771561172376098e-14
-Thyroid cancer,KEGG Adjusted 1.123,770.1164297879241,-6.800116025829086e-14
-Thyroid hormone signaling,KEGG Adjusted 1.123,632.7217846029303,-5.5172151834425736e-14
-Thyroid hormone synthesis,KEGG Adjusted 1.123,206.48138215581687,-1.942890293094025e-14
-Tight junction,KEGG Adjusted 1.123,502.44391994995647,-4.373469647612459e-14
-Toll like receptor signaling,KEGG Adjusted 1.123,404.8981600816916,-3.601455177442582e-14
-Toxoplasmosis,KEGG Adjusted 1.123,797.2608591700354,-7.085835186578205e-14
-Transcriptional misregulation in cancer,KEGG Adjusted 1.123,550.5820183653575,-4.862652800592865e-14
-Tryptophan metabolism,KEGG Adjusted 1.123,561.4744135143486,-4.7632149121014796e-14
-Tuberculosis,KEGG Adjusted 1.123,-287.8986567249284,2.41186381211672e-14
-Type ii diabetes mellitus,KEGG Adjusted 1.123,845.7904031884677,-7.771561172376098e-14
-Type i diabetes mellitus,KEGG Adjusted 1.123,565.2613902267548,-4.8798174803291776e-14
-Tyrosine metabolism,KEGG Adjusted 1.123,611.7320920345392,-5.2412854418350436e-14
-Ubiquinone and other terpenoid quinone biosynthesis,KEGG Adjusted 1.123,848.8922408696883,-7.771561172376098e-14
-Ubiquitin mediated proteolysis,KEGG Adjusted 1.123,732.6377986532962,-6.580299970771003e-14
-Vegf signaling,KEGG Adjusted 1.123,662.2329411043845,-5.795740535331327e-14
-Valine leucine and isoleucine biosynthesis,KEGG Adjusted 1.123,907.665519305966,-7.771561172376098e-14
-Valine leucine and isoleucine degradation,KEGG Adjusted 1.123,825.6475880398648,-7.095773244343392e-14
-Vascular smooth muscle contraction,KEGG Adjusted 1.123,904.8666369386034,-7.771561172376098e-14
-Vasopressin regulated water reabsorption,KEGG Adjusted 1.123,458.1513270386531,-4.170105994933516e-14
-Vibrio cholerae infection,KEGG Adjusted 1.123,702.0537173153369,-6.217248937900879e-14
-Viral carcinogenesis,KEGG Adjusted 1.123,617.9925388204236,-5.4702736407501653e-14
-Viral myocarditis,KEGG Adjusted 1.123,525.9039402732787,-4.6629367034256594e-14
-Vitamin b6 metabolism,KEGG Adjusted 1.123,703.4359950941566,-6.217248937900879e-14
-Vitamin digestion and absorption,KEGG Adjusted 1.123,505.8310168626949,-4.533410683886056e-14
-Wnt signaling,KEGG Adjusted 1.123,254.6380787125927,-2.3140041693029955e-14
-Alpha linolenic acid metabolism,KEGG Adjusted 1.123,329.07674310621024,-2.8260222445003993e-14
-Beta alanine metabolism,KEGG Adjusted 1.123,640.1707362009868,-5.4858078863831265e-14
-Camp signaling,KEGG Adjusted 1.123,271.26528476779635,-2.4233900429989983e-14
-Cgmp pkg signaling,KEGG Adjusted 1.123,185.3886597717056,-1.6773153609444815e-14
-Mrna surveillance,KEGG Adjusted 1.123,695.9429901982838,-6.217248937900879e-14
-Mtor signaling,KEGG Adjusted 1.123,-75.15158533211421,6.252980253635941e-15
-P53 signaling,KEGG Adjusted 1.123,528.1610014644268,-4.6629367034256594e-14
+Small cell lung cancer,KEGG Adjusted 1.123,-1.7608533630846974,0.0
+Sphingolipid metabolism,KEGG Adjusted 1.123,4.226504046634895,0.0
+Sphingolipid signaling,KEGG Adjusted 1.123,0.6025253187348785,0.0
+Spliceosome,KEGG Adjusted 1.123,23.147249288733686,8.47498492080272e-17
+Staphylococcus aureus infection,KEGG Adjusted 1.123,3.0660006497182835,0.0
+Starch and sucrose metabolism,KEGG Adjusted 1.123,1.6102939320753822,0.0
+Steroid biosynthesis,KEGG Adjusted 1.123,-7.839225748853893,0.0
+Steroid hormone biosynthesis,KEGG Adjusted 1.123,-0.0836397158815052,0.0
+Sulfur metabolism,KEGG Adjusted 1.123,-3.826764589833437,0.0
+Sulfur relay system,KEGG Adjusted 1.123,23.37938587290129,-1.850371707708594e-15
+Synaptic vesicle cycle,KEGG Adjusted 1.123,-6.618843906001482,0.0
+Synthesis and degradation of ketone bodies,KEGG Adjusted 1.123,-0.8798110381907106,0.0
+Systemic lupus erythematosus,KEGG Adjusted 1.123,-8.192759313022695,0.0
+Tgf beta signaling,KEGG Adjusted 1.123,4.085343523598838,0.0
+Tnf signaling,KEGG Adjusted 1.123,1.26296333139203,0.0
+T cell receptor signaling,KEGG Adjusted 1.123,2.397493250115912,0.0
+Taste transduction,KEGG Adjusted 1.123,-7.143639638967969,0.0
+Taurine and hypotaurine metabolism,KEGG Adjusted 1.123,1.8752020168927104,0.0
+Terpenoid backbone biosynthesis,KEGG Adjusted 1.123,4.730603190178892,0.0
+Thiamine metabolism,KEGG Adjusted 1.123,14.113000625944386,0.0
+Thyroid cancer,KEGG Adjusted 1.123,5.117377465311719,0.0
+Thyroid hormone signaling,KEGG Adjusted 1.123,-1.4091909799910842,0.0
+Thyroid hormone synthesis,KEGG Adjusted 1.123,16.885113047823065,0.0
+Tight junction,KEGG Adjusted 1.123,1.4999937498878215,0.0
+Toll like receptor signaling,KEGG Adjusted 1.123,3.851997889780644,0.0
+Toxoplasmosis,KEGG Adjusted 1.123,6.630874374434207,0.0
+Transcriptional misregulation in cancer,KEGG Adjusted 1.123,8.988016690228545,-1.2404726532124656e-16
+Tryptophan metabolism,KEGG Adjusted 1.123,-0.4221145710399833,0.0
+Tuberculosis,KEGG Adjusted 1.123,-3.225598699000221,0.0
+Type ii diabetes mellitus,KEGG Adjusted 1.123,0.0,0.0
+Type i diabetes mellitus,KEGG Adjusted 1.123,2.5908032103848577,0.0
+Tyrosine metabolism,KEGG Adjusted 1.123,-2.0078030387952728,0.0
+Ubiquinone and other terpenoid quinone biosynthesis,KEGG Adjusted 1.123,-33.60984010174361,0.0
+Ubiquitin mediated proteolysis,KEGG Adjusted 1.123,9.279769399340465,0.0
+Vegf signaling,KEGG Adjusted 1.123,4.468659556658103,0.0
+Valine leucine and isoleucine biosynthesis,KEGG Adjusted 1.123,1.2771791092907965,0.0
+Valine leucine and isoleucine degradation,KEGG Adjusted 1.123,-3.0364229383464045,0.0
+Vascular smooth muscle contraction,KEGG Adjusted 1.123,7.353420632618364,0.0
+Vasopressin regulated water reabsorption,KEGG Adjusted 1.123,-0.6591601360001831,0.0
+Vibrio cholerae infection,KEGG Adjusted 1.123,-2.1937619110834796,0.0
+Viral carcinogenesis,KEGG Adjusted 1.123,6.491543772376806,0.0
+Viral myocarditis,KEGG Adjusted 1.123,-0.2918551633088662,0.0
+Vitamin b6 metabolism,KEGG Adjusted 1.123,6.745401288700835,0.0
+Vitamin digestion and absorption,KEGG Adjusted 1.123,-5.769862361500381,0.0
+Wnt signaling,KEGG Adjusted 1.123,0.6706676305199247,0.0
+Alpha linolenic acid metabolism,KEGG Adjusted 1.123,-0.6261193705293701,0.0
+Beta alanine metabolism,KEGG Adjusted 1.123,0.4542946605865778,0.0
+Camp signaling,KEGG Adjusted 1.123,1.9253200442489828,-5.968940992608368e-17
+Cgmp pkg signaling,KEGG Adjusted 1.123,-1.3022637722724684,7.98721600449753e-17
+Mrna surveillance,KEGG Adjusted 1.123,3.5833616910399373,-2.775557561562891e-16
+Mtor signaling,KEGG Adjusted 1.123,-0.7436173938041609,0.0
+P53 signaling,KEGG Adjusted 1.123,-1.899212123721054,0.0
