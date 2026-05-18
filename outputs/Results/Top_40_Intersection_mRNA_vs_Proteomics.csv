@@ -1,0 +1,128 @@
+Cancer,Pathway,Rank_mRNA,PAL_mRNA,Status_mRNA,Rank_Prot,PAL_Prot,Status_Prot,Concordância,Delta_Rank (Prot - mRNA)
+CCRCC,Systemic lupus erythematosus,1,125.49173534814037,Ativada,6,25.24996066987581,Ativada,Igual (Ativada),5
+CCRCC,Type i diabetes mellitus,3,52.153077225837535,Ativada,3,29.36772544879718,Ativada,Igual (Ativada),0
+CCRCC,Asthma,4,51.69085026050912,Ativada,2,30.738480153465517,Ativada,Igual (Ativada),-2
+CCRCC,Butirosin and neomycin biosynthesis,5,44.97822281325453,Ativada,1,32.46450849663117,Ativada,Igual (Ativada),-4
+CCRCC,Antigen processing and presentation,6,33.05125209580436,Ativada,8,22.975876604113033,Ativada,Igual (Ativada),2
+CCRCC,Cell adhesion molecules cams,7,33.04297865635769,Ativada,10,20.685985116706483,Ativada,Igual (Ativada),3
+CCRCC,Allograft rejection,8,32.34219616309707,Ativada,7,24.613887337012898,Ativada,Igual (Ativada),-1
+CCRCC,Primary immunodeficiency,11,29.546945279212338,Ativada,5,26.407357665362493,Ativada,Igual (Ativada),-6
+CCRCC,Leishmaniasis,12,27.22427069732713,Ativada,12,19.104439408587787,Ativada,Igual (Ativada),0
+CCRCC,Inflammatory bowel disease ibd,13,20.905423186492047,Ativada,17,17.508070178496084,Ativada,Igual (Ativada),4
+CCRCC,Leukocyte transendothelial migration,14,20.69850380275687,Ativada,14,18.177377154125985,Ativada,Igual (Ativada),0
+CCRCC,Malaria,15,19.67290458738379,Ativada,13,18.39227429695169,Ativada,Igual (Ativada),-2
+CCRCC,Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,20,16.414125418388117,Ativada,9,20.882248064311906,Ativada,Igual (Ativada),-11
+CCRCC,Histidine metabolism,22,-69.87873767069853,Inibida,21,-43.26362367714485,Inibida,Igual (Inibida),-1
+CCRCC,Butanoate metabolism,27,-83.56363701139756,Inibida,37,-79.19508707122907,Inibida,Igual (Inibida),10
+CCRCC,Glyoxylate and dicarboxylate metabolism,28,-84.1349675897333,Inibida,31,-73.3375609045718,Inibida,Igual (Inibida),3
+CCRCC,Fatty acid elongation,29,-85.42507776526976,Inibida,32,-73.59679226428337,Inibida,Igual (Inibida),3
+CCRCC,Collecting duct acid secretion,30,-85.60899722472718,Inibida,26,-49.70216128411525,Inibida,Igual (Inibida),-4
+CCRCC,Synthesis and degradation of ketone bodies,31,-89.52030947842607,Inibida,29,-68.60333683204703,Inibida,Igual (Inibida),-2
+CCRCC,Lysine biosynthesis,32,-91.32329474859644,Inibida,39,-96.57192219298652,Inibida,Igual (Inibida),7
+CCRCC,Valine leucine and isoleucine degradation,34,-97.60013346288622,Inibida,35,-78.36443818283203,Inibida,Igual (Inibida),1
+CCRCC,Glycine serine and threonine metabolism,35,-97.76459343095247,Inibida,30,-70.04570255939484,Inibida,Igual (Inibida),-5
+CCRCC,Citrate cycle tca cycle,36,-99.37631946288336,Inibida,34,-77.16173341477901,Inibida,Igual (Inibida),-2
+CCRCC,Propanoate metabolism,37,-103.22642614392956,Inibida,38,-86.02565027560227,Inibida,Igual (Inibida),1
+CCRCC,Lysine degradation,38,-108.1593585005834,Inibida,36,-78.89593342057424,Inibida,Igual (Inibida),-2
+CCRCC,D arginine and d ornithine metabolism,40,-277.16986865841665,Inibida,40,-165.48714454825932,Inibida,Igual (Inibida),0
+HNSCC,Dna replication,3,45.83919089294196,Ativada,2,19.166772987224594,Ativada,Igual (Ativada),-1
+HNSCC,Amoebiasis,5,41.22225344753316,Ativada,8,14.460314089212504,Ativada,Igual (Ativada),3
+HNSCC,Mismatch repair,6,36.423540008969326,Ativada,9,13.139174589039497,Ativada,Igual (Ativada),3
+HNSCC,Systemic lupus erythematosus,7,35.83848220999115,Ativada,33,-49.628259647611046,Inibida,"Diferente (Ativada num, Inibida noutro) - mRNA:Ativada Protein:Inibida",26
+HNSCC,Legionellosis,9,33.62583308190625,Ativada,11,12.531334615328126,Ativada,Igual (Ativada),2
+HNSCC,Mineral absorption,11,33.520721431462604,Ativada,4,17.488784658545857,Ativada,Igual (Ativada),-7
+HNSCC,Type i diabetes mellitus,12,32.750272518495706,Ativada,19,10.714961080076897,Ativada,Igual (Ativada),7
+HNSCC,Malaria,16,29.7004015335362,Ativada,6,15.789487247234252,Ativada,Igual (Ativada),-10
+HNSCC,Butanoate metabolism,23,-18.97173204465208,Inibida,25,-38.61244171956485,Inibida,Igual (Inibida),2
+HNSCC,Valine leucine and isoleucine degradation,24,-20.614551433476553,Inibida,29,-45.385233019304785,Inibida,Igual (Inibida),5
+HNSCC,Propanoate metabolism,27,-23.991500462398868,Inibida,32,-47.99783405809461,Inibida,Igual (Inibida),5
+HNSCC,Synthesis and degradation of ketone bodies,31,-27.96915020513361,Inibida,34,-50.859104083318186,Inibida,Igual (Inibida),3
+HNSCC,Histidine metabolism,32,-28.842554707726325,Inibida,23,-34.04866415876207,Inibida,Igual (Inibida),-9
+HNSCC,Vascular smooth muscle contraction,33,-31.075054784043378,Inibida,39,-74.48835833574795,Inibida,Igual (Inibida),6
+HNSCC,Type ii diabetes mellitus,34,-33.64722366212129,Inibida,40,-97.3553757473957,Inibida,Igual (Inibida),6
+HNSCC,Cardiac muscle contraction,35,-34.49960025929434,Inibida,31,-47.33591693605007,Inibida,Igual (Inibida),-4
+HNSCC,Metabolism of xenobiotics by cytochrome p450,36,-36.383877067814055,Inibida,21,-33.47336589182478,Inibida,Igual (Inibida),-15
+HNSCC,Chemical carcinogenesis,37,-41.83986294846936,Inibida,24,-35.48747063002874,Inibida,Igual (Inibida),-13
+HNSCC,Hypertrophic cardiomyopathy hcm,39,-66.41212554847483,Inibida,38,-67.75015314058577,Inibida,Igual (Inibida),-1
+HNSCC,Dilated cardiomyopathy,40,-66.41212554847483,Inibida,37,-67.75015314058577,Inibida,Igual (Inibida),-3
+LSCC,Signaling pathways regulating pluripotency of stem cells,1,220.64412324411435,Ativada,17,17.66410529488199,Ativada,Igual (Ativada),16
+LSCC,Dna replication,2,61.10986113312388,Ativada,1,46.75276140403483,Ativada,Igual (Ativada),-1
+LSCC,Mismatch repair,3,45.830679085274326,Ativada,4,32.41356423974312,Ativada,Igual (Ativada),1
+LSCC,Phenylalanine tyrosine and tryptophan biosynthesis,4,38.70680395865108,Ativada,8,24.231831715328767,Ativada,Igual (Ativada),4
+LSCC,Homologous recombination,5,38.27951496976084,Ativada,15,18.757164018500387,Ativada,Igual (Ativada),10
+LSCC,Base excision repair,7,32.62099826500902,Ativada,7,25.992405827228023,Ativada,Igual (Ativada),0
+LSCC,Ribosome biogenesis in eukaryotes,8,32.00529083170402,Ativada,6,29.425730075930147,Ativada,Igual (Ativada),-2
+LSCC,Rna transport,9,30.5568150902015,Ativada,12,21.07817144175859,Ativada,Igual (Ativada),3
+LSCC,One carbon pool by folate,10,29.68200124808385,Ativada,14,20.060857882357087,Ativada,Igual (Ativada),4
+LSCC,Pyrimidine metabolism,13,24.934158659056095,Ativada,16,18.03819989982488,Ativada,Igual (Ativada),3
+LSCC,Nucleotide excision repair,15,24.807750311625025,Ativada,10,21.747946013109537,Ativada,Igual (Ativada),-5
+LSCC,Spliceosome,16,24.375499834399804,Ativada,9,23.61435328658292,Ativada,Igual (Ativada),-7
+LSCC,Non homologous end joining,18,23.17898405020807,Ativada,18,17.34369370579364,Ativada,Igual (Ativada),0
+LSCC,Cyanoamino acid metabolism,19,22.87681527854338,Ativada,20,16.00552931751132,Ativada,Igual (Ativada),1
+LSCC,Protein export,20,21.3835523548615,Ativada,2,34.90233438820546,Ativada,Igual (Ativada),-18
+LSCC,Hypertrophic cardiomyopathy hcm,22,-23.073557736234427,Inibida,37,-46.351466396474464,Inibida,Igual (Inibida),15
+LSCC,Dilated cardiomyopathy,23,-23.073557736234427,Inibida,38,-46.351466396474464,Inibida,Igual (Inibida),15
+LSCC,Lysine biosynthesis,24,-23.1841451063596,Inibida,30,-31.24645704966747,Inibida,Igual (Inibida),6
+LSCC,Thyroid hormone synthesis,26,-23.770963483201104,Inibida,36,-44.36597088737126,Inibida,Igual (Inibida),10
+LSCC,Synaptic vesicle cycle,31,-26.941224259106615,Inibida,21,-26.449007615023344,Inibida,Igual (Inibida),-10
+LSCC,Biotin metabolism,34,-30.263715322438728,Inibida,35,-44.17919869953956,Inibida,Igual (Inibida),1
+LSCC,Cardiac muscle contraction,36,-38.08897208073428,Inibida,34,-43.25445958851853,Inibida,Igual (Inibida),-2
+LSCC,Staphylococcus aureus infection,38,-41.83236907628498,Inibida,27,-29.30170024281667,Inibida,Igual (Inibida),-11
+LSCC,Systemic lupus erythematosus,39,-60.699401670614506,Inibida,39,-48.0637527607387,Inibida,Igual (Inibida),0
+LSCC,Vascular smooth muscle contraction,40,-69.24806566243902,Inibida,40,-73.71436792258832,Inibida,Igual (Inibida),0
+LUAD,Mineral absorption,1,42.32275644480049,Ativada,4,23.44664300514941,Ativada,Igual (Ativada),3
+LUAD,Phenylalanine tyrosine and tryptophan biosynthesis,2,35.0094478318386,Ativada,2,24.962175961215692,Ativada,Igual (Ativada),0
+LUAD,Dna replication,3,26.699334624745543,Ativada,8,19.372766152036395,Ativada,Igual (Ativada),5
+LUAD,Valine leucine and isoleucine biosynthesis,4,26.4711653944282,Ativada,9,17.674580446875176,Ativada,Igual (Ativada),5
+LUAD,Protein export,5,22.96997048292073,Ativada,1,31.766922493558507,Ativada,Igual (Ativada),-4
+LUAD,One carbon pool by folate,7,22.32942835851627,Ativada,18,13.191095110433684,Ativada,Igual (Ativada),11
+LUAD,Signaling pathways regulating pluripotency of stem cells,8,21.465693743689116,Ativada,33,-29.77210466250871,Inibida,"Diferente (Ativada num, Inibida noutro) - mRNA:Ativada Protein:Inibida",25
+LUAD,Base excision repair,10,19.432788677688592,Ativada,19,13.00167043480811,Ativada,Igual (Ativada),9
+LUAD,Mismatch repair,14,17.010226672255936,Ativada,6,20.48543834281254,Ativada,Igual (Ativada),-8
+LUAD,Non homologous end joining,15,16.256946680621347,Ativada,13,15.031809547395955,Ativada,Igual (Ativada),-2
+LUAD,Leukocyte transendothelial migration,21,-20.936770858610405,Inibida,22,-22.886061897826565,Inibida,Igual (Inibida),1
+LUAD,Hypertrophic cardiomyopathy hcm,23,-21.696677485772582,Inibida,38,-37.497116633858454,Inibida,Igual (Inibida),15
+LUAD,Dilated cardiomyopathy,24,-21.696677485772582,Inibida,37,-37.497116633858454,Inibida,Igual (Inibida),13
+LUAD,Small cell lung cancer,26,-22.352183146962673,Inibida,24,-23.209788129496385,Inibida,Igual (Inibida),-2
+LUAD,Salivary secretion,28,-23.074461719906168,Inibida,26,-23.324634382892715,Inibida,Igual (Inibida),-2
+LUAD,Complement and coagulation cascades,29,-24.67967397319226,Inibida,21,-22.015816392114715,Inibida,Igual (Inibida),-8
+LUAD,Cell adhesion molecules cams,31,-25.113368521183343,Inibida,28,-25.62117035427792,Inibida,Igual (Inibida),-3
+LUAD,Huntington s disease,33,-27.538664784818735,Inibida,34,-31.10863547411702,Inibida,Igual (Inibida),1
+LUAD,Systemic lupus erythematosus,34,-29.296727081057384,Inibida,39,-40.36657667260968,Inibida,Igual (Inibida),5
+LUAD,Staphylococcus aureus infection,36,-31.88943796157387,Inibida,29,-27.143910229883065,Inibida,Igual (Inibida),-7
+LUAD,Cardiac muscle contraction,39,-37.353178868798985,Inibida,35,-33.27333527338953,Inibida,Igual (Inibida),-4
+LUAD,Vascular smooth muscle contraction,40,-60.22820157767489,Inibida,40,-54.13867436304454,Inibida,Igual (Inibida),0
+PDAC,Vascular smooth muscle contraction,2,59.97971534982373,Ativada,3,16.358697082131712,Ativada,Igual (Ativada),1
+PDAC,Butirosin and neomycin biosynthesis,3,55.3384961513664,Ativada,1,31.702545566951223,Ativada,Igual (Ativada),-2
+PDAC,Ecm receptor interaction,4,49.54048825907715,Ativada,16,6.930805660058528,Ativada,Igual (Ativada),12
+PDAC,Small cell lung cancer,5,48.09534012161531,Ativada,8,10.107199978720375,Ativada,Igual (Ativada),3
+PDAC,Cardiac muscle contraction,7,42.483757860976056,Ativada,7,11.532311446519202,Ativada,Igual (Ativada),0
+PDAC,Shigellosis,8,39.03281823963639,Ativada,4,14.445318408599734,Ativada,Igual (Ativada),-4
+PDAC,Riboflavin metabolism,11,35.45542225226456,Ativada,15,7.011095512002928,Ativada,Igual (Ativada),4
+PDAC,Mucin type o glycan biosynthesis,12,34.71629332849213,Ativada,11,8.940626694798,Ativada,Igual (Ativada),-1
+PDAC,Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,13,34.28481785743429,Ativada,5,12.729567936684337,Ativada,Igual (Ativada),-8
+PDAC,Amino sugar and nucleotide sugar metabolism,15,33.81831595945301,Ativada,9,9.583869226385886,Ativada,Igual (Ativada),-6
+PDAC,Bacterial invasion of epithelial cells,16,33.76678612104451,Ativada,10,9.016518556422003,Ativada,Igual (Ativada),-6
+PDAC,Alzheimer s disease,18,33.53665032047868,Ativada,6,11.80105285236574,Ativada,Igual (Ativada),-12
+PDAC,Biotin metabolism,23,-6.938047970874646,Inibida,28,-20.826860545440955,Inibida,Igual (Inibida),5
+PDAC,Vitamin b6 metabolism,25,-7.446429508177843,Inibida,31,-22.85014401535136,Inibida,Igual (Inibida),6
+UCEC,Valine leucine and isoleucine biosynthesis,1,84.61513504012666,Ativada,20,19.401629399574897,Ativada,Igual (Ativada),19
+UCEC,Mineral absorption,2,79.72121560792719,Ativada,1,81.15744907800448,Ativada,Igual (Ativada),-1
+UCEC,Butirosin and neomycin biosynthesis,3,75.92553715296839,Ativada,2,41.68243989138835,Ativada,Igual (Ativada),-1
+UCEC,Steroid biosynthesis,4,66.68612479408554,Ativada,7,28.903107656672915,Ativada,Igual (Ativada),3
+UCEC,Sulfur metabolism,6,61.07529451723913,Ativada,10,25.44856131991685,Ativada,Igual (Ativada),4
+UCEC,Fatty acid biosynthesis,7,59.20294529231394,Ativada,8,26.677782224678253,Ativada,Igual (Ativada),1
+UCEC,Dna replication,8,57.578151279716955,Ativada,19,19.644476276328906,Ativada,Igual (Ativada),11
+UCEC,Systemic lupus erythematosus,12,54.27819116646248,Ativada,37,-45.78202033256839,Inibida,"Diferente (Ativada num, Inibida noutro) - mRNA:Ativada Protein:Inibida",25
+UCEC,Protein export,16,52.38660904889868,Ativada,3,41.631096046873125,Ativada,Igual (Ativada),-13
+UCEC,Alzheimer s disease,19,50.46571337596271,Ativada,36,-38.451151666698735,Inibida,"Diferente (Ativada num, Inibida noutro) - mRNA:Ativada Protein:Inibida",17
+UCEC,Synaptic vesicle cycle,21,-6.589039357935546,Inibida,22,-21.374407691691076,Inibida,Igual (Inibida),1
+UCEC,Dilated cardiomyopathy,22,-7.780811555116212,Inibida,29,-25.289587316429383,Inibida,Igual (Inibida),7
+UCEC,Hypertrophic cardiomyopathy hcm,23,-7.780811555116212,Inibida,28,-25.289587316429383,Inibida,Igual (Inibida),5
+UCEC,Dorso ventral axis formation,24,-9.559503833640264,Inibida,30,-26.812402116865503,Inibida,Igual (Inibida),6
+UCEC,Cardiac muscle contraction,26,-10.58794315516898,Inibida,35,-37.85746084059306,Inibida,Igual (Inibida),9
+UCEC,Complement and coagulation cascades,27,-10.703907721892476,Inibida,33,-35.70101353994163,Inibida,Igual (Inibida),6
+UCEC,Amyotrophic lateral sclerosis als,36,-21.715786964761225,Inibida,13,24.44115040472528,Ativada,"Diferente (Ativada num, Inibida noutro) - mRNA:Inibida Protein:Ativada",-23
+UCEC,Basal cell carcinoma,38,-31.902577123238903,Inibida,38,-62.7273751442047,Inibida,Igual (Inibida),0
+UCEC,Type ii diabetes mellitus,39,-55.76127094262145,Inibida,39,-82.00533959969376,Inibida,Igual (Inibida),0
+UCEC,Vascular smooth muscle contraction,40,-206.11177721233713,Inibida,40,-120.96277847298742,Inibida,Igual (Inibida),0

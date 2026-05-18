@@ -1,0 +1,1729 @@
+pathway,Median_PAL_mRNA,Estado_mRNA,Median_PAL_Prot,Estado_Prot,Cancer,Transição
+Abc transporters,-9.122680343040559,Inibida,1.728422159254365,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Acute myeloid leukemia,-13.25724813237171,Inibida,8.620805713979934,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Adherens junction,10.151578752387017,Ativada,11.927063858721308,Ativada,CCRCC,Mantém Ativada
+Adipocytokine signaling,-41.45121546075394,Inibida,-23.626911541159274,Inibida,CCRCC,Mantém Inibida
+Adrenergic signaling in cardiomyocytes,-5.581242964124269,Inibida,-1.7536300020726094,Inibida,CCRCC,Mantém Inibida
+African trypanosomiasis,1.4769984700425398,Ativada,11.630868077565566,Ativada,CCRCC,Mantém Ativada
+Alanine aspartate and glutamate metabolism,-46.79725287428977,Inibida,-25.963584659417243,Inibida,CCRCC,Mantém Inibida
+Alcoholism,-3.327393598605993,Inibida,0.7069307274878209,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Aldosterone regulated sodium reabsorption,-39.7244990655402,Inibida,-0.874288761223125,Inibida,CCRCC,Mantém Inibida
+Allograft rejection,32.34219616309707,Ativada,24.613887337012898,Ativada,CCRCC,Mantém Ativada
+Alpha linolenic acid metabolism,-9.838579237047579,Inibida,-17.86499229065374,Inibida,CCRCC,Mantém Inibida
+Alzheimer s disease,-32.80696524521078,Inibida,-7.909129458159556,Inibida,CCRCC,Mantém Inibida
+Amino sugar and nucleotide sugar metabolism,-11.757722491821971,Inibida,4.488235425122198,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Aminoacyl trna biosynthesis,-13.562861354053062,Inibida,-37.82405477056014,Inibida,CCRCC,Mantém Inibida
+Amoebiasis,18.432778795297892,Ativada,11.563981711959801,Ativada,CCRCC,Mantém Ativada
+Amphetamine addiction,-9.445227128184218,Inibida,-1.0280158497062102,Inibida,CCRCC,Mantém Inibida
+Ampk signaling,1.0987827625315156,Ativada,-4.585756009918702,Inibida,CCRCC,Inverte (Ativada -> Inibida)
+Amyotrophic lateral sclerosis als,-0.8161830692269101,Inibida,-8.323894737424173,Inibida,CCRCC,Mantém Inibida
+Antigen processing and presentation,33.05125209580436,Ativada,22.975876604113033,Ativada,CCRCC,Mantém Ativada
+Apoptosis,0.13747507589100524,Ativada,11.671731622101216,Ativada,CCRCC,Mantém Ativada
+Arachidonic acid metabolism,-15.269743166851953,Inibida,-9.098336360062259,Inibida,CCRCC,Mantém Inibida
+Arginine and proline metabolism,-71.66110080393804,Inibida,-42.878311659160445,Inibida,CCRCC,Mantém Inibida
+Arrhythmogenic right ventricular cardiomyopathy arvc,-16.103887242888973,Inibida,17.838590989606004,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Ascorbate and aldarate metabolism,-35.71195309059212,Inibida,-13.143299203482078,Inibida,CCRCC,Mantém Inibida
+Asthma,51.69085026050912,Ativada,30.738480153465517,Ativada,CCRCC,Mantém Ativada
+Autoimmune thyroid disease,5.714774629441344,Ativada,12.802872436410182,Ativada,CCRCC,Mantém Ativada
+Axon guidance,-4.579471787204776,Inibida,-6.944219076172176,Inibida,CCRCC,Mantém Inibida
+B cell receptor signaling,0.13445918849594196,Ativada,12.53121046478702,Ativada,CCRCC,Mantém Ativada
+Bacterial invasion of epithelial cells,9.027794495135026,Ativada,9.796328621549652,Ativada,CCRCC,Mantém Ativada
+Basal cell carcinoma,-0.8953014063986079,Inibida,-0.1004821242170268,Inibida,CCRCC,Mantém Inibida
+Basal transcription factors,-10.944202588342712,Inibida,4.561423030706603,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Base excision repair,-1.515328166264147,Inibida,13.005334241232234,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Beta alanine metabolism,-62.48468613815248,Inibida,-37.690350791149655,Inibida,CCRCC,Mantém Inibida
+Bile secretion,-12.270559514977673,Inibida,9.955515025389673,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Biosynthesis of unsaturated fatty acids,-42.7621569911547,Inibida,-28.14234416025969,Inibida,CCRCC,Mantém Inibida
+Biotin metabolism,-80.57308112049505,Inibida,-29.93878162679943,Inibida,CCRCC,Mantém Inibida
+Bladder cancer,-6.583478586452507,Inibida,7.596784170143238,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Butanoate metabolism,-83.56363701139756,Inibida,-79.19508707122907,Inibida,CCRCC,Mantém Inibida
+Butirosin and neomycin biosynthesis,44.97822281325453,Ativada,32.46450849663117,Ativada,CCRCC,Mantém Ativada
+Caffeine metabolism,-3.7625656748593315,Inibida,3.330909161155632,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Calcium signaling,-10.048063817814104,Inibida,-1.316676368482932,Inibida,CCRCC,Mantém Inibida
+Camp signaling,-5.259440051796881,Inibida,2.4633433890703227,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Carbohydrate digestion and absorption,13.10722495873914,Ativada,18.050957556029914,Ativada,CCRCC,Mantém Ativada
+Cardiac muscle contraction,18.033790809778452,Ativada,-6.947893190319135,Inibida,CCRCC,Inverte (Ativada -> Inibida)
+Cell adhesion molecules cams,33.04297865635769,Ativada,20.685985116706483,Ativada,CCRCC,Mantém Ativada
+Cell cycle,-1.303767539823267,Inibida,-5.785342907082073,Inibida,CCRCC,Mantém Inibida
+Central carbon metabolism in cancer,1.0710763565574553,Ativada,10.785929317150028,Ativada,CCRCC,Mantém Ativada
+Cgmp pkg signaling,0.5615065013939142,Ativada,5.118325716739908,Ativada,CCRCC,Mantém Ativada
+Chagas disease american trypanosomiasis,4.094471667301175,Ativada,9.572867148957588,Ativada,CCRCC,Mantém Ativada
+Chemical carcinogenesis,-34.66801412183736,Inibida,-23.906589488642652,Inibida,CCRCC,Mantém Inibida
+Chemokine signaling,7.933461290467605,Ativada,7.8745789501735866,Ativada,CCRCC,Mantém Ativada
+Choline metabolism in cancer,-6.266421036055323,Inibida,13.560795919265754,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Cholinergic synapse,-1.6983387177588207,Inibida,3.6266880310381753,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Chronic myeloid leukemia,-6.960982790213778,Inibida,9.518392526642831,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Circadian entrainment,-7.127867796557159,Inibida,-2.8792679858660555,Inibida,CCRCC,Mantém Inibida
+Circadian rhythm,5.293527514653257,Ativada,2.8386581042797143,Ativada,CCRCC,Mantém Ativada
+Citrate cycle tca cycle,-99.37631946288337,Inibida,-77.16173341477901,Inibida,CCRCC,Mantém Inibida
+Cocaine addiction,-0.28028105210355936,Inibida,1.8823786481683333,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Collecting duct acid secretion,-85.60899722472718,Inibida,-49.70216128411525,Inibida,CCRCC,Mantém Inibida
+Colorectal cancer,-11.769454205866566,Inibida,9.376695856516179,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Complement and coagulation cascades,31.724475822029913,Ativada,8.159799006644693,Ativada,CCRCC,Mantém Ativada
+Cyanoamino acid metabolism,-62.15791068779447,Inibida,-33.343077666912706,Inibida,CCRCC,Mantém Inibida
+Cysteine and methionine metabolism,-36.63871202181836,Inibida,-5.485820059188763,Inibida,CCRCC,Mantém Inibida
+Cytokine cytokine receptor interaction,5.1941223161017245,Ativada,-3.732705489785638,Inibida,CCRCC,Inverte (Ativada -> Inibida)
+Cytosolic dna sensing,10.534115348142555,Ativada,9.580117486014235,Ativada,CCRCC,Mantém Ativada
+D arginine and d ornithine metabolism,-277.16986865841665,Inibida,-165.48714454825932,Inibida,CCRCC,Mantém Inibida
+D glutamine and d glutamate metabolism,-53.57970825924143,Inibida,-43.99324355859733,Inibida,CCRCC,Mantém Inibida
+Dilated cardiomyopathy,-0.9405233469863139,Inibida,-9.438261895989692,Inibida,CCRCC,Mantém Inibida
+Dna replication,13.421045322620973,Ativada,29.18716593423979,Ativada,CCRCC,Mantém Ativada
+Dopaminergic synapse,2.1409663034498454,Ativada,4.314945650655119,Ativada,CCRCC,Mantém Ativada
+Dorso ventral axis formation,15.229466990515366,Ativada,9.109038254941233,Ativada,CCRCC,Mantém Ativada
+Drug metabolism cytochrome p450,-30.761802338410988,Inibida,-14.778801812531071,Inibida,CCRCC,Mantém Inibida
+Drug metabolism other enzymes,-18.668317208795003,Inibida,-6.383043244450372,Inibida,CCRCC,Mantém Inibida
+Ecm receptor interaction,6.957928425976958,Ativada,2.957412596752575,Ativada,CCRCC,Mantém Ativada
+Endocrine and other factor regulated calcium reabsorption,-48.21043170256183,Inibida,-18.794237226526512,Inibida,CCRCC,Mantém Inibida
+Endocytosis,-39.7587834403634,Inibida,-15.152843225517994,Inibida,CCRCC,Mantém Inibida
+Endometrial cancer,-4.168373914544408,Inibida,12.450884279667505,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Epithelial cell signaling in helicobacter pylori infection,-2.338500083311268,Inibida,11.98267461830969,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Epstein barr virus infection,-1.9903797042127997,Inibida,12.520504397675037,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Erbb signaling,-14.926717945506063,Inibida,3.1570559357477452,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Estrogen signaling,-0.2464607925535433,Inibida,8.206137655836585,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Ether lipid metabolism,-3.680079609029967,Inibida,-5.821049556858522,Inibida,CCRCC,Mantém Inibida
+Fanconi anemia,-0.4016401037667982,Inibida,-1.4883935768522834,Inibida,CCRCC,Mantém Inibida
+Fat digestion and absorption,0.2414738892676219,Ativada,-5.674097917253407,Inibida,CCRCC,Inverte (Ativada -> Inibida)
+Fatty acid biosynthesis,-41.16904604003117,Inibida,-29.49953421811566,Inibida,CCRCC,Mantém Inibida
+Fatty acid degradation,-66.21245330447329,Inibida,-53.76503042134748,Inibida,CCRCC,Mantém Inibida
+Fatty acid elongation,-85.42507776526976,Inibida,-73.59679226428337,Inibida,CCRCC,Mantém Inibida
+Fc epsilon ri signaling,-6.6604200918935454,Inibida,9.607009730073429,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Fc gamma r mediated phagocytosis,5.126948137371233,Ativada,7.828840235653844,Ativada,CCRCC,Mantém Ativada
+Focal adhesion,4.9044333973067,Ativada,7.3934241139308075,Ativada,CCRCC,Mantém Ativada
+Folate biosynthesis,-54.72880923548939,Inibida,-30.462752524383657,Inibida,CCRCC,Mantém Inibida
+Foxo signaling,2.9277960128868896,Ativada,-3.0723781056988684,Inibida,CCRCC,Inverte (Ativada -> Inibida)
+Fructose and mannose metabolism,-18.55388265857889,Inibida,-2.056981595212621,Inibida,CCRCC,Mantém Inibida
+Gabaergic synapse,1.3482075828822033,Ativada,-1.0233419738507765,Inibida,CCRCC,Inverte (Ativada -> Inibida)
+Galactose metabolism,-22.809766745966797,Inibida,-10.19500834342023,Inibida,CCRCC,Mantém Inibida
+Gap junction,2.852214554411397,Ativada,-3.9313750063848127,Inibida,CCRCC,Inverte (Ativada -> Inibida)
+Gastric acid secretion,-33.8775348024642,Inibida,-13.961971492227388,Inibida,CCRCC,Mantém Inibida
+Glioma,-14.2649785391823,Inibida,0.9830300046056614,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Glucagon signaling,-2.5806889246738662,Inibida,3.903263089298132,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Glutamatergic synapse,-5.9837449538187,Inibida,2.3708724581380007,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Glutathione metabolism,-34.97864277628401,Inibida,-18.553891893951096,Inibida,CCRCC,Mantém Inibida
+Glycerolipid metabolism,-32.30508825363056,Inibida,-16.42509855845406,Inibida,CCRCC,Mantém Inibida
+Glycerophospholipid metabolism,-19.427891577061917,Inibida,-7.8803952147345555,Inibida,CCRCC,Mantém Inibida
+Glycine serine and threonine metabolism,-97.76459343095249,Inibida,-70.04570255939484,Inibida,CCRCC,Mantém Inibida
+Glycolysis gluconeogenesis,-44.68067000396469,Inibida,-21.509212623100836,Inibida,CCRCC,Mantém Inibida
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,16.414125418388117,Ativada,20.882248064311902,Ativada,CCRCC,Mantém Ativada
+Glycosaminoglycan biosynthesis heparan sulfate heparin,-13.065585117534411,Inibida,0.8300984205245721,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Glycosaminoglycan biosynthesis keratan sulfate,-15.915618384795685,Inibida,9.109819062574818,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Glycosaminoglycan degradation,-18.92587341757806,Inibida,-25.87682860435725,Inibida,CCRCC,Mantém Inibida
+Glycosphingolipid biosynthesis ganglio series,-8.674990079282864,Inibida,-4.711602946868192,Inibida,CCRCC,Mantém Inibida
+Glycosphingolipid biosynthesis globo series,-11.062437013299704,Inibida,-8.83173240426774,Inibida,CCRCC,Mantém Inibida
+Glycosphingolipid biosynthesis lacto and neolacto series,-12.185519518150173,Inibida,1.7448380496690303,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Glycosylphosphatidylinositol gpi anchor biosynthesis,-14.774769740473268,Inibida,7.6978924041704495,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Glyoxylate and dicarboxylate metabolism,-84.1349675897333,Inibida,-73.3375609045718,Inibida,CCRCC,Mantém Inibida
+Gnrh signaling,-6.39712072394197,Inibida,2.7008714438791683,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Graft versus host disease,5.714774629441344,Ativada,12.802872436410182,Ativada,CCRCC,Mantém Ativada
+Hedgehog signaling,7.2275603037314236,Ativada,3.8892007284242833,Ativada,CCRCC,Mantém Ativada
+Hematopoietic cell lineage,14.739427148908838,Ativada,9.797422856347909,Ativada,CCRCC,Mantém Ativada
+Hepatitis b,-0.7295356162069488,Inibida,14.112300679518494,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Hepatitis c,3.5981546947731933,Ativada,15.05603569360317,Ativada,CCRCC,Mantém Ativada
+Herpes simplex infection,-4.96322826789752,Inibida,-8.552704603585902,Inibida,CCRCC,Mantém Inibida
+Hif 1 signaling,-8.530943200224474,Inibida,6.373260414916569,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Hippo signaling,2.570853643286823,Ativada,0.7462355562508864,Ativada,CCRCC,Mantém Ativada
+Histidine metabolism,-69.87873767069853,Inibida,-43.26362367714485,Inibida,CCRCC,Mantém Inibida
+Homologous recombination,0.5107602773072479,Ativada,11.61202031293706,Ativada,CCRCC,Mantém Ativada
+Htlv i infection,2.5442727377206236,Ativada,3.015261817269904,Ativada,CCRCC,Mantém Ativada
+Huntington s disease,2.4763976136695836,Ativada,14.687357438379781,Ativada,CCRCC,Mantém Ativada
+Hypertrophic cardiomyopathy hcm,-0.9405233469863139,Inibida,-9.438261895989692,Inibida,CCRCC,Mantém Inibida
+Inflammatory bowel disease ibd,20.905423186492047,Ativada,17.508070178496084,Ativada,CCRCC,Mantém Ativada
+Inflammatory mediator regulation of trp channels,-8.24451418586159,Inibida,2.057965932447687,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Influenza a,-5.161032372308434,Inibida,-13.310795276490339,Inibida,CCRCC,Mantém Inibida
+Inositol phosphate metabolism,-19.242329430809185,Inibida,2.4821009456572964,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Insulin secretion,-0.48697880231743224,Inibida,6.178842949877483,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Insulin signaling,-4.758329787061177,Inibida,9.000499532047602,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Intestinal immune network for iga production,15.870520516753206,Ativada,2.5261392788806383,Ativada,CCRCC,Mantém Ativada
+Jak stat signaling,1.1225620094108026,Ativada,4.414966924277009,Ativada,CCRCC,Mantém Ativada
+Legionellosis,30.689839144557762,Ativada,13.015245260564527,Ativada,CCRCC,Mantém Ativada
+Leishmaniasis,27.22427069732713,Ativada,19.104439408587787,Ativada,CCRCC,Mantém Ativada
+Leukocyte transendothelial migration,20.69850380275687,Ativada,18.177377154125985,Ativada,CCRCC,Mantém Ativada
+Linoleic acid metabolism,-1.1996903548652926,Inibida,-9.734751767239372,Inibida,CCRCC,Mantém Inibida
+Lipoic acid metabolism,-21.82881058211672,Inibida,-27.433822682931265,Inibida,CCRCC,Mantém Inibida
+Long term depression,-4.502721056426379,Inibida,1.0836448418902924,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Long term potentiation,-6.655969489358747,Inibida,2.1602682702443445,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Lysine biosynthesis,-91.32329474859644,Inibida,-96.57192219298653,Inibida,CCRCC,Mantém Inibida
+Lysine degradation,-108.15935850058341,Inibida,-78.89593342057424,Inibida,CCRCC,Mantém Inibida
+Lysosome,-15.962587955651657,Inibida,-20.942236974436426,Inibida,CCRCC,Mantém Inibida
+Malaria,19.67290458738379,Ativada,18.39227429695169,Ativada,CCRCC,Mantém Ativada
+Mapk signaling,0.15161178593015087,Ativada,4.120042719573276,Ativada,CCRCC,Mantém Ativada
+Maturity onset diabetes of the young,0.0,Inibida,0.0,Inibida,CCRCC,Mantém Inibida
+Measles,7.984255527697799,Ativada,15.16345578862989,Ativada,CCRCC,Mantém Ativada
+Melanogenesis,-24.87565674562302,Inibida,4.205672613743559,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Melanoma,-7.569065317878046,Inibida,4.408977563080565,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Metabolism of xenobiotics by cytochrome p450,-27.4047725728357,Inibida,-16.189602467899917,Inibida,CCRCC,Mantém Inibida
+Micrornas in cancer,-0.4434379319704454,Inibida,-2.1551823167221356,Inibida,CCRCC,Mantém Inibida
+Mineral absorption,-133.0857409290577,Inibida,-21.474093201831536,Inibida,CCRCC,Mantém Inibida
+Mismatch repair,0.4952147551532429,Ativada,13.39689964945914,Ativada,CCRCC,Mantém Ativada
+Morphine addiction,0.6643843236532623,Ativada,4.096549478230749,Ativada,CCRCC,Mantém Ativada
+Mrna surveillance,-15.519072243777437,Inibida,0.6943589108175794,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Mtor signaling,5.208080221643661,Ativada,-2.2684964623060413,Inibida,CCRCC,Inverte (Ativada -> Inibida)
+Mucin type o glycan biosynthesis,-13.852213985069028,Inibida,8.169093376807176,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+N glycan biosynthesis,-15.409479321089256,Inibida,-0.669834568250654,Inibida,CCRCC,Mantém Inibida
+Natural killer cell mediated cytotoxicity,5.268553457246345,Ativada,11.62505971890998,Ativada,CCRCC,Mantém Ativada
+Neuroactive ligand receptor interaction,-0.7824725338456778,Inibida,-0.598575006129725,Inibida,CCRCC,Mantém Inibida
+Neurotrophin signaling,-7.143771905659323,Inibida,3.971362774134138,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Nf kappa b signaling,-0.07942976259637456,Inibida,9.92629000618684,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Nicotinate and nicotinamide metabolism,-13.563025772160897,Inibida,-6.609893422192204,Inibida,CCRCC,Mantém Inibida
+Nicotine addiction,0.0,Inibida,0.0,Inibida,CCRCC,Mantém Inibida
+Nitrogen metabolism,-17.25044119476346,Inibida,-47.349328085762124,Inibida,CCRCC,Mantém Inibida
+Nod like receptor signaling,4.923032892897559,Ativada,16.277669320176933,Ativada,CCRCC,Mantém Ativada
+Non alcoholic fatty liver disease nafld,2.0113026065065203,Ativada,13.008617943288952,Ativada,CCRCC,Mantém Ativada
+Non homologous end joining,-2.1899178499290555,Inibida,9.886585129835066,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Non small cell lung cancer,-6.609174016524777,Inibida,8.811778217429865,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Notch signaling,4.0604578942019,Ativada,2.77312739438488,Ativada,CCRCC,Mantém Ativada
+Nucleotide excision repair,-0.9363459190092169,Inibida,12.996081584338853,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Olfactory transduction,-0.3959626255049873,Inibida,-0.4992270795422298,Inibida,CCRCC,Mantém Inibida
+One carbon pool by folate,-38.96681223158883,Inibida,-21.686892908992302,Inibida,CCRCC,Mantém Inibida
+Oocyte meiosis,5.5856620773033185,Ativada,2.951596790596895,Ativada,CCRCC,Mantém Ativada
+Osteoclast differentiation,15.57540046196295,Ativada,20.607827183517877,Ativada,CCRCC,Mantém Ativada
+Other glycan degradation,-8.448711282478722,Inibida,-19.30453870120642,Inibida,CCRCC,Mantém Inibida
+Other types of o glycan biosynthesis,0.02035674256685065,Ativada,10.507278887105578,Ativada,CCRCC,Mantém Ativada
+Ovarian steroidogenesis,-12.109999355188574,Inibida,-8.687932278198954,Inibida,CCRCC,Mantém Inibida
+Oxidative phosphorylation,-52.68086511221446,Inibida,-64.6165623369443,Inibida,CCRCC,Mantém Inibida
+Oxytocin signaling,1.7843533777469693,Ativada,1.9985733234385088,Ativada,CCRCC,Mantém Ativada
+P53 signaling,6.226864834361231,Ativada,15.189308646678843,Ativada,CCRCC,Mantém Ativada
+Pancreatic cancer,-11.894518587244285,Inibida,6.091953997296165,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Pancreatic secretion,-3.6600586747494708,Inibida,7.399046510279824,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Pantothenate and coa biosynthesis,-4.843181340804717,Inibida,2.2476143997741787,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Parkinson s disease,-8.101688485124441,Inibida,0.5443797278773093,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Pathogenic escherichia coli infection,-12.020254108177054,Inibida,-9.835776794249078,Inibida,CCRCC,Mantém Inibida
+Pathways in cancer,-6.060070735702283,Inibida,1.2569874653575406,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Pentose and glucuronate interconversions,-45.21477830130972,Inibida,-20.201996617815254,Inibida,CCRCC,Mantém Inibida
+Pentose phosphate,-34.39862124437538,Inibida,-8.469241764814964,Inibida,CCRCC,Mantém Inibida
+Peroxisome,-55.67401855230068,Inibida,-45.12389172338503,Inibida,CCRCC,Mantém Inibida
+Pertussis,-4.23261390876173,Inibida,15.474981050178984,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Phagosome,-18.005614988660422,Inibida,-12.476589419632417,Inibida,CCRCC,Mantém Inibida
+Phenylalanine metabolism,-78.30117997906441,Inibida,-37.66313739214314,Inibida,CCRCC,Mantém Inibida
+Phenylalanine tyrosine and tryptophan biosynthesis,-97.20598428444157,Inibida,-40.06012098598033,Inibida,CCRCC,Mantém Inibida
+Phosphatidylinositol signaling system,-13.467081836850316,Inibida,3.618636276230629,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Phototransduction,-3.5337257243891678,Inibida,-4.946852998967243,Inibida,CCRCC,Mantém Inibida
+Pi3k akt signaling,-0.36746410582376265,Inibida,-0.3358241126012877,Inibida,CCRCC,Mantém Inibida
+Platelet activation,6.599589757757211,Ativada,8.647708688959021,Ativada,CCRCC,Mantém Ativada
+Porphyrin and chlorophyll metabolism,-16.69900021594693,Inibida,-15.754743879037985,Inibida,CCRCC,Mantém Inibida
+Ppar signaling,-24.592016579155434,Inibida,-5.07286241976492,Inibida,CCRCC,Mantém Inibida
+Primary bile acid biosynthesis,-33.20321572292623,Inibida,-26.112912659171087,Inibida,CCRCC,Mantém Inibida
+Primary immunodeficiency,29.546945279212338,Ativada,26.407357665362493,Ativada,CCRCC,Mantém Ativada
+Prion diseases,-6.619463055972759,Inibida,8.129894896854466,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Progesterone mediated oocyte maturation,-1.1051999469606315,Inibida,9.039208860484575,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Prolactin signaling,-1.6096666207190156,Inibida,11.36403170910399,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Propanoate metabolism,-103.22642614392956,Inibida,-86.02565027560227,Inibida,CCRCC,Mantém Inibida
+Prostate cancer,-6.462453133094318,Inibida,7.255958951399642,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Proteasome,-2.077229005555198,Inibida,9.496897535642741,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Protein digestion and absorption,-34.01724895755427,Inibida,-27.035483970551713,Inibida,CCRCC,Mantém Inibida
+Protein export,-13.88793268276113,Inibida,2.4527417879908056,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Protein processing in endoplasmic reticulum,-6.5138481292560755,Inibida,2.7870041957095335,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Proteoglycans in cancer,-8.415616744922868,Inibida,3.9173953356659377,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Proximal tubule bicarbonate reclamation,-53.57970825924143,Inibida,-43.99324355859733,Inibida,CCRCC,Mantém Inibida
+Purine metabolism,-11.751165505809528,Inibida,5.687870341393623,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Pyrimidine metabolism,-5.413288548400795,Inibida,7.154191070805469,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Pyruvate metabolism,-69.81614372044453,Inibida,-42.34504145402868,Inibida,CCRCC,Mantém Inibida
+Rap1 signaling,-0.8993925648606278,Inibida,6.7373878783809715,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Ras signaling,-1.579946601577321,Inibida,3.7870189492829995,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Regulation of actin cytoskeleton,-2.208648070668268,Inibida,-5.142600366905992,Inibida,CCRCC,Mantém Inibida
+Regulation of autophagy,-11.376015427764873,Inibida,1.320890982721391,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Regulation of lipolysis in adipocytes,0.4463230010942263,Ativada,7.662635137664719,Ativada,CCRCC,Mantém Ativada
+Renal cell carcinoma,-5.988319920684432,Inibida,9.286437672498904,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Renin angiotensin system,-42.00676835470709,Inibida,-36.56939337114554,Inibida,CCRCC,Mantém Inibida
+Retinol metabolism,-34.993848155478645,Inibida,-18.756873862254423,Inibida,CCRCC,Mantém Inibida
+Retrograde endocannabinoid signaling,-0.5991521365464167,Inibida,-0.0058410809029149505,Inibida,CCRCC,Mantém Inibida
+Rheumatoid arthritis,4.286080972081008,Ativada,9.602154327307636,Ativada,CCRCC,Mantém Ativada
+Riboflavin metabolism,-15.168960594602607,Inibida,-5.989981119877975,Inibida,CCRCC,Mantém Inibida
+Ribosome,6.289427741383362,Ativada,-2.097979652955865,Inibida,CCRCC,Inverte (Ativada -> Inibida)
+Ribosome biogenesis in eukaryotes,-3.2976580930913295,Inibida,12.255458709413496,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Rig i like receptor signaling,4.910291503885556,Ativada,14.356943348296308,Ativada,CCRCC,Mantém Ativada
+Rna degradation,-4.5425956395685585,Inibida,10.102812038311361,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Rna polymerase,-7.230144761051342,Inibida,6.587389475325285,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Rna transport,-6.6958868766088795,Inibida,6.541108134759868,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Salivary secretion,-16.63709997815235,Inibida,-7.52352574163136,Inibida,CCRCC,Mantém Inibida
+Salmonella infection,3.0607712477883173,Ativada,8.894255837172398,Ativada,CCRCC,Mantém Ativada
+Selenocompound metabolism,-40.02156988359696,Inibida,-24.80597086674003,Inibida,CCRCC,Mantém Inibida
+Serotonergic synapse,1.1416572013530861,Ativada,0.11761123040545976,Ativada,CCRCC,Mantém Ativada
+Shigellosis,3.385040541300725,Ativada,6.870213402789137,Ativada,CCRCC,Mantém Ativada
+Signaling pathways regulating pluripotency of stem cells,0.0,Inibida,0.0,Inibida,CCRCC,Mantém Inibida
+Small cell lung cancer,-4.834220673773256,Inibida,-2.732429757436614,Inibida,CCRCC,Mantém Inibida
+Snare interactions in vesicular transport,-10.755839072207287,Inibida,3.6902076493241545,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Sphingolipid metabolism,-12.85289540058015,Inibida,-8.018633829598404,Inibida,CCRCC,Mantém Inibida
+Sphingolipid signaling,8.514298936713631,Ativada,7.95489648386088,Ativada,CCRCC,Mantém Ativada
+Spliceosome,-10.965431029182229,Inibida,4.190544449497342,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Staphylococcus aureus infection,80.2419995127089,Ativada,12.927139950120473,Ativada,CCRCC,Mantém Ativada
+Starch and sucrose metabolism,-13.382139118649647,Inibida,2.5126526124519746,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Steroid biosynthesis,-26.08533314028127,Inibida,0.47809319749376744,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Steroid hormone biosynthesis,-24.565684533627458,Inibida,-11.605388431580991,Inibida,CCRCC,Mantém Inibida
+Sulfur metabolism,-60.53933512089281,Inibida,-41.45351348891637,Inibida,CCRCC,Mantém Inibida
+Sulfur relay system,-60.17770388924375,Inibida,-34.4999875176768,Inibida,CCRCC,Mantém Inibida
+Synaptic vesicle cycle,-6.687406341628648,Inibida,1.7280328924237773,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Synthesis and degradation of ketone bodies,-89.52030947842607,Inibida,-68.60333683204703,Inibida,CCRCC,Mantém Inibida
+Systemic lupus erythematosus,125.49173534814037,Ativada,25.24996066987581,Ativada,CCRCC,Mantém Ativada
+T cell receptor signaling,6.651140977539036,Ativada,15.896116796821675,Ativada,CCRCC,Mantém Ativada
+Taste transduction,-7.356936337491964,Inibida,-0.5487427108030567,Inibida,CCRCC,Mantém Inibida
+Taurine and hypotaurine metabolism,-37.65486497248578,Inibida,-14.709792274623496,Inibida,CCRCC,Mantém Inibida
+Terpenoid backbone biosynthesis,-46.78187684921946,Inibida,-17.034995811814056,Inibida,CCRCC,Mantém Inibida
+Tgf beta signaling,-6.30845429184415,Inibida,5.054279961764815,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Thiamine metabolism,2.5464745190543407,Ativada,15.320656968725498,Ativada,CCRCC,Mantém Ativada
+Thyroid cancer,0.23038611040670345,Ativada,11.18796968348537,Ativada,CCRCC,Mantém Ativada
+Thyroid hormone signaling,-15.273270468200138,Inibida,-4.1259732913470355,Inibida,CCRCC,Mantém Inibida
+Thyroid hormone synthesis,-27.531208398943576,Inibida,-17.530046394960195,Inibida,CCRCC,Mantém Inibida
+Tight junction,-22.33947560737108,Inibida,-15.000564355436266,Inibida,CCRCC,Mantém Inibida
+Tnf signaling,-0.5486872337508063,Inibida,12.529990021238953,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Toll like receptor signaling,5.373928214696454,Ativada,7.153717621460315,Ativada,CCRCC,Mantém Ativada
+Toxoplasmosis,-8.552584840856767,Inibida,7.995778864240797,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Transcriptional misregulation in cancer,-0.7417773544484432,Inibida,6.704811949234777,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Tryptophan metabolism,-53.62974615458219,Inibida,-40.672451416182895,Inibida,CCRCC,Mantém Inibida
+Tuberculosis,-1.922343186378007,Inibida,-5.979036398357092,Inibida,CCRCC,Mantém Inibida
+Type i diabetes mellitus,52.153077225837535,Ativada,29.36772544879718,Ativada,CCRCC,Mantém Ativada
+Type ii diabetes mellitus,-12.847832477313135,Inibida,9.84949080142398,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Tyrosine metabolism,-56.83854592881159,Inibida,-33.31652989210763,Inibida,CCRCC,Mantém Inibida
+Ubiquinone and other terpenoid quinone biosynthesis,-38.67923110444674,Inibida,-75.39490527122106,Inibida,CCRCC,Mantém Inibida
+Ubiquitin mediated proteolysis,-7.366026751771948,Inibida,6.243711545850156,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Valine leucine and isoleucine biosynthesis,18.90332601902972,Ativada,12.64011701736839,Ativada,CCRCC,Mantém Ativada
+Valine leucine and isoleucine degradation,-97.60013346288622,Inibida,-78.36443818283203,Inibida,CCRCC,Mantém Inibida
+Vascular smooth muscle contraction,17.6087379329618,Ativada,0.3406578541074872,Ativada,CCRCC,Mantém Ativada
+Vasopressin regulated water reabsorption,-13.362245438600256,Inibida,-1.293877662530449,Inibida,CCRCC,Mantém Inibida
+Vegf signaling,-2.607607019536267,Inibida,9.872124610482631,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Vibrio cholerae infection,-24.642528993399868,Inibida,-4.187014475834826,Inibida,CCRCC,Mantém Inibida
+Viral carcinogenesis,5.2534823593131,Ativada,8.911550611704882,Ativada,CCRCC,Mantém Ativada
+Viral myocarditis,5.306932020002618,Ativada,16.874195881185738,Ativada,CCRCC,Mantém Ativada
+Vitamin b6 metabolism,-77.45622556629961,Inibida,-30.912113833062662,Inibida,CCRCC,Mantém Inibida
+Vitamin digestion and absorption,-21.412761319882854,Inibida,-14.708406677105195,Inibida,CCRCC,Mantém Inibida
+Wnt signaling,-2.036034312458392,Inibida,2.795157939943115,Ativada,CCRCC,Inverte (Inibida -> Ativada)
+Abc transporters,2.649525223531314,Ativada,-8.01045284503225,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Acute myeloid leukemia,9.162770690644962,Ativada,4.080093233739964,Ativada,HNSCC,Mantém Ativada
+Adherens junction,2.03083356920117,Ativada,9.320148334714336,Ativada,HNSCC,Mantém Ativada
+Adipocytokine signaling,-1.4819238933709902,Inibida,7.12237101677054,Ativada,HNSCC,Inverte (Inibida -> Ativada)
+Adrenergic signaling in cardiomyocytes,-4.071942158825731,Inibida,-14.01468506355086,Inibida,HNSCC,Mantém Inibida
+African trypanosomiasis,4.127830297200463,Ativada,-11.47064928905446,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Alanine aspartate and glutamate metabolism,4.55889829867729,Ativada,-17.416193565140404,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Alcoholism,3.9120431966827764,Ativada,-7.902424796415485,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Aldosterone regulated sodium reabsorption,11.205316071529829,Ativada,-1.18522249327643,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Allograft rejection,2.1824736830912963,Ativada,2.1712851018679777,Ativada,HNSCC,Mantém Ativada
+Alpha linolenic acid metabolism,3.734093922173537,Ativada,-12.20997772334162,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Alzheimer s disease,2.0589526017946564,Ativada,-17.999142306066165,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Amino sugar and nucleotide sugar metabolism,7.729213838042981,Ativada,-1.3033511837969893,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Aminoacyl trna biosynthesis,5.574725842031081,Ativada,-4.175099574206647,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Amoebiasis,41.22225344753316,Ativada,14.460314089212503,Ativada,HNSCC,Mantém Ativada
+Amphetamine addiction,-2.3888168342361302,Inibida,-19.3722815114373,Inibida,HNSCC,Mantém Inibida
+Ampk signaling,-3.302728645245037,Inibida,-1.8812592323866426,Inibida,HNSCC,Mantém Inibida
+Amyotrophic lateral sclerosis als,-12.395789681297515,Inibida,35.21211619884538,Ativada,HNSCC,Inverte (Inibida -> Ativada)
+Antigen processing and presentation,24.28594155288682,Ativada,16.1509653605294,Ativada,HNSCC,Mantém Ativada
+Apoptosis,19.87171455255136,Ativada,5.146442441808008,Ativada,HNSCC,Mantém Ativada
+Arachidonic acid metabolism,-3.303569033491805,Inibida,-10.115828783376827,Inibida,HNSCC,Mantém Inibida
+Arginine and proline metabolism,-3.484268028027741,Inibida,-16.436463015526055,Inibida,HNSCC,Mantém Inibida
+Arrhythmogenic right ventricular cardiomyopathy arvc,12.22291481246587,Ativada,-4.944146499818151,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Ascorbate and aldarate metabolism,-22.58739562420844,Inibida,-14.097577088341648,Inibida,HNSCC,Mantém Inibida
+Asthma,24.883845560879365,Ativada,17.70953429077287,Ativada,HNSCC,Mantém Ativada
+Autoimmune thyroid disease,31.722186207994,Ativada,-26.8679012703603,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Axon guidance,-7.54517425914767,Inibida,2.020138878808015,Ativada,HNSCC,Inverte (Inibida -> Ativada)
+B cell receptor signaling,12.34879188980831,Ativada,0.855223060517744,Ativada,HNSCC,Mantém Ativada
+Bacterial invasion of epithelial cells,21.526415566577,Ativada,-0.3889084819689014,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Basal cell carcinoma,29.083108989623696,Ativada,0.2492667340463572,Ativada,HNSCC,Mantém Ativada
+Basal transcription factors,16.183939004068236,Ativada,10.203635747286608,Ativada,HNSCC,Mantém Ativada
+Base excision repair,21.511003660727933,Ativada,11.377173549599913,Ativada,HNSCC,Mantém Ativada
+Beta alanine metabolism,-17.295810729304215,Inibida,-29.058738602046752,Inibida,HNSCC,Mantém Inibida
+Bile secretion,-4.057959024412845,Inibida,2.4221717831070144,Ativada,HNSCC,Inverte (Inibida -> Ativada)
+Biosynthesis of unsaturated fatty acids,11.37759403579265,Ativada,-1.0868745002619251,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Biotin metabolism,-13.664593068494902,Inibida,-56.890497564473094,Inibida,HNSCC,Mantém Inibida
+Bladder cancer,-1.0293286457265953,Inibida,-10.403036915837248,Inibida,HNSCC,Mantém Inibida
+Butanoate metabolism,-18.971732044652082,Inibida,-38.61244171956485,Inibida,HNSCC,Mantém Inibida
+Butirosin and neomycin biosynthesis,20.042996864465472,Ativada,12.47582971370242,Ativada,HNSCC,Mantém Ativada
+Caffeine metabolism,4.679829587491425,Ativada,-1.0206877757126176,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Calcium signaling,2.524350423154209,Ativada,-3.3040688363382524,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Camp signaling,0.7741274020336235,Ativada,-4.5361122192700245,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Carbohydrate digestion and absorption,8.34613005771293,Ativada,11.092928467386411,Ativada,HNSCC,Mantém Ativada
+Cardiac muscle contraction,-34.49960025929434,Inibida,-47.33591693605007,Inibida,HNSCC,Mantém Inibida
+Cell adhesion molecules cams,18.23948721190025,Ativada,-3.14411401008023,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Cell cycle,-16.187784774463594,Inibida,-3.4381292246727337,Inibida,HNSCC,Mantém Inibida
+Central carbon metabolism in cancer,15.641851341553672,Ativada,-0.37610015585811674,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Cgmp pkg signaling,1.6418863068942195,Ativada,1.393383309822469,Ativada,HNSCC,Mantém Ativada
+Chagas disease american trypanosomiasis,10.385636918916523,Ativada,-0.7246298697422888,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Chemical carcinogenesis,-41.83986294846936,Inibida,-35.48747063002874,Inibida,HNSCC,Mantém Inibida
+Chemokine signaling,15.636488472848164,Ativada,1.0455594619402224,Ativada,HNSCC,Mantém Ativada
+Choline metabolism in cancer,6.844761717519107,Ativada,-1.563701101624705,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Cholinergic synapse,6.220435780798358,Ativada,-9.088422627999545,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Chronic myeloid leukemia,13.252041543736926,Ativada,-0.7636396979975111,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Circadian entrainment,-0.6604549635765489,Inibida,-4.25913585738898,Inibida,HNSCC,Mantém Inibida
+Circadian rhythm,9.814147320456865,Ativada,3.206666626563364,Ativada,HNSCC,Mantém Ativada
+Citrate cycle tca cycle,-3.651251599631065,Inibida,-31.624736147100627,Inibida,HNSCC,Mantém Inibida
+Cocaine addiction,0.4272259721493305,Ativada,-2.76695153501766,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Collecting duct acid secretion,5.106081642408861,Ativada,-7.4194393836827945,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Colorectal cancer,9.329052731641404,Ativada,-2.741663818036745,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Complement and coagulation cascades,5.264078258802172,Ativada,-24.183994991420946,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Cyanoamino acid metabolism,-18.60050165600712,Inibida,-22.558761494896906,Inibida,HNSCC,Mantém Inibida
+Cysteine and methionine metabolism,18.638487034483113,Ativada,5.689601425220944,Ativada,HNSCC,Mantém Ativada
+Cytokine cytokine receptor interaction,3.9299642522084146,Ativada,-3.919445611216669,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Cytosolic dna sensing,27.204381324064855,Ativada,9.710043389695723,Ativada,HNSCC,Mantém Ativada
+D arginine and d ornithine metabolism,0.0,Inibida,0.0,Inibida,HNSCC,Mantém Inibida
+D glutamine and d glutamate metabolism,14.565497561743324,Ativada,-8.707716314848602,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Dilated cardiomyopathy,-66.41212554847483,Inibida,-67.75015314058577,Inibida,HNSCC,Mantém Inibida
+Dna replication,45.83919089294196,Ativada,19.166772987224594,Ativada,HNSCC,Mantém Ativada
+Dopaminergic synapse,3.456788185337266,Ativada,-3.4464275162601643,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Dorso ventral axis formation,8.768407598727428,Ativada,-3.9378752988791623,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Drug metabolism cytochrome p450,-27.60943853147717,Inibida,-18.902905185418565,Inibida,HNSCC,Mantém Inibida
+Drug metabolism other enzymes,-9.107659040580604,Inibida,-6.041939607976639,Inibida,HNSCC,Mantém Inibida
+Ecm receptor interaction,58.955544070430435,Ativada,-6.704727070536308,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Endocrine and other factor regulated calcium reabsorption,0.2466223525805339,Ativada,-9.223853664920558,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Endocytosis,-3.4264446882232624,Inibida,-14.42148090331903,Inibida,HNSCC,Mantém Inibida
+Endometrial cancer,8.984660448002858,Ativada,-0.9154986224213223,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Epithelial cell signaling in helicobacter pylori infection,21.98767931618836,Ativada,5.595304652580568,Ativada,HNSCC,Mantém Ativada
+Epstein barr virus infection,20.02161921406929,Ativada,4.452929928699952,Ativada,HNSCC,Mantém Ativada
+Erbb signaling,11.179902853266016,Ativada,0.8593814604793693,Ativada,HNSCC,Mantém Ativada
+Estrogen signaling,6.533300101223814,Ativada,-1.7744017920147672,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Ether lipid metabolism,7.262626701483745,Ativada,-12.19312008835766,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Fanconi anemia,-3.9659945966527697,Inibida,1.1961060543652267,Ativada,HNSCC,Inverte (Inibida -> Ativada)
+Fat digestion and absorption,-9.662986194551129,Inibida,-10.909592989249173,Inibida,HNSCC,Mantém Inibida
+Fatty acid biosynthesis,-15.350307484706809,Inibida,-28.050803937434587,Inibida,HNSCC,Mantém Inibida
+Fatty acid degradation,-15.996930473635182,Inibida,-33.13166876660193,Inibida,HNSCC,Mantém Inibida
+Fatty acid elongation,-15.840509535323836,Inibida,-43.30798765359131,Inibida,HNSCC,Mantém Inibida
+Fc epsilon ri signaling,16.294161524418072,Ativada,2.1374318049854297,Ativada,HNSCC,Mantém Ativada
+Fc gamma r mediated phagocytosis,18.3406653207524,Ativada,1.292913301587623,Ativada,HNSCC,Mantém Ativada
+Focal adhesion,29.235199598429116,Ativada,-5.642910642347108,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Folate biosynthesis,4.71506164890711,Ativada,-9.27564095390446,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Foxo signaling,-4.012672709116373,Inibida,-2.4673990350275767,Inibida,HNSCC,Mantém Inibida
+Fructose and mannose metabolism,5.044105328542633,Ativada,-11.639007437697657,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Gabaergic synapse,5.935545656997253,Ativada,-1.6625656088106182,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Galactose metabolism,7.351372178856515,Ativada,-5.087822590556308,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Gap junction,-7.070432538942724,Inibida,-0.2349697496184519,Inibida,HNSCC,Mantém Inibida
+Gastric acid secretion,1.8862012003767985,Ativada,0.9098641796679714,Ativada,HNSCC,Mantém Ativada
+Glioma,9.14558339663704,Ativada,-3.6378094372374905,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Glucagon signaling,-0.4235852525796805,Inibida,-6.25197635310248,Inibida,HNSCC,Mantém Inibida
+Glutamatergic synapse,-0.13373113125334424,Inibida,-1.2532836793080664,Inibida,HNSCC,Mantém Inibida
+Glutathione metabolism,-12.939716587078571,Inibida,-21.46410797447467,Inibida,HNSCC,Mantém Inibida
+Glycerolipid metabolism,-4.44183481780431,Inibida,-12.963859860304183,Inibida,HNSCC,Mantém Inibida
+Glycerophospholipid metabolism,0.037347938897670754,Ativada,-8.689423884674277,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Glycine serine and threonine metabolism,-1.1862108328830274,Inibida,-21.241214566376435,Inibida,HNSCC,Mantém Inibida
+Glycolysis gluconeogenesis,-11.822233626767222,Inibida,-32.70178970399236,Inibida,HNSCC,Mantém Inibida
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,33.91084572564398,Ativada,8.593950081737205,Ativada,HNSCC,Mantém Ativada
+Glycosaminoglycan biosynthesis heparan sulfate heparin,10.545101799316058,Ativada,0.8252007288371936,Ativada,HNSCC,Mantém Ativada
+Glycosaminoglycan biosynthesis keratan sulfate,19.291638102777554,Ativada,-3.454748748756806,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Glycosaminoglycan degradation,14.298949499506664,Ativada,2.1661525805293733,Ativada,HNSCC,Mantém Ativada
+Glycosphingolipid biosynthesis ganglio series,8.783249447169126,Ativada,11.056321048213423,Ativada,HNSCC,Mantém Ativada
+Glycosphingolipid biosynthesis globo series,4.634761585875717,Ativada,0.873672477538804,Ativada,HNSCC,Mantém Ativada
+Glycosphingolipid biosynthesis lacto and neolacto series,-15.599078580760704,Inibida,-21.80225572044403,Inibida,HNSCC,Mantém Inibida
+Glycosylphosphatidylinositol gpi anchor biosynthesis,6.81492481758546,Ativada,-5.8190056896899565,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Glyoxylate and dicarboxylate metabolism,3.167592174753775,Ativada,-20.409729459783968,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Gnrh signaling,4.860833312687589,Ativada,-5.239765691188652,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Graft versus host disease,31.722186207994,Ativada,-26.8679012703603,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Hedgehog signaling,-3.538450526967671,Inibida,2.946996252243892,Ativada,HNSCC,Inverte (Inibida -> Ativada)
+Hematopoietic cell lineage,19.795275631869274,Ativada,0.2616362846281425,Ativada,HNSCC,Mantém Ativada
+Hepatitis b,15.843956834110106,Ativada,4.470997157750277,Ativada,HNSCC,Mantém Ativada
+Hepatitis c,20.337570052593172,Ativada,2.2582474634548135,Ativada,HNSCC,Mantém Ativada
+Herpes simplex infection,-11.687912371108997,Inibida,-4.599936802838675,Inibida,HNSCC,Mantém Inibida
+Hif 1 signaling,6.744316732473166,Ativada,1.2508635193896915,Ativada,HNSCC,Mantém Ativada
+Hippo signaling,-1.5636306904605406,Inibida,-0.44659998299342885,Inibida,HNSCC,Mantém Inibida
+Histidine metabolism,-28.842554707726325,Inibida,-34.04866415876207,Inibida,HNSCC,Mantém Inibida
+Homologous recombination,28.66946989423878,Ativada,5.066227321002399,Ativada,HNSCC,Mantém Ativada
+Htlv i infection,-0.9253109314391091,Inibida,5.054584089007065,Ativada,HNSCC,Inverte (Inibida -> Ativada)
+Huntington s disease,-0.6260043284931964,Inibida,-17.50993620311079,Inibida,HNSCC,Mantém Inibida
+Hypertrophic cardiomyopathy hcm,-66.41212554847483,Inibida,-67.75015314058577,Inibida,HNSCC,Mantém Inibida
+Inflammatory bowel disease ibd,10.557099116601147,Ativada,7.108570704175076,Ativada,HNSCC,Mantém Ativada
+Inflammatory mediator regulation of trp channels,6.068835919148991,Ativada,-4.074983868607406,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Influenza a,-15.71389706577451,Inibida,-4.983967691832749,Inibida,HNSCC,Mantém Inibida
+Inositol phosphate metabolism,8.652406170607435,Ativada,-3.6282076931819485,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Insulin secretion,3.427937636548502,Ativada,-7.028109166295094,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Insulin signaling,7.787078893972723,Ativada,-1.463262016632594,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Intestinal immune network for iga production,0.0,Inibida,0.0,Inibida,HNSCC,Mantém Inibida
+Jak stat signaling,5.188947308505044,Ativada,-0.31796501216291717,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Legionellosis,33.62583308190625,Ativada,12.531334615328126,Ativada,HNSCC,Mantém Ativada
+Leishmaniasis,24.749402577808883,Ativada,5.476846049450972,Ativada,HNSCC,Mantém Ativada
+Leukocyte transendothelial migration,14.991923363922446,Ativada,2.377518277231469,Ativada,HNSCC,Mantém Ativada
+Linoleic acid metabolism,-1.6761106628547187,Inibida,-10.89447592617859,Inibida,HNSCC,Mantém Inibida
+Lipoic acid metabolism,-9.09119932411906,Inibida,-6.30129151805092,Inibida,HNSCC,Mantém Inibida
+Long term depression,8.156497314300704,Ativada,-3.5054759682661487,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Long term potentiation,4.64762551176619,Ativada,-5.775071113342215,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Lysine biosynthesis,-7.192925797104666,Inibida,-47.11416116785573,Inibida,HNSCC,Mantém Inibida
+Lysine degradation,-10.373509751621643,Inibida,-42.513392115757796,Inibida,HNSCC,Mantém Inibida
+Lysosome,17.56094978753231,Ativada,6.005087407290185,Ativada,HNSCC,Mantém Ativada
+Malaria,29.7004015335362,Ativada,15.789487247234252,Ativada,HNSCC,Mantém Ativada
+Mapk signaling,6.566418050964414,Ativada,-1.8828805614765056,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Maturity onset diabetes of the young,0.0,Inibida,0.0,Inibida,HNSCC,Mantém Inibida
+Measles,25.37536190909016,Ativada,12.440643093082095,Ativada,HNSCC,Mantém Ativada
+Melanogenesis,-3.4744779300398885,Inibida,6.517407303269408,Ativada,HNSCC,Inverte (Inibida -> Ativada)
+Melanoma,6.748878632392335,Ativada,-5.0831147376040215,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Metabolism of xenobiotics by cytochrome p450,-36.383877067814055,Inibida,-33.47336589182478,Inibida,HNSCC,Mantém Inibida
+Micrornas in cancer,-10.084267677095596,Inibida,-3.706254019914975,Inibida,HNSCC,Mantém Inibida
+Mineral absorption,33.520721431462604,Ativada,17.488784658545857,Ativada,HNSCC,Mantém Ativada
+Mismatch repair,36.423540008969326,Ativada,13.139174589039497,Ativada,HNSCC,Mantém Ativada
+Morphine addiction,-0.2998400600990786,Inibida,2.0112586205282748,Ativada,HNSCC,Inverte (Inibida -> Ativada)
+Mrna surveillance,9.880295459151451,Ativada,3.327054123486955,Ativada,HNSCC,Mantém Ativada
+Mtor signaling,0.0697941009270016,Ativada,-5.028351345431592,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Mucin type o glycan biosynthesis,-4.732400651972404,Inibida,-7.050535089831731,Inibida,HNSCC,Mantém Inibida
+N glycan biosynthesis,16.87446098802503,Ativada,4.169308972276149,Ativada,HNSCC,Mantém Ativada
+Natural killer cell mediated cytotoxicity,13.751110440888773,Ativada,0.35347184284109456,Ativada,HNSCC,Mantém Ativada
+Neuroactive ligand receptor interaction,0.8040302414974736,Ativada,-2.1528971006888895,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Neurotrophin signaling,9.623926672562478,Ativada,-3.110995699462635,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Nf kappa b signaling,14.500507418195289,Ativada,3.7443088736113745,Ativada,HNSCC,Mantém Ativada
+Nicotinate and nicotinamide metabolism,1.7430566939102496,Ativada,-6.939893707712312,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Nicotine addiction,-0.2274294455143166,Inibida,-0.2774432067822836,Inibida,HNSCC,Mantém Inibida
+Nitrogen metabolism,-12.00416659713415,Inibida,-22.022690105885758,Inibida,HNSCC,Mantém Inibida
+Nod like receptor signaling,16.297872186401023,Ativada,5.66069476904374,Ativada,HNSCC,Mantém Ativada
+Non alcoholic fatty liver disease nafld,14.861187509331517,Ativada,4.4861172065580295,Ativada,HNSCC,Mantém Ativada
+Non homologous end joining,22.457721267406754,Ativada,8.05144355478922,Ativada,HNSCC,Mantém Ativada
+Non small cell lung cancer,9.470493945265236,Ativada,2.0346196448328167,Ativada,HNSCC,Mantém Ativada
+Notch signaling,1.5793243602146518,Ativada,0.627409642130891,Ativada,HNSCC,Mantém Ativada
+Nucleotide excision repair,19.295979108960942,Ativada,8.35695192327199,Ativada,HNSCC,Mantém Ativada
+Olfactory transduction,-0.9384828888646464,Inibida,-0.33405505407810976,Inibida,HNSCC,Mantém Inibida
+One carbon pool by folate,17.538754900288957,Ativada,-8.120466112372512,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Oocyte meiosis,3.380764082012722,Ativada,3.074402237727642,Ativada,HNSCC,Mantém Ativada
+Osteoclast differentiation,16.31360130686952,Ativada,4.030339188177687,Ativada,HNSCC,Mantém Ativada
+Other glycan degradation,13.183477681481728,Ativada,0.2963687739403375,Ativada,HNSCC,Mantém Ativada
+Other types of o glycan biosynthesis,17.38624347980167,Ativada,5.122737890989926,Ativada,HNSCC,Mantém Ativada
+Ovarian steroidogenesis,3.9350890267527143,Ativada,-6.8637042008348335,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Oxidative phosphorylation,-8.075053548732047,Inibida,-24.498369432257363,Inibida,HNSCC,Mantém Inibida
+Oxytocin signaling,3.4159090870872237,Ativada,3.9312881177959023,Ativada,HNSCC,Mantém Ativada
+P53 signaling,10.294353140009829,Ativada,7.160438167148712,Ativada,HNSCC,Mantém Ativada
+Pancreatic cancer,2.8847796810717723,Ativada,-1.824701627168484,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Pancreatic secretion,8.646956964194649,Ativada,-1.0095414835984247,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Pantothenate and coa biosynthesis,6.718374745556767,Ativada,-0.1834220766943892,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Parkinson s disease,1.2514883666294956,Ativada,-4.977037040237128,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Pathogenic escherichia coli infection,12.731445791298036,Ativada,-12.722564858967804,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Pathways in cancer,20.521143028255427,Ativada,3.7207954575747975,Ativada,HNSCC,Mantém Ativada
+Pentose and glucuronate interconversions,-21.037919503958804,Inibida,-18.61276725059619,Inibida,HNSCC,Mantém Inibida
+Pentose phosphate,-5.557032576505192,Inibida,-24.79918531543292,Inibida,HNSCC,Mantém Inibida
+Peroxisome,-6.036484958093458,Inibida,-10.14183318040445,Inibida,HNSCC,Mantém Inibida
+Pertussis,8.839384629867101,Ativada,-3.737614625921687,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Phagosome,15.147754214967456,Ativada,-12.597423076134156,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Phenylalanine metabolism,-26.973496561001816,Inibida,-26.307242642364535,Inibida,HNSCC,Mantém Inibida
+Phenylalanine tyrosine and tryptophan biosynthesis,-1.8053984755080976,Inibida,-1.3269191554285558,Inibida,HNSCC,Mantém Inibida
+Phosphatidylinositol signaling system,6.962425373934988,Ativada,-2.88528873874541,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Phototransduction,1.6157868665598465,Ativada,-2.6713153013864908,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Pi3k akt signaling,3.347782759037708,Ativada,1.210812054749618,Ativada,HNSCC,Mantém Ativada
+Platelet activation,15.421220880906937,Ativada,2.893306841087165,Ativada,HNSCC,Mantém Ativada
+Porphyrin and chlorophyll metabolism,-1.3722825005232853,Inibida,-16.4403266230478,Inibida,HNSCC,Mantém Inibida
+Ppar signaling,-6.032591367922669,Inibida,4.91056195947049,Ativada,HNSCC,Inverte (Inibida -> Ativada)
+Primary bile acid biosynthesis,-7.660687981972618,Inibida,-13.088200745689612,Inibida,HNSCC,Mantém Inibida
+Primary immunodeficiency,25.210346866852632,Ativada,9.209578818716267,Ativada,HNSCC,Mantém Ativada
+Prion diseases,11.798012055130478,Ativada,-10.092367389748613,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Progesterone mediated oocyte maturation,28.25649915144004,Ativada,3.7750294862710767,Ativada,HNSCC,Mantém Ativada
+Prolactin signaling,10.799662052313376,Ativada,-1.4245195936963542,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Propanoate metabolism,-23.991500462398868,Inibida,-47.99783405809461,Inibida,HNSCC,Mantém Inibida
+Prostate cancer,5.6064321863240245,Ativada,-3.159715179367873,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Proteasome,33.545695392918944,Ativada,4.895228445952611,Ativada,HNSCC,Mantém Ativada
+Protein digestion and absorption,32.366586965328835,Ativada,-3.888449009437529,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Protein export,20.94587764026403,Ativada,13.121929080256296,Ativada,HNSCC,Mantém Ativada
+Protein processing in endoplasmic reticulum,13.385136793535668,Ativada,1.8993264655428477,Ativada,HNSCC,Mantém Ativada
+Proteoglycans in cancer,12.011379767021241,Ativada,-1.1502774215585359,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Proximal tubule bicarbonate reclamation,14.565497561743324,Ativada,-8.707716314848602,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Purine metabolism,13.163128555647713,Ativada,-2.602793919768537,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Pyrimidine metabolism,20.93232015524426,Ativada,7.36078912738922,Ativada,HNSCC,Mantém Ativada
+Pyruvate metabolism,-9.918960862569374,Inibida,-33.50652020859681,Inibida,HNSCC,Mantém Inibida
+Rap1 signaling,8.949717706313686,Ativada,-2.8731399431763043,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Ras signaling,7.973430209159936,Ativada,-4.614949813294505,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Regulation of actin cytoskeleton,-13.252795245855044,Inibida,-6.17603309761679,Inibida,HNSCC,Mantém Inibida
+Regulation of autophagy,4.910266371578883,Ativada,-6.609999200714654,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Regulation of lipolysis in adipocytes,-8.385630506054426,Inibida,-12.970214274225214,Inibida,HNSCC,Mantém Inibida
+Renal cell carcinoma,23.66254195659799,Ativada,-0.029367017599356497,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Renin angiotensin system,4.479975173383148,Ativada,-12.701722879209756,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Retinol metabolism,-27.104365269914563,Inibida,-24.753695502299475,Inibida,HNSCC,Mantém Inibida
+Retrograde endocannabinoid signaling,5.965933999739388,Ativada,-6.357965437631064,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Rheumatoid arthritis,23.791639655995503,Ativada,-20.150925952770223,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Riboflavin metabolism,-9.631736668017751,Inibida,-24.428039764403543,Inibida,HNSCC,Mantém Inibida
+Ribosome,-5.014013651055157,Inibida,-2.1103377088857886,Inibida,HNSCC,Mantém Inibida
+Ribosome biogenesis in eukaryotes,22.60075622489508,Ativada,15.715362519314954,Ativada,HNSCC,Mantém Ativada
+Rig i like receptor signaling,20.556347077983894,Ativada,4.9749148346810665,Ativada,HNSCC,Mantém Ativada
+Rna degradation,15.627488263388674,Ativada,4.231458156106257,Ativada,HNSCC,Mantém Ativada
+Rna polymerase,14.344787190870951,Ativada,9.98191036149138,Ativada,HNSCC,Mantém Ativada
+Rna transport,20.038577919246805,Ativada,12.274015410182137,Ativada,HNSCC,Mantém Ativada
+Salivary secretion,-1.2358100283213427,Inibida,-4.407977825853505,Inibida,HNSCC,Mantém Inibida
+Salmonella infection,18.411659271992644,Ativada,0.21780359483180614,Ativada,HNSCC,Mantém Ativada
+Selenocompound metabolism,11.963057900263733,Ativada,-12.65433122625113,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Serotonergic synapse,8.516403819385706,Ativada,-6.812115478565811,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Shigellosis,23.82673148924653,Ativada,1.3611491342800324,Ativada,HNSCC,Mantém Ativada
+Signaling pathways regulating pluripotency of stem cells,-56.837926797241494,Inibida,-15.99497276206883,Inibida,HNSCC,Mantém Inibida
+Small cell lung cancer,54.357188138540465,Ativada,4.243737737825194,Ativada,HNSCC,Mantém Ativada
+Snare interactions in vesicular transport,11.635354140093176,Ativada,5.579768430675413,Ativada,HNSCC,Mantém Ativada
+Sphingolipid metabolism,5.495131305987478,Ativada,1.10730823933568,Ativada,HNSCC,Mantém Ativada
+Sphingolipid signaling,6.309110804157972,Ativada,-0.21947502294124024,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Spliceosome,21.648500786631473,Ativada,12.198406486684803,Ativada,HNSCC,Mantém Ativada
+Staphylococcus aureus infection,14.401240533214732,Ativada,-24.505188190036947,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Starch and sucrose metabolism,-8.363451048207041,Inibida,-8.694066751814171,Inibida,HNSCC,Mantém Inibida
+Steroid biosynthesis,5.418832721510212,Ativada,4.890276830564408,Ativada,HNSCC,Mantém Ativada
+Steroid hormone biosynthesis,-15.372880059070823,Inibida,-16.174067576623315,Inibida,HNSCC,Mantém Inibida
+Sulfur metabolism,-15.376209528969314,Inibida,-14.768838628308462,Inibida,HNSCC,Mantém Inibida
+Sulfur relay system,-12.622938973968097,Inibida,-23.71028093142668,Inibida,HNSCC,Mantém Inibida
+Synaptic vesicle cycle,17.496523361560943,Ativada,10.206975995532364,Ativada,HNSCC,Mantém Ativada
+Synthesis and degradation of ketone bodies,-27.96915020513361,Inibida,-50.859104083318186,Inibida,HNSCC,Mantém Inibida
+Systemic lupus erythematosus,35.83848220999115,Ativada,-49.628259647611046,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+T cell receptor signaling,10.085932411509011,Ativada,-2.828383624127663,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Taste transduction,1.7726294805821023,Ativada,-8.555158770906367,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Taurine and hypotaurine metabolism,-7.243893899294369,Inibida,-12.817774039027302,Inibida,HNSCC,Mantém Inibida
+Terpenoid backbone biosynthesis,-4.155843079589781,Inibida,-16.891603809813788,Inibida,HNSCC,Mantém Inibida
+Tgf beta signaling,6.6004370681126545,Ativada,3.468687399521012,Ativada,HNSCC,Mantém Ativada
+Thiamine metabolism,2.6062721595222813,Ativada,-19.190285806664278,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Thyroid cancer,5.3270053888218385,Ativada,-8.28110319479433,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Thyroid hormone signaling,8.515377658852252,Ativada,-4.039699147948255,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Thyroid hormone synthesis,0.43720894860643367,Ativada,-26.984587504029832,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Tight junction,-9.189665347520446,Inibida,-22.175604165372903,Inibida,HNSCC,Mantém Inibida
+Tnf signaling,12.617012800899392,Ativada,-0.4930200976020417,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Toll like receptor signaling,12.145419916905897,Ativada,0.5443630671832479,Ativada,HNSCC,Mantém Ativada
+Toxoplasmosis,15.375289549057268,Ativada,-4.080929600502486,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Transcriptional misregulation in cancer,15.85214048366472,Ativada,4.919676681138507,Ativada,HNSCC,Mantém Ativada
+Tryptophan metabolism,-4.230709047738654,Inibida,-22.01674662725444,Inibida,HNSCC,Mantém Inibida
+Tuberculosis,-2.02261973488323,Inibida,-5.815540226440977,Inibida,HNSCC,Mantém Inibida
+Type i diabetes mellitus,32.750272518495706,Ativada,10.714961080076897,Ativada,HNSCC,Mantém Ativada
+Type ii diabetes mellitus,-33.64722366212129,Inibida,-97.3553757473957,Inibida,HNSCC,Mantém Inibida
+Tyrosine metabolism,-11.395168611675206,Inibida,-23.039926906816902,Inibida,HNSCC,Mantém Inibida
+Ubiquinone and other terpenoid quinone biosynthesis,-2.6999417535180967,Inibida,-51.49517567525112,Inibida,HNSCC,Mantém Inibida
+Ubiquitin mediated proteolysis,16.834625164574632,Ativada,3.0384763406548907,Ativada,HNSCC,Mantém Ativada
+Valine leucine and isoleucine biosynthesis,45.3373469832423,Ativada,5.138531125174254,Ativada,HNSCC,Mantém Ativada
+Valine leucine and isoleucine degradation,-20.614551433476553,Inibida,-45.385233019304785,Inibida,HNSCC,Mantém Inibida
+Vascular smooth muscle contraction,-31.075054784043374,Inibida,-74.48835833574795,Inibida,HNSCC,Mantém Inibida
+Vasopressin regulated water reabsorption,2.580715451897392,Ativada,-4.727161890389955,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Vegf signaling,16.99174822855008,Ativada,-3.198519445357541,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Vibrio cholerae infection,3.6979179353757914,Ativada,-14.509619936720913,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Viral carcinogenesis,19.045474665868845,Ativada,5.590522130497153,Ativada,HNSCC,Mantém Ativada
+Viral myocarditis,6.7338666972435055,Ativada,3.5391387838767523,Ativada,HNSCC,Mantém Ativada
+Vitamin b6 metabolism,-4.36882743786054,Inibida,-41.91573069474732,Inibida,HNSCC,Mantém Inibida
+Vitamin digestion and absorption,5.648243143299308,Ativada,-17.478263230207354,Inibida,HNSCC,Inverte (Ativada -> Inibida)
+Wnt signaling,6.635584049343272,Ativada,1.1280416221154395,Ativada,HNSCC,Mantém Ativada
+Abc transporters,-8.883182800331928,Inibida,-11.027430852630198,Inibida,LSCC,Mantém Inibida
+Acute myeloid leukemia,-9.875343422322551,Inibida,-5.532258356076809,Inibida,LSCC,Mantém Inibida
+Adherens junction,-1.7568368886708752,Inibida,8.549344666609178,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Adipocytokine signaling,-8.06939743642308,Inibida,8.392204285273287,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Adrenergic signaling in cardiomyocytes,-9.636119007438602,Inibida,-14.00597250803432,Inibida,LSCC,Mantém Inibida
+African trypanosomiasis,-11.872060697156348,Inibida,-30.03165601556683,Inibida,LSCC,Mantém Inibida
+Alanine aspartate and glutamate metabolism,10.474989382026966,Ativada,2.3561997199852187,Ativada,LSCC,Mantém Ativada
+Alcoholism,-0.770111324046659,Inibida,-10.986789366123237,Inibida,LSCC,Mantém Inibida
+Aldosterone regulated sodium reabsorption,-8.471047694744737,Inibida,-7.854465734847704,Inibida,LSCC,Mantém Inibida
+Allograft rejection,-24.264852270761708,Inibida,-13.91996998882648,Inibida,LSCC,Mantém Inibida
+Alpha linolenic acid metabolism,-18.555927215605113,Inibida,-20.303694722663927,Inibida,LSCC,Mantém Inibida
+Alzheimer s disease,11.0448222232681,Ativada,-9.143070902179996,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Amino sugar and nucleotide sugar metabolism,11.890922576237148,Ativada,4.62242096674757,Ativada,LSCC,Mantém Ativada
+Aminoacyl trna biosynthesis,12.569299337058954,Ativada,1.8720854329908831,Ativada,LSCC,Mantém Ativada
+Amoebiasis,-26.6667562257861,Inibida,-5.6408342830231355,Inibida,LSCC,Mantém Inibida
+Amphetamine addiction,4.895656374855888,Ativada,-10.227239735771306,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Ampk signaling,-1.6796869385544224,Inibida,-4.701889765907703,Inibida,LSCC,Mantém Inibida
+Amyotrophic lateral sclerosis als,-5.584791712977389,Inibida,3.4006909302923667,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Antigen processing and presentation,-9.525820685406972,Inibida,-2.4259348012114885,Inibida,LSCC,Mantém Inibida
+Apoptosis,-1.5539941159629886,Inibida,5.6076942783654085,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Arachidonic acid metabolism,-8.332319936630464,Inibida,-10.466043925948291,Inibida,LSCC,Mantém Inibida
+Arginine and proline metabolism,2.018924950657309,Ativada,-7.976744594836258,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Arrhythmogenic right ventricular cardiomyopathy arvc,24.027950717649308,Ativada,10.959489645883098,Ativada,LSCC,Mantém Ativada
+Ascorbate and aldarate metabolism,24.864080797058456,Ativada,9.492425882564673,Ativada,LSCC,Mantém Ativada
+Asthma,-40.164877214385264,Inibida,-20.957011234187036,Inibida,LSCC,Mantém Inibida
+Autoimmune thyroid disease,-13.008379042648018,Inibida,-1.3664139476669703,Inibida,LSCC,Mantém Inibida
+Axon guidance,-3.0326614746419267,Inibida,3.70914105124918,Ativada,LSCC,Inverte (Inibida -> Ativada)
+B cell receptor signaling,-1.9476009820371216,Inibida,-1.151314199975636,Inibida,LSCC,Mantém Inibida
+Bacterial invasion of epithelial cells,-7.839900845578018,Inibida,-13.625180003804203,Inibida,LSCC,Mantém Inibida
+Basal cell carcinoma,21.000369848479856,Ativada,7.243958075702879,Ativada,LSCC,Mantém Ativada
+Basal transcription factors,12.438339570695714,Ativada,15.948807863635636,Ativada,LSCC,Mantém Ativada
+Base excision repair,32.62099826500902,Ativada,25.992405827228023,Ativada,LSCC,Mantém Ativada
+Beta alanine metabolism,-13.295143077588111,Inibida,-16.323951843534978,Inibida,LSCC,Mantém Inibida
+Bile secretion,-18.913948390200392,Inibida,-3.543447664365883,Inibida,LSCC,Mantém Inibida
+Biosynthesis of unsaturated fatty acids,-8.847330299152842,Inibida,-7.6954286138086,Inibida,LSCC,Mantém Inibida
+Biotin metabolism,-30.263715322438728,Inibida,-44.17919869953956,Inibida,LSCC,Mantém Inibida
+Bladder cancer,-2.3803340268488618,Inibida,-6.697148801504528,Inibida,LSCC,Mantém Inibida
+Butanoate metabolism,0.5414874405654851,Ativada,-10.08998019064152,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Butirosin and neomycin biosynthesis,-0.5723044902698732,Inibida,10.311701555867652,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Caffeine metabolism,13.357782801601626,Ativada,2.273678509649726,Ativada,LSCC,Mantém Ativada
+Calcium signaling,-12.380867228564057,Inibida,-12.14311553632091,Inibida,LSCC,Mantém Inibida
+Camp signaling,-4.627993047492676,Inibida,-5.618461869486285,Inibida,LSCC,Mantém Inibida
+Carbohydrate digestion and absorption,-17.848510304222,Inibida,-8.491341725251864,Inibida,LSCC,Mantém Inibida
+Cardiac muscle contraction,-38.08897208073428,Inibida,-43.25445958851853,Inibida,LSCC,Mantém Inibida
+Cell adhesion molecules cams,-28.442509756315225,Inibida,-25.6376677585373,Inibida,LSCC,Mantém Inibida
+Cell cycle,-20.233485523980924,Inibida,-10.924286588322335,Inibida,LSCC,Mantém Inibida
+Central carbon metabolism in cancer,16.948784135977817,Ativada,7.5805225926404844,Ativada,LSCC,Mantém Ativada
+Cgmp pkg signaling,-4.964739652058278,Inibida,-5.197513579045925,Inibida,LSCC,Mantém Inibida
+Chagas disease american trypanosomiasis,-7.36150730984289,Inibida,-6.165407424400423,Inibida,LSCC,Mantém Inibida
+Chemical carcinogenesis,19.712590625997585,Ativada,-4.154702199479802,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Chemokine signaling,-9.052057602173443,Inibida,-8.925897305381365,Inibida,LSCC,Mantém Inibida
+Choline metabolism in cancer,-10.199965944751591,Inibida,-4.449218035056443,Inibida,LSCC,Mantém Inibida
+Cholinergic synapse,-7.992023811800987,Inibida,-13.760003565956207,Inibida,LSCC,Mantém Inibida
+Chronic myeloid leukemia,-7.1596093192222305,Inibida,-5.054641388561345,Inibida,LSCC,Mantém Inibida
+Circadian entrainment,-0.2383694556141949,Inibida,-6.285548670622054,Inibida,LSCC,Mantém Inibida
+Circadian rhythm,25.955305192657523,Ativada,5.925895502702517,Ativada,LSCC,Mantém Ativada
+Citrate cycle tca cycle,18.624315275526953,Ativada,7.166797514067719,Ativada,LSCC,Mantém Ativada
+Cocaine addiction,2.5254835373896274,Ativada,-1.916096647345782,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Collecting duct acid secretion,-1.1716359035306123,Inibida,-15.771003950518647,Inibida,LSCC,Mantém Inibida
+Colorectal cancer,-13.116133263796478,Inibida,-7.4702624263799615,Inibida,LSCC,Mantém Inibida
+Complement and coagulation cascades,-21.71412836081022,Inibida,-21.960211283502808,Inibida,LSCC,Mantém Inibida
+Cyanoamino acid metabolism,22.87681527854338,Ativada,16.00552931751132,Ativada,LSCC,Mantém Ativada
+Cysteine and methionine metabolism,12.314087368624136,Ativada,14.113506367185316,Ativada,LSCC,Mantém Ativada
+Cytokine cytokine receptor interaction,-17.604619728458164,Inibida,-6.859897167588641,Inibida,LSCC,Mantém Inibida
+Cytosolic dna sensing,2.0579843702357095,Ativada,1.666371159463317,Ativada,LSCC,Mantém Ativada
+D arginine and d ornithine metabolism,0.0,Inibida,0.0,Inibida,LSCC,Mantém Inibida
+D glutamine and d glutamate metabolism,-11.250989910445185,Inibida,-25.31716452659371,Inibida,LSCC,Mantém Inibida
+Dilated cardiomyopathy,-23.073557736234427,Inibida,-46.351466396474464,Inibida,LSCC,Mantém Inibida
+Dna replication,61.10986113312388,Ativada,46.75276140403483,Ativada,LSCC,Mantém Ativada
+Dopaminergic synapse,-11.314689628983238,Inibida,-10.609823629479056,Inibida,LSCC,Mantém Inibida
+Dorso ventral axis formation,-28.985339779578663,Inibida,-20.263879124483424,Inibida,LSCC,Mantém Inibida
+Drug metabolism cytochrome p450,-2.154601818807264,Inibida,-6.657490425718325,Inibida,LSCC,Mantém Inibida
+Drug metabolism other enzymes,11.95089892877676,Ativada,5.9818402341536085,Ativada,LSCC,Mantém Ativada
+Ecm receptor interaction,10.911801633906911,Ativada,-15.275936249432316,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Endocrine and other factor regulated calcium reabsorption,-8.751413367002007,Inibida,-16.90425761694262,Inibida,LSCC,Mantém Inibida
+Endocytosis,-14.369474168519227,Inibida,-32.12599127479839,Inibida,LSCC,Mantém Inibida
+Endometrial cancer,-3.251040564293675,Inibida,-4.551103390666354,Inibida,LSCC,Mantém Inibida
+Epithelial cell signaling in helicobacter pylori infection,-3.4024814022567194,Inibida,2.499519904845075,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Epstein barr virus infection,-0.3072112073970059,Inibida,2.658860043343163,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Erbb signaling,-7.20472500608219,Inibida,-6.554781975991171,Inibida,LSCC,Mantém Inibida
+Estrogen signaling,-2.3979950020167253,Inibida,-6.343564500884464,Inibida,LSCC,Mantém Inibida
+Ether lipid metabolism,-8.464152594672452,Inibida,-12.77378566302048,Inibida,LSCC,Mantém Inibida
+Fanconi anemia,-11.912901742721209,Inibida,-2.718036866233771,Inibida,LSCC,Mantém Inibida
+Fat digestion and absorption,-3.576502272126921,Inibida,-7.793864272527346,Inibida,LSCC,Mantém Inibida
+Fatty acid biosynthesis,-13.930085380716854,Inibida,2.6658106030580173,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Fatty acid degradation,-16.018953898628492,Inibida,-15.463110220217228,Inibida,LSCC,Mantém Inibida
+Fatty acid elongation,-14.10986735901822,Inibida,-17.722122247672996,Inibida,LSCC,Mantém Inibida
+Fc epsilon ri signaling,-13.683425272024571,Inibida,-11.224494397408316,Inibida,LSCC,Mantém Inibida
+Fc gamma r mediated phagocytosis,-10.739892788632805,Inibida,-7.632794740652715,Inibida,LSCC,Mantém Inibida
+Focal adhesion,-8.118715949134181,Inibida,-14.892670466193827,Inibida,LSCC,Mantém Inibida
+Folate biosynthesis,-16.997579993377148,Inibida,-11.972464729532597,Inibida,LSCC,Mantém Inibida
+Foxo signaling,-2.881684423670606,Inibida,-1.626344417346442,Inibida,LSCC,Mantém Inibida
+Fructose and mannose metabolism,20.868957360323243,Ativada,1.5106334321466093,Ativada,LSCC,Mantém Ativada
+Gabaergic synapse,-0.9653921603379124,Inibida,-8.354672316612918,Inibida,LSCC,Mantém Inibida
+Galactose metabolism,7.587124778005144,Ativada,-1.3090342092869045,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Gap junction,-7.143149400582631,Inibida,-5.2856065118543984,Inibida,LSCC,Mantém Inibida
+Gastric acid secretion,-13.664737651011944,Inibida,-9.2939236213432,Inibida,LSCC,Mantém Inibida
+Glioma,1.1846916878747755,Ativada,-5.089005667074269,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Glucagon signaling,7.50569652155002,Ativada,-6.443407801904097,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Glutamatergic synapse,-3.791963461315616,Inibida,-5.610983530149395,Inibida,LSCC,Mantém Inibida
+Glutathione metabolism,10.837776030401368,Ativada,-4.083630954400258,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Glycerolipid metabolism,-2.604496345275229,Inibida,-7.572843254781911,Inibida,LSCC,Mantém Inibida
+Glycerophospholipid metabolism,-9.602115819767445,Inibida,-12.54202515899004,Inibida,LSCC,Mantém Inibida
+Glycine serine and threonine metabolism,18.97563533696832,Ativada,-2.042932287226311,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Glycolysis gluconeogenesis,13.776307700816442,Ativada,-14.593297076017302,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,12.965130916581243,Ativada,16.271817365799077,Ativada,LSCC,Mantém Ativada
+Glycosaminoglycan biosynthesis heparan sulfate heparin,9.422934991829829,Ativada,6.469204254958874,Ativada,LSCC,Mantém Ativada
+Glycosaminoglycan biosynthesis keratan sulfate,11.311379687224084,Ativada,8.684764543975636,Ativada,LSCC,Mantém Ativada
+Glycosaminoglycan degradation,-21.9896043869431,Inibida,-21.908153492503303,Inibida,LSCC,Mantém Inibida
+Glycosphingolipid biosynthesis ganglio series,-21.74159211032518,Inibida,-3.019898872240451,Inibida,LSCC,Mantém Inibida
+Glycosphingolipid biosynthesis globo series,1.9126588735774297,Ativada,-4.528828501617556,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Glycosphingolipid biosynthesis lacto and neolacto series,15.070653137876338,Ativada,8.619672121921003,Ativada,LSCC,Mantém Ativada
+Glycosylphosphatidylinositol gpi anchor biosynthesis,12.71132189144503,Ativada,4.17303648783985,Ativada,LSCC,Mantém Ativada
+Glyoxylate and dicarboxylate metabolism,7.617541267698597,Ativada,-6.204196608972816,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Gnrh signaling,-2.7135167231448287,Inibida,-10.792522924296318,Inibida,LSCC,Mantém Inibida
+Graft versus host disease,-13.008379042648018,Inibida,-1.3664139476669703,Inibida,LSCC,Mantém Inibida
+Hedgehog signaling,-1.7902039675505386,Inibida,-4.3644343070933695,Inibida,LSCC,Mantém Inibida
+Hematopoietic cell lineage,-21.15416931657662,Inibida,-19.00453738063137,Inibida,LSCC,Mantém Inibida
+Hepatitis b,-7.097645609707472,Inibida,-7.527468249015346,Inibida,LSCC,Mantém Inibida
+Hepatitis c,2.9357156692235473,Ativada,0.4223147476143956,Ativada,LSCC,Mantém Ativada
+Herpes simplex infection,8.836512271467765,Ativada,3.9141501277980577,Ativada,LSCC,Mantém Ativada
+Hif 1 signaling,-9.618443817263667,Inibida,-2.9224385781317817,Inibida,LSCC,Mantém Inibida
+Hippo signaling,0.8695420332595186,Ativada,-2.2709413447447715,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Histidine metabolism,-19.93106379050794,Inibida,-26.780029120836307,Inibida,LSCC,Mantém Inibida
+Homologous recombination,38.27951496976084,Ativada,18.757164018500387,Ativada,LSCC,Mantém Ativada
+Htlv i infection,0.8181596462525568,Ativada,4.30599875331234,Ativada,LSCC,Mantém Ativada
+Huntington s disease,-20.636728924803165,Inibida,-36.49404024759145,Inibida,LSCC,Mantém Inibida
+Hypertrophic cardiomyopathy hcm,-23.073557736234427,Inibida,-46.351466396474464,Inibida,LSCC,Mantém Inibida
+Inflammatory bowel disease ibd,-25.757540852356392,Inibida,-10.501153331871864,Inibida,LSCC,Mantém Inibida
+Inflammatory mediator regulation of trp channels,-2.2463624017970982,Inibida,-7.061901452318516,Inibida,LSCC,Mantém Inibida
+Influenza a,2.202047018993003,Ativada,-0.3591647699895512,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Inositol phosphate metabolism,-5.614630255020575,Inibida,-14.1076470071262,Inibida,LSCC,Mantém Inibida
+Insulin secretion,-6.780176919413744,Inibida,-12.575262398001344,Inibida,LSCC,Mantém Inibida
+Insulin signaling,1.3292779506269443,Ativada,-2.703846661652629,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Intestinal immune network for iga production,8.64907072396475,Ativada,13.410650298781796,Ativada,LSCC,Mantém Ativada
+Jak stat signaling,-9.296268297170904,Inibida,-6.725152432565704,Inibida,LSCC,Mantém Inibida
+Legionellosis,-23.902918464814675,Inibida,-11.046671727839726,Inibida,LSCC,Mantém Inibida
+Leishmaniasis,-17.249433276992004,Inibida,-7.639420014932333,Inibida,LSCC,Mantém Inibida
+Leukocyte transendothelial migration,-19.44892403388724,Inibida,-19.72998829108955,Inibida,LSCC,Mantém Inibida
+Linoleic acid metabolism,-14.98495375173523,Inibida,-17.040281201114524,Inibida,LSCC,Mantém Inibida
+Lipoic acid metabolism,10.412295783955267,Ativada,-10.123816783318912,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Long term depression,-10.459348514590776,Inibida,-17.49449792484972,Inibida,LSCC,Mantém Inibida
+Long term potentiation,-2.224901543363266,Inibida,-13.0771460795511,Inibida,LSCC,Mantém Inibida
+Lysine biosynthesis,-23.1841451063596,Inibida,-31.24645704966747,Inibida,LSCC,Mantém Inibida
+Lysine degradation,-1.2252641013985628,Inibida,-10.392495423940025,Inibida,LSCC,Mantém Inibida
+Lysosome,-17.630267286707834,Inibida,-15.274347571905444,Inibida,LSCC,Mantém Inibida
+Malaria,-21.66595106031463,Inibida,-2.797773562031456,Inibida,LSCC,Mantém Inibida
+Mapk signaling,-3.924382278458476,Inibida,-3.831904673049765,Inibida,LSCC,Mantém Inibida
+Maturity onset diabetes of the young,0.0,Inibida,0.0,Inibida,LSCC,Mantém Inibida
+Measles,2.4423174570572312,Ativada,2.1992691017635404,Ativada,LSCC,Mantém Ativada
+Melanogenesis,-17.353056128160688,Inibida,-18.25988457230577,Inibida,LSCC,Mantém Inibida
+Melanoma,-6.083638954616528,Inibida,-2.7420443946002937,Inibida,LSCC,Mantém Inibida
+Metabolism of xenobiotics by cytochrome p450,17.087101366000592,Ativada,-5.528840927769681,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Micrornas in cancer,-9.170585169386475,Inibida,-5.477604304545534,Inibida,LSCC,Mantém Inibida
+Mineral absorption,8.27861936192876,Ativada,20.637206629004133,Ativada,LSCC,Mantém Ativada
+Mismatch repair,45.830679085274326,Ativada,32.41356423974312,Ativada,LSCC,Mantém Ativada
+Morphine addiction,-12.23078675050382,Inibida,-5.463533065441918,Inibida,LSCC,Mantém Inibida
+Mrna surveillance,13.83694851264528,Ativada,7.252313073116542,Ativada,LSCC,Mantém Ativada
+Mtor signaling,5.771151220549084,Ativada,-0.2381596977166532,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Mucin type o glycan biosynthesis,5.2641206295136405,Ativada,7.4685428177878626,Ativada,LSCC,Mantém Ativada
+N glycan biosynthesis,8.257727552014082,Ativada,12.632490857282994,Ativada,LSCC,Mantém Ativada
+Natural killer cell mediated cytotoxicity,-9.49749872266382,Inibida,-5.9372921403753045,Inibida,LSCC,Mantém Inibida
+Neuroactive ligand receptor interaction,-5.51584949003329,Inibida,-3.3182653525132833,Inibida,LSCC,Mantém Inibida
+Neurotrophin signaling,-1.0601319375046951,Inibida,-2.73615417621296,Inibida,LSCC,Mantém Inibida
+Nf kappa b signaling,-1.1911938702944609,Inibida,2.6160873360130363,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Nicotinate and nicotinamide metabolism,-5.910324816600666,Inibida,-1.6844408253985972,Inibida,LSCC,Mantém Inibida
+Nicotine addiction,0.3640344419280928,Ativada,-2.8993119757066257,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Nitrogen metabolism,-9.576961503421158,Inibida,-13.946227599507957,Inibida,LSCC,Mantém Inibida
+Nod like receptor signaling,-6.151245289030801,Inibida,-5.694967755351718,Inibida,LSCC,Mantém Inibida
+Non alcoholic fatty liver disease nafld,-5.617196476165306,Inibida,-1.773336993861807,Inibida,LSCC,Mantém Inibida
+Non homologous end joining,23.17898405020807,Ativada,17.34369370579364,Ativada,LSCC,Mantém Ativada
+Non small cell lung cancer,-3.9725178987168848,Inibida,-3.038559553137701,Inibida,LSCC,Mantém Inibida
+Notch signaling,-12.604535830770072,Inibida,-3.2205376906285035,Inibida,LSCC,Mantém Inibida
+Nucleotide excision repair,24.807750311625025,Ativada,21.747946013109537,Ativada,LSCC,Mantém Ativada
+Olfactory transduction,1.7093875991852796,Ativada,0.6489780998808709,Ativada,LSCC,Mantém Ativada
+One carbon pool by folate,29.68200124808385,Ativada,20.060857882357087,Ativada,LSCC,Mantém Ativada
+Oocyte meiosis,8.642768268071721,Ativada,3.977801181739945,Ativada,LSCC,Mantém Ativada
+Osteoclast differentiation,-23.307918719371227,Inibida,-7.336178428620592,Inibida,LSCC,Mantém Inibida
+Other glycan degradation,-13.204221917963473,Inibida,-7.5184040250895245,Inibida,LSCC,Mantém Inibida
+Other types of o glycan biosynthesis,3.104718391017782,Ativada,0.8693708633063029,Ativada,LSCC,Mantém Ativada
+Ovarian steroidogenesis,-12.997766198019711,Inibida,-12.17362161510944,Inibida,LSCC,Mantém Inibida
+Oxidative phosphorylation,14.659263122754872,Ativada,5.943952687162532,Ativada,LSCC,Mantém Ativada
+Oxytocin signaling,-4.685488386800504,Inibida,0.4444531830135096,Ativada,LSCC,Inverte (Inibida -> Ativada)
+P53 signaling,17.291897182688203,Ativada,33.87364933580709,Ativada,LSCC,Mantém Ativada
+Pancreatic cancer,-4.776866375382246,Inibida,-4.766411127841339,Inibida,LSCC,Mantém Inibida
+Pancreatic secretion,-19.54657821046359,Inibida,-20.353890508026517,Inibida,LSCC,Mantém Inibida
+Pantothenate and coa biosynthesis,0.3226096768478237,Ativada,-1.5177772171623722,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Parkinson s disease,1.1844308486564632,Ativada,-4.147217114019989,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Pathogenic escherichia coli infection,6.447310918321364,Ativada,-5.96021541301988,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Pathways in cancer,2.0377799177873928,Ativada,-2.716725617633825,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Pentose and glucuronate interconversions,28.143429969531542,Ativada,7.600296713252957,Ativada,LSCC,Mantém Ativada
+Pentose phosphate,19.913703548823506,Ativada,-12.827227519921422,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Peroxisome,-1.4730692170461157,Inibida,-10.478800073408772,Inibida,LSCC,Mantém Inibida
+Pertussis,-12.421908071175164,Inibida,-11.08393218643811,Inibida,LSCC,Mantém Inibida
+Phagosome,9.781456742519712,Ativada,-8.306552045814596,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Phenylalanine metabolism,0.1924681129137547,Ativada,-13.049327458398032,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Phenylalanine tyrosine and tryptophan biosynthesis,38.70680395865108,Ativada,24.231831715328767,Ativada,LSCC,Mantém Ativada
+Phosphatidylinositol signaling system,-3.8163111449853657,Inibida,-10.50828352859944,Inibida,LSCC,Mantém Inibida
+Phototransduction,14.891383560345242,Ativada,5.970617329610315,Ativada,LSCC,Mantém Ativada
+Pi3k akt signaling,5.750890611555749,Ativada,1.2639444280993974,Ativada,LSCC,Mantém Ativada
+Platelet activation,6.342332456291038,Ativada,2.529797860188165,Ativada,LSCC,Mantém Ativada
+Porphyrin and chlorophyll metabolism,9.47691500648205,Ativada,-12.632117852353982,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Ppar signaling,-14.644247855247908,Inibida,5.295248109630787,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Primary bile acid biosynthesis,-15.704426791253525,Inibida,-15.818151349018308,Inibida,LSCC,Mantém Inibida
+Primary immunodeficiency,-1.1911909664384426,Inibida,4.708024182921877,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Prion diseases,2.3642188470595547,Ativada,-9.54527026511716,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Progesterone mediated oocyte maturation,14.800940356640629,Ativada,4.668485957513359,Ativada,LSCC,Mantém Ativada
+Prolactin signaling,-4.8543549161004345,Inibida,-7.757668030744223,Inibida,LSCC,Mantém Inibida
+Propanoate metabolism,-10.615107088093684,Inibida,-21.434034908353,Inibida,LSCC,Mantém Inibida
+Prostate cancer,-3.1022073464156588,Inibida,-3.5956875186634174,Inibida,LSCC,Mantém Inibida
+Proteasome,33.160245396231645,Ativada,11.421146181324415,Ativada,LSCC,Mantém Ativada
+Protein digestion and absorption,6.734838456873729,Ativada,-11.914146960130005,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Protein export,21.3835523548615,Ativada,34.90233438820546,Ativada,LSCC,Mantém Ativada
+Protein processing in endoplasmic reticulum,12.774876536888083,Ativada,4.04315976086604,Ativada,LSCC,Mantém Ativada
+Proteoglycans in cancer,-3.079829411019105,Inibida,-6.095026806379306,Inibida,LSCC,Mantém Inibida
+Proximal tubule bicarbonate reclamation,-11.250989910445185,Inibida,-25.31716452659371,Inibida,LSCC,Mantém Inibida
+Purine metabolism,11.453432176801783,Ativada,1.802783167137968,Ativada,LSCC,Mantém Ativada
+Pyrimidine metabolism,24.934158659056095,Ativada,18.03819989982488,Ativada,LSCC,Mantém Ativada
+Pyruvate metabolism,4.031799753112422,Ativada,-11.998135595151416,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Rap1 signaling,-10.81093518954923,Inibida,-10.302773671446996,Inibida,LSCC,Mantém Inibida
+Ras signaling,-12.264277671104532,Inibida,-11.507051148950028,Inibida,LSCC,Mantém Inibida
+Regulation of actin cytoskeleton,-2.9095842518969386,Inibida,-0.7854158036031628,Inibida,LSCC,Mantém Inibida
+Regulation of autophagy,-17.23912145325533,Inibida,-6.577212018712434,Inibida,LSCC,Mantém Inibida
+Regulation of lipolysis in adipocytes,-17.885183884078042,Inibida,-14.368695159695152,Inibida,LSCC,Mantém Inibida
+Renal cell carcinoma,-13.54948141489078,Inibida,-10.596307666473365,Inibida,LSCC,Mantém Inibida
+Renin angiotensin system,-21.913246933271207,Inibida,-30.9605170544203,Inibida,LSCC,Mantém Inibida
+Retinol metabolism,4.746689192543847,Ativada,-10.61725481246149,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Retrograde endocannabinoid signaling,-3.5106461234024047,Inibida,-12.286200760224638,Inibida,LSCC,Mantém Inibida
+Rheumatoid arthritis,-9.756284281986014,Inibida,-1.0248104607502275,Inibida,LSCC,Mantém Inibida
+Riboflavin metabolism,17.921818844996515,Ativada,-18.74139972847582,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Ribosome,20.073295317427544,Ativada,29.67025104658755,Ativada,LSCC,Mantém Ativada
+Ribosome biogenesis in eukaryotes,32.00529083170402,Ativada,29.425730075930147,Ativada,LSCC,Mantém Ativada
+Rig i like receptor signaling,0.5214144677675545,Ativada,-0.6273029467708818,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Rna degradation,17.230369967952367,Ativada,10.767299325155768,Ativada,LSCC,Mantém Ativada
+Rna polymerase,18.117543448682344,Ativada,21.557073317702457,Ativada,LSCC,Mantém Ativada
+Rna transport,30.5568150902015,Ativada,21.07817144175859,Ativada,LSCC,Mantém Ativada
+Salivary secretion,8.232693595149945,Ativada,-12.134201131441264,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Salmonella infection,0.0191319806836999,Ativada,-5.374673164451427,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Selenocompound metabolism,11.469601703783209,Ativada,-7.860073206602418,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Serotonergic synapse,-12.40846200154783,Inibida,-15.795354193894958,Inibida,LSCC,Mantém Inibida
+Shigellosis,13.06573575702453,Ativada,-3.9483295288595097,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Signaling pathways regulating pluripotency of stem cells,220.64412324411435,Ativada,17.66410529488199,Ativada,LSCC,Mantém Ativada
+Small cell lung cancer,-4.174757075237503,Inibida,-13.485149119363845,Inibida,LSCC,Mantém Inibida
+Snare interactions in vesicular transport,5.353685478637568,Ativada,11.414564850648162,Ativada,LSCC,Mantém Ativada
+Sphingolipid metabolism,-1.7167645122784596,Inibida,-0.1864203367226147,Inibida,LSCC,Mantém Inibida
+Sphingolipid signaling,-7.803739899667465,Inibida,-7.378771809784887,Inibida,LSCC,Mantém Inibida
+Spliceosome,24.375499834399804,Ativada,23.61435328658292,Ativada,LSCC,Mantém Ativada
+Staphylococcus aureus infection,-41.83236907628498,Inibida,-29.30170024281667,Inibida,LSCC,Mantém Inibida
+Starch and sucrose metabolism,12.000600545579024,Ativada,0.9454782712592088,Ativada,LSCC,Mantém Ativada
+Steroid biosynthesis,-0.2433734539223059,Inibida,1.6959715973299732,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Steroid hormone biosynthesis,18.179037974876454,Ativada,1.496861022384482,Ativada,LSCC,Mantém Ativada
+Sulfur metabolism,-15.963854518087444,Inibida,-6.77990530674714,Inibida,LSCC,Mantém Inibida
+Sulfur relay system,2.9384851931157514,Ativada,-14.069013318959344,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Synaptic vesicle cycle,-26.941224259106615,Inibida,-26.449007615023344,Inibida,LSCC,Mantém Inibida
+Synthesis and degradation of ketone bodies,4.491824569955715,Ativada,-13.29750149145665,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Systemic lupus erythematosus,-60.699401670614506,Inibida,-48.0637527607387,Inibida,LSCC,Mantém Inibida
+T cell receptor signaling,-10.822926223263869,Inibida,-5.63512836882251,Inibida,LSCC,Mantém Inibida
+Taste transduction,-9.33970113523274,Inibida,-12.923498313763734,Inibida,LSCC,Mantém Inibida
+Taurine and hypotaurine metabolism,-7.5071158574485,Inibida,-2.479969960551711,Inibida,LSCC,Mantém Inibida
+Terpenoid backbone biosynthesis,5.596172640232474,Ativada,-1.362285526155674,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Tgf beta signaling,4.728136926121565,Ativada,6.577375156311746,Ativada,LSCC,Mantém Ativada
+Thiamine metabolism,-13.505900548637824,Inibida,-28.71632479888831,Inibida,LSCC,Mantém Inibida
+Thyroid cancer,1.5482736933585823,Ativada,-7.051122137559693,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Thyroid hormone signaling,-3.081555822028809,Inibida,-10.621589805969966,Inibida,LSCC,Mantém Inibida
+Thyroid hormone synthesis,-23.770963483201104,Inibida,-44.36597088737126,Inibida,LSCC,Mantém Inibida
+Tight junction,-17.98003491908113,Inibida,-26.590996375422133,Inibida,LSCC,Mantém Inibida
+Tnf signaling,-9.154548856235117,Inibida,-3.358038902845567,Inibida,LSCC,Mantém Inibida
+Toll like receptor signaling,2.2459225064369557,Ativada,-2.4968797599063492,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Toxoplasmosis,-1.9385356803843157,Inibida,-3.156965992899541,Inibida,LSCC,Mantém Inibida
+Transcriptional misregulation in cancer,-5.062731014130968,Inibida,2.6767344303706806,Ativada,LSCC,Inverte (Inibida -> Ativada)
+Tryptophan metabolism,-21.4643537148143,Inibida,-19.63768061176576,Inibida,LSCC,Mantém Inibida
+Tuberculosis,9.161601628184762,Ativada,3.0779669400624625,Ativada,LSCC,Mantém Ativada
+Type i diabetes mellitus,-31.732375312199473,Inibida,-17.302763797195986,Inibida,LSCC,Mantém Inibida
+Type ii diabetes mellitus,-6.336961393258914,Inibida,-26.759836987577845,Inibida,LSCC,Mantém Inibida
+Tyrosine metabolism,5.916472485667874,Ativada,-9.156533002584757,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Ubiquinone and other terpenoid quinone biosynthesis,13.802187538998002,Ativada,-7.698747851827583,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Ubiquitin mediated proteolysis,13.337226892340704,Ativada,7.196482856768298,Ativada,LSCC,Mantém Ativada
+Valine leucine and isoleucine biosynthesis,7.950043873752369,Ativada,11.69114376732242,Ativada,LSCC,Mantém Ativada
+Valine leucine and isoleucine degradation,-5.29924602860353,Inibida,-13.918259943219695,Inibida,LSCC,Mantém Inibida
+Vascular smooth muscle contraction,-69.24806566243902,Inibida,-73.71436792258832,Inibida,LSCC,Mantém Inibida
+Vasopressin regulated water reabsorption,-6.125889440695461,Inibida,-11.716504308251546,Inibida,LSCC,Mantém Inibida
+Vegf signaling,-4.217173296656966,Inibida,-8.545867733709835,Inibida,LSCC,Mantém Inibida
+Vibrio cholerae infection,-16.706522815479968,Inibida,-14.23962320311184,Inibida,LSCC,Mantém Inibida
+Viral carcinogenesis,7.608987544511709,Ativada,4.139974401331756,Ativada,LSCC,Mantém Ativada
+Viral myocarditis,3.7971801539968,Ativada,5.7105140176082685,Ativada,LSCC,Mantém Ativada
+Vitamin b6 metabolism,-19.72890597806668,Inibida,-31.91501498595601,Inibida,LSCC,Mantém Inibida
+Vitamin digestion and absorption,-4.088296359245063,Inibida,-28.41328443844853,Inibida,LSCC,Mantém Inibida
+Wnt signaling,3.5228484624817686,Ativada,-2.839519139128958,Inibida,LSCC,Inverte (Ativada -> Inibida)
+Abc transporters,-10.364691774918146,Inibida,-8.844552435678395,Inibida,LUAD,Mantém Inibida
+Acute myeloid leukemia,-7.746787163034065,Inibida,-4.248493137040051,Inibida,LUAD,Mantém Inibida
+Adherens junction,3.616009340852544,Ativada,5.953980677354552,Ativada,LUAD,Mantém Ativada
+Adipocytokine signaling,-5.879675345420809,Inibida,8.296925526583406,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Adrenergic signaling in cardiomyocytes,-11.653123566877568,Inibida,-11.570388233218196,Inibida,LUAD,Mantém Inibida
+African trypanosomiasis,-17.76036501641327,Inibida,-34.88409844275843,Inibida,LUAD,Mantém Inibida
+Alanine aspartate and glutamate metabolism,9.593028507130736,Ativada,4.313322185323414,Ativada,LUAD,Mantém Ativada
+Alcoholism,-4.178323110284865,Inibida,-8.66075777845419,Inibida,LUAD,Mantém Inibida
+Aldosterone regulated sodium reabsorption,-11.463644501523945,Inibida,-8.376343544513036,Inibida,LUAD,Mantém Inibida
+Allograft rejection,-21.790943806663694,Inibida,-7.899015083866358,Inibida,LUAD,Mantém Inibida
+Alpha linolenic acid metabolism,-9.153313043184388,Inibida,-6.370895510583573,Inibida,LUAD,Mantém Inibida
+Alzheimer s disease,6.860888073133907,Ativada,-0.9817405729301372,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Amino sugar and nucleotide sugar metabolism,14.59838949151794,Ativada,12.239440516746267,Ativada,LUAD,Mantém Ativada
+Aminoacyl trna biosynthesis,1.5994412782722778,Ativada,1.5671038114512168,Ativada,LUAD,Mantém Ativada
+Amoebiasis,-22.576857359217964,Inibida,-8.552494318343124,Inibida,LUAD,Mantém Inibida
+Amphetamine addiction,0.3480339597383134,Ativada,-3.7305966630092215,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Ampk signaling,-2.293553904543346,Inibida,-4.299027129310928,Inibida,LUAD,Mantém Inibida
+Amyotrophic lateral sclerosis als,3.4724452044048073,Ativada,9.276186383095247,Ativada,LUAD,Mantém Ativada
+Antigen processing and presentation,-5.067159923261227,Inibida,-0.9253804848189852,Inibida,LUAD,Mantém Inibida
+Apoptosis,2.7503759099063996,Ativada,2.6310323980437,Ativada,LUAD,Mantém Ativada
+Arachidonic acid metabolism,-9.344391578154267,Inibida,-5.946743825610466,Inibida,LUAD,Mantém Inibida
+Arginine and proline metabolism,10.84187384282393,Ativada,1.1533085613654694,Ativada,LUAD,Mantém Ativada
+Arrhythmogenic right ventricular cardiomyopathy arvc,11.755460195585654,Ativada,-4.39609794104428,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Ascorbate and aldarate metabolism,3.781026639287307,Ativada,3.88375366835043,Ativada,LUAD,Mantém Ativada
+Asthma,-15.93990462909906,Inibida,-10.106863182499575,Inibida,LUAD,Mantém Inibida
+Autoimmune thyroid disease,-8.82310763746136,Inibida,-10.153089738574096,Inibida,LUAD,Mantém Inibida
+Axon guidance,-1.6381795923952682,Inibida,2.7735696048692144,Ativada,LUAD,Inverte (Inibida -> Ativada)
+B cell receptor signaling,-5.140633073539027,Inibida,0.9538642617242024,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Bacterial invasion of epithelial cells,-12.32913943121212,Inibida,-10.200190690989594,Inibida,LUAD,Mantém Inibida
+Basal cell carcinoma,-6.43800446678385,Inibida,6.951522515095346,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Basal transcription factors,6.3891903856843015,Ativada,8.582072264041695,Ativada,LUAD,Mantém Ativada
+Base excision repair,19.432788677688592,Ativada,13.00167043480811,Ativada,LUAD,Mantém Ativada
+Beta alanine metabolism,-10.852961121466375,Inibida,-8.855187236924786,Inibida,LUAD,Mantém Inibida
+Bile secretion,-17.209383140353687,Inibida,-3.525250831246708,Inibida,LUAD,Mantém Inibida
+Biosynthesis of unsaturated fatty acids,-8.978931684340777,Inibida,-2.077409748721202,Inibida,LUAD,Mantém Inibida
+Biotin metabolism,-17.12181466455584,Inibida,-28.70347502701821,Inibida,LUAD,Mantém Inibida
+Bladder cancer,-5.570814062216364,Inibida,-8.291891616553313,Inibida,LUAD,Mantém Inibida
+Butanoate metabolism,-2.315530479437519,Inibida,-1.8092527939161351,Inibida,LUAD,Mantém Inibida
+Butirosin and neomycin biosynthesis,-3.0559340077928896,Inibida,10.824473242124943,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Caffeine metabolism,22.88942950223397,Ativada,10.949154155506813,Ativada,LUAD,Mantém Ativada
+Calcium signaling,-11.384126678659548,Inibida,-9.333061745391063,Inibida,LUAD,Mantém Inibida
+Camp signaling,-5.721364207140045,Inibida,-2.6395656815809363,Inibida,LUAD,Mantém Inibida
+Carbohydrate digestion and absorption,-14.120650576994432,Inibida,-4.195971855664568,Inibida,LUAD,Mantém Inibida
+Cardiac muscle contraction,-37.353178868798985,Inibida,-33.27333527338953,Inibida,LUAD,Mantém Inibida
+Cell adhesion molecules cams,-25.113368521183343,Inibida,-25.62117035427792,Inibida,LUAD,Mantém Inibida
+Cell cycle,-7.234978536054933,Inibida,-4.156295512422976,Inibida,LUAD,Mantém Inibida
+Central carbon metabolism in cancer,7.753212272866331,Ativada,2.418412189394263,Ativada,LUAD,Mantém Ativada
+Cgmp pkg signaling,-2.7030924603273245,Inibida,-1.456968751557833,Inibida,LUAD,Mantém Inibida
+Chagas disease american trypanosomiasis,-10.643087463144148,Inibida,-5.519778835190838,Inibida,LUAD,Mantém Inibida
+Chemical carcinogenesis,-13.181812138821494,Inibida,-18.745969244953372,Inibida,LUAD,Mantém Inibida
+Chemokine signaling,-13.405335398586807,Inibida,-8.899853028375928,Inibida,LUAD,Mantém Inibida
+Choline metabolism in cancer,-11.983511944084867,Inibida,-4.689256692123716,Inibida,LUAD,Mantém Inibida
+Cholinergic synapse,-11.97731896015575,Inibida,-11.56557661262005,Inibida,LUAD,Mantém Inibida
+Chronic myeloid leukemia,-9.871413493945,Inibida,-5.864496606749644,Inibida,LUAD,Mantém Inibida
+Circadian entrainment,-3.671331020128389,Inibida,-4.978250772920303,Inibida,LUAD,Mantém Inibida
+Circadian rhythm,13.830939927794594,Ativada,2.3612066045194875,Ativada,LUAD,Mantém Ativada
+Citrate cycle tca cycle,12.061033807948553,Ativada,13.555907738475922,Ativada,LUAD,Mantém Ativada
+Cocaine addiction,0.1578961941381468,Ativada,2.3271175976318537,Ativada,LUAD,Mantém Ativada
+Collecting duct acid secretion,3.55818137447875,Ativada,-7.380435167530458,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Colorectal cancer,-18.3601407230035,Inibida,-8.458419040038276,Inibida,LUAD,Mantém Inibida
+Complement and coagulation cascades,-24.67967397319226,Inibida,-22.015816392114715,Inibida,LUAD,Mantém Inibida
+Cyanoamino acid metabolism,17.985693850454982,Ativada,9.535479859522978,Ativada,LUAD,Mantém Ativada
+Cysteine and methionine metabolism,9.36114030162862,Ativada,10.691663337186004,Ativada,LUAD,Mantém Ativada
+Cytokine cytokine receptor interaction,-11.092129251663303,Inibida,-2.8048414957222367,Inibida,LUAD,Mantém Inibida
+Cytosolic dna sensing,4.029530244469696,Ativada,4.985129251607213,Ativada,LUAD,Mantém Ativada
+D arginine and d ornithine metabolism,0.0,Inibida,0.0,Inibida,LUAD,Mantém Inibida
+D glutamine and d glutamate metabolism,-5.1769005321742885,Inibida,-0.0333449771604543,Inibida,LUAD,Mantém Inibida
+Dilated cardiomyopathy,-21.696677485772582,Inibida,-37.497116633858454,Inibida,LUAD,Mantém Inibida
+Dna replication,26.699334624745543,Ativada,19.372766152036395,Ativada,LUAD,Mantém Ativada
+Dopaminergic synapse,-8.514844476871781,Inibida,-6.608378029748517,Inibida,LUAD,Mantém Inibida
+Dorso ventral axis formation,-32.456610973029385,Inibida,-16.05573143734001,Inibida,LUAD,Mantém Inibida
+Drug metabolism cytochrome p450,-9.741350424395195,Inibida,-3.552885109162024,Inibida,LUAD,Mantém Inibida
+Drug metabolism other enzymes,2.542929357924695,Ativada,1.5943694258283192,Ativada,LUAD,Mantém Ativada
+Ecm receptor interaction,7.759295877346821,Ativada,-20.129757457977465,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Endocrine and other factor regulated calcium reabsorption,-12.547238884436815,Inibida,-9.840854066628276,Inibida,LUAD,Mantém Inibida
+Endocytosis,-13.745201026081077,Inibida,-21.458348216012848,Inibida,LUAD,Mantém Inibida
+Endometrial cancer,-7.705989425554244,Inibida,-7.059214660110564,Inibida,LUAD,Mantém Inibida
+Epithelial cell signaling in helicobacter pylori infection,-2.065228089937297,Inibida,4.350582705814344,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Epstein barr virus infection,-2.412575130927268,Inibida,1.1739391404935988,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Erbb signaling,-5.86996826324048,Inibida,-5.566927212136497,Inibida,LUAD,Mantém Inibida
+Estrogen signaling,-5.490549378021751,Inibida,-6.768255283642718,Inibida,LUAD,Mantém Inibida
+Ether lipid metabolism,-3.2446581499296236,Inibida,-7.766967057121487,Inibida,LUAD,Mantém Inibida
+Fanconi anemia,-5.62741764334645,Inibida,-3.0032858760007732,Inibida,LUAD,Mantém Inibida
+Fat digestion and absorption,4.040702207316492,Ativada,-0.4595541642844887,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Fatty acid biosynthesis,-15.020048056188513,Inibida,0.2439551745259864,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Fatty acid degradation,-8.183326513478415,Inibida,-0.5963399148264862,Inibida,LUAD,Mantém Inibida
+Fatty acid elongation,-9.758116943465891,Inibida,-0.5007008055052858,Inibida,LUAD,Mantém Inibida
+Fc epsilon ri signaling,-15.209535856277146,Inibida,-10.621192451438574,Inibida,LUAD,Mantém Inibida
+Fc gamma r mediated phagocytosis,-14.305042012547776,Inibida,-7.852670017728546,Inibida,LUAD,Mantém Inibida
+Focal adhesion,-11.433558440065138,Inibida,-16.709653021252784,Inibida,LUAD,Mantém Inibida
+Folate biosynthesis,-16.404620372077588,Inibida,-10.690474940005853,Inibida,LUAD,Mantém Inibida
+Foxo signaling,-1.409874167758669,Inibida,1.3223118736195745,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Fructose and mannose metabolism,16.0072917843239,Ativada,3.777360175698189,Ativada,LUAD,Mantém Ativada
+Gabaergic synapse,-3.935296145891077,Inibida,-8.386379240277254,Inibida,LUAD,Mantém Inibida
+Galactose metabolism,4.80193460421773,Ativada,3.343851089667728,Ativada,LUAD,Mantém Ativada
+Gap junction,-1.1540076310094964,Inibida,-2.7589080708570073,Inibida,LUAD,Mantém Inibida
+Gastric acid secretion,-6.783073175153881,Inibida,-2.352788578698639,Inibida,LUAD,Mantém Inibida
+Glioma,-7.610622579082607,Inibida,-7.523439770789242,Inibida,LUAD,Mantém Inibida
+Glucagon signaling,3.2312433590126597,Ativada,-2.5304929878509337,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Glutamatergic synapse,-3.340559034789807,Inibida,-4.382601872218622,Inibida,LUAD,Mantém Inibida
+Glutathione metabolism,0.2710035362295656,Ativada,-10.092872030942775,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Glycerolipid metabolism,-0.8123443793796576,Inibida,-2.7852351309696206,Inibida,LUAD,Mantém Inibida
+Glycerophospholipid metabolism,-6.853228488404224,Inibida,-7.559176281217613,Inibida,LUAD,Mantém Inibida
+Glycine serine and threonine metabolism,12.037769612082323,Ativada,-3.446352171591168,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Glycolysis gluconeogenesis,6.342675229904017,Ativada,-11.078461733133722,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,15.44649211532498,Ativada,7.211253061393089,Ativada,LUAD,Mantém Ativada
+Glycosaminoglycan biosynthesis heparan sulfate heparin,4.894033244144671,Ativada,-1.1779042557227428,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Glycosaminoglycan biosynthesis keratan sulfate,14.221280214527516,Ativada,9.717403915438116,Ativada,LUAD,Mantém Ativada
+Glycosaminoglycan degradation,-8.96574457512184,Inibida,-2.857894880345029,Inibida,LUAD,Mantém Inibida
+Glycosphingolipid biosynthesis ganglio series,-6.04702476878372,Inibida,-1.3097944181604406,Inibida,LUAD,Mantém Inibida
+Glycosphingolipid biosynthesis globo series,-0.1599631622661079,Inibida,-1.9566974346084305,Inibida,LUAD,Mantém Inibida
+Glycosphingolipid biosynthesis lacto and neolacto series,16.000542834759113,Ativada,-2.448992279146258,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Glycosylphosphatidylinositol gpi anchor biosynthesis,5.959136536959408,Ativada,0.0643015045784808,Ativada,LUAD,Mantém Ativada
+Glyoxylate and dicarboxylate metabolism,1.801721894857923,Ativada,-8.056201417920269,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Gnrh signaling,-5.931140202676628,Inibida,-10.779994560709296,Inibida,LUAD,Mantém Inibida
+Graft versus host disease,-8.82310763746136,Inibida,-10.153089738574096,Inibida,LUAD,Mantém Inibida
+Hedgehog signaling,2.1820525942669153,Ativada,2.400234161246935,Ativada,LUAD,Mantém Ativada
+Hematopoietic cell lineage,-19.53814719589257,Inibida,-17.423640069337694,Inibida,LUAD,Mantém Inibida
+Hepatitis b,-9.42097025976259,Inibida,-4.1236237977284995,Inibida,LUAD,Mantém Inibida
+Hepatitis c,-0.2176580831457628,Inibida,-0.4240341762858606,Inibida,LUAD,Mantém Inibida
+Herpes simplex infection,6.912445740189084,Ativada,1.5207330468443323,Ativada,LUAD,Mantém Ativada
+Hif 1 signaling,-6.838365181154828,Inibida,-2.5726660871769136,Inibida,LUAD,Mantém Inibida
+Hippo signaling,1.376363944191005,Ativada,-2.123195213369682,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Histidine metabolism,-5.7707367348294865,Inibida,-9.599009177810682,Inibida,LUAD,Mantém Inibida
+Homologous recombination,14.584524513148263,Ativada,9.4043129572299,Ativada,LUAD,Mantém Ativada
+Htlv i infection,4.082968114559975,Ativada,2.446354529477115,Ativada,LUAD,Mantém Ativada
+Huntington s disease,-27.538664784818735,Inibida,-31.10863547411702,Inibida,LUAD,Mantém Inibida
+Hypertrophic cardiomyopathy hcm,-21.696677485772582,Inibida,-37.497116633858454,Inibida,LUAD,Mantém Inibida
+Inflammatory bowel disease ibd,-34.169901247863905,Inibida,-10.35587950600198,Inibida,LUAD,Mantém Inibida
+Inflammatory mediator regulation of trp channels,-7.314580285503169,Inibida,-10.635453644578526,Inibida,LUAD,Mantém Inibida
+Influenza a,7.996505997654063,Ativada,2.7772286515165163,Ativada,LUAD,Mantém Ativada
+Inositol phosphate metabolism,-7.620017069689279,Inibida,-12.270645343243128,Inibida,LUAD,Mantém Inibida
+Insulin secretion,-6.524114139941156,Inibida,-5.726955953341529,Inibida,LUAD,Mantém Inibida
+Insulin signaling,-1.4318506484119624,Inibida,-2.5273102121000677,Inibida,LUAD,Mantém Inibida
+Intestinal immune network for iga production,7.605113445560177,Ativada,14.944302879580595,Ativada,LUAD,Mantém Ativada
+Jak stat signaling,-7.721908186573109,Inibida,-4.851653009336792,Inibida,LUAD,Mantém Inibida
+Legionellosis,-29.41070279596708,Inibida,-16.497232281328184,Inibida,LUAD,Mantém Inibida
+Leishmaniasis,-17.70469200286525,Inibida,-7.750459863810343,Inibida,LUAD,Mantém Inibida
+Leukocyte transendothelial migration,-20.936770858610405,Inibida,-22.886061897826565,Inibida,LUAD,Mantém Inibida
+Linoleic acid metabolism,-10.040756811414523,Inibida,-7.101773903897785,Inibida,LUAD,Mantém Inibida
+Lipoic acid metabolism,0.9069285096524488,Ativada,-9.149174167046908,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Long term depression,-11.612177651785077,Inibida,-16.064745382389695,Inibida,LUAD,Mantém Inibida
+Long term potentiation,-7.443939739422158,Inibida,-9.09029282580728,Inibida,LUAD,Mantém Inibida
+Lysine biosynthesis,6.237539467911617,Ativada,-12.992644532501602,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Lysine degradation,-5.223662825193765,Inibida,-4.053139735478075,Inibida,LUAD,Mantém Inibida
+Lysosome,-5.2456134069742,Inibida,2.6874860834839844,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Malaria,-25.54476788613329,Inibida,-6.5842091717798725,Inibida,LUAD,Mantém Inibida
+Mapk signaling,-7.1455110436202425,Inibida,-4.063526340809594,Inibida,LUAD,Mantém Inibida
+Maturity onset diabetes of the young,0.0,Inibida,0.0,Inibida,LUAD,Mantém Inibida
+Measles,0.0534995416109129,Ativada,2.0591328245341725,Ativada,LUAD,Mantém Ativada
+Melanogenesis,-15.187809423347812,Inibida,-11.95983771125162,Inibida,LUAD,Mantém Inibida
+Melanoma,-7.526343609911762,Inibida,-3.2127968560061353,Inibida,LUAD,Mantém Inibida
+Metabolism of xenobiotics by cytochrome p450,-11.838928128103406,Inibida,-18.104087300369752,Inibida,LUAD,Mantém Inibida
+Micrornas in cancer,1.0319878930880992,Ativada,0.5545299223761416,Ativada,LUAD,Mantém Ativada
+Mineral absorption,42.32275644480049,Ativada,23.44664300514941,Ativada,LUAD,Mantém Ativada
+Mismatch repair,17.010226672255936,Ativada,20.48543834281254,Ativada,LUAD,Mantém Ativada
+Morphine addiction,-9.166612797985648,Inibida,-2.237638069967807,Inibida,LUAD,Mantém Inibida
+Mrna surveillance,7.461588759550078,Ativada,7.082082803149451,Ativada,LUAD,Mantém Ativada
+Mtor signaling,0.7682716232613068,Ativada,-5.350252563868339,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Mucin type o glycan biosynthesis,18.629913681449352,Ativada,9.1170247772406,Ativada,LUAD,Mantém Ativada
+N glycan biosynthesis,10.979166419700752,Ativada,8.280693649983373,Ativada,LUAD,Mantém Ativada
+Natural killer cell mediated cytotoxicity,-10.540700454862552,Inibida,-6.962019995680451,Inibida,LUAD,Mantém Inibida
+Neuroactive ligand receptor interaction,-5.635564794614449,Inibida,-3.6260787998136728,Inibida,LUAD,Mantém Inibida
+Neurotrophin signaling,-7.124394677208075,Inibida,-5.738737484944183,Inibida,LUAD,Mantém Inibida
+Nf kappa b signaling,-1.3383093541192657,Inibida,2.6390251953839745,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Nicotinate and nicotinamide metabolism,7.047068697869261,Ativada,3.134029162914092,Ativada,LUAD,Mantém Ativada
+Nicotine addiction,-0.1327745632848704,Inibida,-2.1315214858090754,Inibida,LUAD,Mantém Inibida
+Nitrogen metabolism,-9.700880629139736,Inibida,-1.4402879810118452,Inibida,LUAD,Mantém Inibida
+Nod like receptor signaling,-6.788037536205374,Inibida,-3.0025159755572863,Inibida,LUAD,Mantém Inibida
+Non alcoholic fatty liver disease nafld,-3.6586792237143735,Inibida,-0.1182208799006938,Inibida,LUAD,Mantém Inibida
+Non homologous end joining,16.256946680621347,Ativada,15.031809547395955,Ativada,LUAD,Mantém Ativada
+Non small cell lung cancer,-6.563985565138064,Inibida,-2.3040254787433323,Inibida,LUAD,Mantém Inibida
+Notch signaling,-3.791413685129141,Inibida,1.575236213885806,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Nucleotide excision repair,8.650912957883595,Ativada,8.285063570168429,Ativada,LUAD,Mantém Ativada
+Olfactory transduction,-0.3473669210878581,Inibida,-0.2136926843863361,Inibida,LUAD,Mantém Inibida
+One carbon pool by folate,22.32942835851627,Ativada,13.191095110433684,Ativada,LUAD,Mantém Ativada
+Oocyte meiosis,7.814623902789563,Ativada,7.181736331237847,Ativada,LUAD,Mantém Ativada
+Osteoclast differentiation,-24.7761677933968,Inibida,-9.130542556019035,Inibida,LUAD,Mantém Inibida
+Other glycan degradation,2.1909342442784268,Ativada,6.975825369008355,Ativada,LUAD,Mantém Ativada
+Other types of o glycan biosynthesis,1.8609508732801323,Ativada,-3.8498575176939434,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Ovarian steroidogenesis,-7.456357486486043,Inibida,-7.370955606799789,Inibida,LUAD,Mantém Inibida
+Oxidative phosphorylation,7.683024630781794,Ativada,6.810077309402216,Ativada,LUAD,Mantém Ativada
+Oxytocin signaling,-2.904779537118345,Inibida,-0.3045707991611064,Inibida,LUAD,Mantém Inibida
+P53 signaling,8.184052801680375,Ativada,16.963907862687915,Ativada,LUAD,Mantém Ativada
+Pancreatic cancer,-11.993428701898557,Inibida,-7.50502455327552,Inibida,LUAD,Mantém Inibida
+Pancreatic secretion,-19.38388942613565,Inibida,-14.515400280397934,Inibida,LUAD,Mantém Inibida
+Pantothenate and coa biosynthesis,5.350829435368261,Ativada,-7.171400224269293,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Parkinson s disease,-9.749118188025331,Inibida,-3.0154609114277036,Inibida,LUAD,Mantém Inibida
+Pathogenic escherichia coli infection,0.8000099277734959,Ativada,-7.846991081873177,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Pathways in cancer,-10.864216194043532,Inibida,-7.751339619131269,Inibida,LUAD,Mantém Inibida
+Pentose and glucuronate interconversions,7.15694422895567,Ativada,3.071786675250666,Ativada,LUAD,Mantém Ativada
+Pentose phosphate,11.232285666861609,Ativada,-9.460950663296751,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Peroxisome,2.0336672648448033,Ativada,-1.5834986620427771,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Pertussis,-17.274333786314806,Inibida,-14.465958699078262,Inibida,LUAD,Mantém Inibida
+Phagosome,-0.571238939663205,Inibida,-9.514914100846427,Inibida,LUAD,Mantém Inibida
+Phenylalanine metabolism,-3.500221665065074,Inibida,-9.690814194017328,Inibida,LUAD,Mantém Inibida
+Phenylalanine tyrosine and tryptophan biosynthesis,35.0094478318386,Ativada,24.962175961215692,Ativada,LUAD,Mantém Ativada
+Phosphatidylinositol signaling system,-10.223866121140135,Inibida,-10.902507377347936,Inibida,LUAD,Mantém Inibida
+Phototransduction,8.13322411563132,Ativada,1.2987042733045957,Ativada,LUAD,Mantém Ativada
+Pi3k akt signaling,5.799770937517616,Ativada,1.3133468291761707,Ativada,LUAD,Mantém Ativada
+Platelet activation,2.1157715810303084,Ativada,-0.0065177126219788,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Porphyrin and chlorophyll metabolism,18.919238866546824,Ativada,-7.772751883891924,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Ppar signaling,-11.2196723043307,Inibida,1.6790506463039936,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Primary bile acid biosynthesis,-0.2182899793045234,Inibida,-5.77803066259315,Inibida,LUAD,Mantém Inibida
+Primary immunodeficiency,-4.468113145834748,Inibida,-1.0402126849564124,Inibida,LUAD,Mantém Inibida
+Prion diseases,-11.23048912912709,Inibida,-12.30009086173379,Inibida,LUAD,Mantém Inibida
+Progesterone mediated oocyte maturation,10.832509504834633,Ativada,1.9778897999087777,Ativada,LUAD,Mantém Ativada
+Prolactin signaling,-4.941605515625873,Inibida,-6.247651629638344,Inibida,LUAD,Mantém Inibida
+Propanoate metabolism,-11.5442964742007,Inibida,-5.75347151887994,Inibida,LUAD,Mantém Inibida
+Prostate cancer,-3.5493923014343296,Inibida,-2.1999625110549323,Inibida,LUAD,Mantém Inibida
+Proteasome,19.60336986218854,Ativada,8.406363637944061,Ativada,LUAD,Mantém Ativada
+Protein digestion and absorption,4.972408843292469,Ativada,-10.351989711898932,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Protein export,22.96997048292073,Ativada,31.766922493558507,Ativada,LUAD,Mantém Ativada
+Protein processing in endoplasmic reticulum,11.982015885471546,Ativada,3.709739936813932,Ativada,LUAD,Mantém Ativada
+Proteoglycans in cancer,-10.250432480734553,Inibida,-8.005390812563947,Inibida,LUAD,Mantém Inibida
+Proximal tubule bicarbonate reclamation,-5.1769005321742885,Inibida,-0.0333449771604543,Inibida,LUAD,Mantém Inibida
+Purine metabolism,6.322104640941119,Ativada,-0.2685216653274098,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Pyrimidine metabolism,16.1875668798666,Ativada,11.623450107472756,Ativada,LUAD,Mantém Ativada
+Pyruvate metabolism,3.5865670395264124,Ativada,-2.0327542505046092,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Rap1 signaling,-15.335430432061568,Inibida,-12.067634126085796,Inibida,LUAD,Mantém Inibida
+Ras signaling,-14.255219314112477,Inibida,-10.112232834199336,Inibida,LUAD,Mantém Inibida
+Regulation of actin cytoskeleton,2.7627517759621933,Ativada,1.9565569316799576,Ativada,LUAD,Mantém Ativada
+Regulation of autophagy,-21.05666305447724,Inibida,2.305113054304938,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Regulation of lipolysis in adipocytes,-13.605594086114875,Inibida,-9.189915411634706,Inibida,LUAD,Mantém Inibida
+Renal cell carcinoma,-19.66204276638067,Inibida,-13.405453774875712,Inibida,LUAD,Mantém Inibida
+Renin angiotensin system,-16.371452703339813,Inibida,-21.54672232957418,Inibida,LUAD,Mantém Inibida
+Retinol metabolism,-11.726222060118696,Inibida,-14.619539352504592,Inibida,LUAD,Mantém Inibida
+Retrograde endocannabinoid signaling,-6.550801850963246,Inibida,-10.880674287450637,Inibida,LUAD,Mantém Inibida
+Rheumatoid arthritis,-6.61733072809602,Inibida,-7.614817303930571,Inibida,LUAD,Mantém Inibida
+Riboflavin metabolism,15.672327821863975,Ativada,-8.947072047356293,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Ribosome,6.825242250646643,Ativada,23.013133054344564,Ativada,LUAD,Mantém Ativada
+Ribosome biogenesis in eukaryotes,14.069837852910172,Ativada,16.951218762573454,Ativada,LUAD,Mantém Ativada
+Rig i like receptor signaling,-0.6681715223536843,Inibida,0.2101870075024085,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Rna degradation,4.643277299642208,Ativada,7.360388408489263,Ativada,LUAD,Mantém Ativada
+Rna polymerase,11.264304496326035,Ativada,14.75147349551435,Ativada,LUAD,Mantém Ativada
+Rna transport,15.321085424758078,Ativada,16.822195186928013,Ativada,LUAD,Mantém Ativada
+Salivary secretion,-23.074461719906168,Inibida,-23.324634382892715,Inibida,LUAD,Mantém Inibida
+Salmonella infection,-8.364304754869952,Inibida,-4.9505640314385895,Inibida,LUAD,Mantém Inibida
+Selenocompound metabolism,6.0075176219538315,Ativada,-0.8148143003441894,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Serotonergic synapse,-11.909836769696364,Inibida,-12.589749823516208,Inibida,LUAD,Mantém Inibida
+Shigellosis,-1.3731555940020592,Inibida,-2.3857399098131915,Inibida,LUAD,Mantém Inibida
+Signaling pathways regulating pluripotency of stem cells,21.465693743689116,Ativada,-29.77210466250871,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Small cell lung cancer,-22.352183146962673,Inibida,-23.209788129496385,Inibida,LUAD,Mantém Inibida
+Snare interactions in vesicular transport,10.756832672835683,Ativada,24.131792174440772,Ativada,LUAD,Mantém Ativada
+Sphingolipid metabolism,1.0158828906304436,Ativada,2.4580401975075983,Ativada,LUAD,Mantém Ativada
+Sphingolipid signaling,-10.89018043891445,Inibida,-7.313231570221344,Inibida,LUAD,Mantém Inibida
+Spliceosome,9.474133207261524,Ativada,19.57536429072628,Ativada,LUAD,Mantém Ativada
+Staphylococcus aureus infection,-31.88943796157387,Inibida,-27.143910229883065,Inibida,LUAD,Mantém Inibida
+Starch and sucrose metabolism,7.250356990936519,Ativada,0.6830910942905216,Ativada,LUAD,Mantém Ativada
+Steroid biosynthesis,-0.7487490189940071,Inibida,-0.4219984086528833,Inibida,LUAD,Mantém Inibida
+Steroid hormone biosynthesis,-3.1842524830442627,Inibida,-1.7093301720908307,Inibida,LUAD,Mantém Inibida
+Sulfur metabolism,-12.074389549027725,Inibida,-2.6138859165024577,Inibida,LUAD,Mantém Inibida
+Sulfur relay system,5.518130879979204,Ativada,-3.1001421910941267,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Synaptic vesicle cycle,-7.266024504300915,Inibida,-19.02682956555668,Inibida,LUAD,Mantém Inibida
+Synthesis and degradation of ketone bodies,-9.273535339617949,Inibida,-7.13555112993404,Inibida,LUAD,Mantém Inibida
+Systemic lupus erythematosus,-29.296727081057384,Inibida,-40.36657667260968,Inibida,LUAD,Mantém Inibida
+T cell receptor signaling,-13.05272701022114,Inibida,-5.157743626012692,Inibida,LUAD,Mantém Inibida
+Taste transduction,-7.2096850032575155,Inibida,-8.427022928760424,Inibida,LUAD,Mantém Inibida
+Taurine and hypotaurine metabolism,4.277564398703553,Ativada,-1.871844073121131,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Terpenoid backbone biosynthesis,-0.5867359456826697,Inibida,1.7030422583060305,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Tgf beta signaling,0.9212311987628576,Ativada,5.141866359751153,Ativada,LUAD,Mantém Ativada
+Thiamine metabolism,-9.644949343533838,Inibida,-18.061468512066668,Inibida,LUAD,Mantém Inibida
+Thyroid cancer,-3.4424129289934364,Inibida,-8.970801441402005,Inibida,LUAD,Mantém Inibida
+Thyroid hormone signaling,-8.29666406061241,Inibida,-7.337665011415734,Inibida,LUAD,Mantém Inibida
+Thyroid hormone synthesis,-15.21531952900204,Inibida,-29.674289483443477,Inibida,LUAD,Mantém Inibida
+Tight junction,-14.10091394441,Inibida,-23.32293648589324,Inibida,LUAD,Mantém Inibida
+Tnf signaling,-11.852454601592893,Inibida,-4.278150364955456,Inibida,LUAD,Mantém Inibida
+Toll like receptor signaling,4.082321563113946,Ativada,-2.767927565174503,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Toxoplasmosis,-5.311532450213977,Inibida,-5.357092170320319,Inibida,LUAD,Mantém Inibida
+Transcriptional misregulation in cancer,-7.866236260310849,Inibida,-0.9914478173482728,Inibida,LUAD,Mantém Inibida
+Tryptophan metabolism,-11.710000575413414,Inibida,-8.769456225563339,Inibida,LUAD,Mantém Inibida
+Tuberculosis,9.914632355474206,Ativada,5.379072952278204,Ativada,LUAD,Mantém Ativada
+Type i diabetes mellitus,-11.482888982175115,Inibida,-6.938250040103422,Inibida,LUAD,Mantém Inibida
+Type ii diabetes mellitus,-7.342746855481708,Inibida,-29.06138544393159,Inibida,LUAD,Mantém Inibida
+Tyrosine metabolism,5.698375289613066,Ativada,-8.451194421452792,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Ubiquinone and other terpenoid quinone biosynthesis,2.8244180345448013,Ativada,-23.044830927728142,Inibida,LUAD,Inverte (Ativada -> Inibida)
+Ubiquitin mediated proteolysis,2.933927002566844,Ativada,2.899520863004638,Ativada,LUAD,Mantém Ativada
+Valine leucine and isoleucine biosynthesis,26.4711653944282,Ativada,17.674580446875176,Ativada,LUAD,Mantém Ativada
+Valine leucine and isoleucine degradation,-1.904900441542523,Inibida,-0.2479515724459568,Inibida,LUAD,Mantém Inibida
+Vascular smooth muscle contraction,-60.22820157767489,Inibida,-54.13867436304454,Inibida,LUAD,Mantém Inibida
+Vasopressin regulated water reabsorption,-3.35821152878253,Inibida,-2.3999602098472113,Inibida,LUAD,Mantém Inibida
+Vegf signaling,-8.440957240556918,Inibida,-6.78642913517052,Inibida,LUAD,Mantém Inibida
+Vibrio cholerae infection,-16.556420758236108,Inibida,-10.543279436062662,Inibida,LUAD,Mantém Inibida
+Viral carcinogenesis,-0.4968017899415056,Inibida,2.0047712789398098,Ativada,LUAD,Inverte (Inibida -> Ativada)
+Viral myocarditis,8.025725239813294,Ativada,13.970693768195824,Ativada,LUAD,Mantém Ativada
+Vitamin b6 metabolism,-14.195981217511784,Inibida,-19.08881712531987,Inibida,LUAD,Mantém Inibida
+Vitamin digestion and absorption,-11.792229540849926,Inibida,-23.66894462043838,Inibida,LUAD,Mantém Inibida
+Wnt signaling,-0.9637284538233092,Inibida,-2.097326141150608,Inibida,LUAD,Mantém Inibida
+Abc transporters,6.505420072263633,Ativada,-6.578049730367863,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Acute myeloid leukemia,18.87247822219049,Ativada,4.123628431073938,Ativada,PDAC,Mantém Ativada
+Adherens junction,-16.720258954328326,Inibida,-7.263881547036977,Inibida,PDAC,Mantém Inibida
+Adipocytokine signaling,-16.415341462050826,Inibida,-3.369831335440078,Inibida,PDAC,Mantém Inibida
+Adrenergic signaling in cardiomyocytes,5.494135614517461,Ativada,-4.8718036951045995,Inibida,PDAC,Inverte (Ativada -> Inibida)
+African trypanosomiasis,19.40101237190664,Ativada,-9.069741307124897,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Alanine aspartate and glutamate metabolism,13.024639481807302,Ativada,-10.419734474889866,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Alcoholism,9.67810419536323,Ativada,-2.836326357616764,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Aldosterone regulated sodium reabsorption,-3.883439058345336,Inibida,-4.0203111385479255,Inibida,PDAC,Mantém Inibida
+Allograft rejection,24.102464006766965,Ativada,1.6130799955990067,Ativada,PDAC,Mantém Ativada
+Alpha linolenic acid metabolism,-10.151689005426604,Inibida,-7.483479421040748,Inibida,PDAC,Mantém Inibida
+Alzheimer s disease,33.53665032047868,Ativada,11.80105285236574,Ativada,PDAC,Mantém Ativada
+Amino sugar and nucleotide sugar metabolism,33.81831595945301,Ativada,9.583869226385886,Ativada,PDAC,Mantém Ativada
+Aminoacyl trna biosynthesis,10.762435162488243,Ativada,-8.649451580066,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Amoebiasis,13.90235801215535,Ativada,2.904376147550468,Ativada,PDAC,Mantém Ativada
+Amphetamine addiction,6.930330567018656,Ativada,-1.0162176435528492,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Ampk signaling,-0.2726034169312472,Inibida,-1.8065811352286392,Inibida,PDAC,Mantém Inibida
+Amyotrophic lateral sclerosis als,-15.361284386232432,Inibida,6.181530024564326,Ativada,PDAC,Inverte (Inibida -> Ativada)
+Antigen processing and presentation,12.720762373973754,Ativada,0.3938594592150427,Ativada,PDAC,Mantém Ativada
+Apoptosis,20.094632131472075,Ativada,6.178448938806347,Ativada,PDAC,Mantém Ativada
+Arachidonic acid metabolism,12.828947769327764,Ativada,-5.96911980890278,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Arginine and proline metabolism,12.75195996937847,Ativada,-11.4721299778733,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Arrhythmogenic right ventricular cardiomyopathy arvc,47.39017174542901,Ativada,3.754693985763788,Ativada,PDAC,Mantém Ativada
+Ascorbate and aldarate metabolism,8.155638120577661,Ativada,-16.78318497811507,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Asthma,10.57588925197334,Ativada,0.511961370613467,Ativada,PDAC,Mantém Ativada
+Autoimmune thyroid disease,7.16641130278344,Ativada,0.0,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Axon guidance,-10.08857426201754,Inibida,-1.975248669921391,Inibida,PDAC,Mantém Inibida
+B cell receptor signaling,21.043278712221227,Ativada,4.087647218616051,Ativada,PDAC,Mantém Ativada
+Bacterial invasion of epithelial cells,33.76678612104451,Ativada,9.016518556422003,Ativada,PDAC,Mantém Ativada
+Basal cell carcinoma,28.24474753392124,Ativada,-13.527791229760505,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Basal transcription factors,22.98126868858755,Ativada,-1.2049626968102345,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Base excision repair,28.14306373861117,Ativada,-4.169505149441977,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Beta alanine metabolism,6.845655624231231,Ativada,-9.189198270834718,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Bile secretion,-6.705496447190608,Inibida,-8.33353565229354,Inibida,PDAC,Mantém Inibida
+Biosynthesis of unsaturated fatty acids,16.98974827643478,Ativada,-1.8430344873946876,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Biotin metabolism,-6.938047970874646,Inibida,-20.826860545440955,Inibida,PDAC,Mantém Inibida
+Bladder cancer,24.00756403342042,Ativada,-2.353524875557271,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Butanoate metabolism,6.466112460122685,Ativada,-11.208462259768966,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Butirosin and neomycin biosynthesis,55.3384961513664,Ativada,31.702545566951223,Ativada,PDAC,Mantém Ativada
+Caffeine metabolism,23.29444791718304,Ativada,-1.547374088133582,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Calcium signaling,11.070264835495315,Ativada,-1.4621271116964183,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Camp signaling,3.323605271422874,Ativada,-1.4543540148719645,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Carbohydrate digestion and absorption,-2.2993617748224335,Inibida,-21.507547307238248,Inibida,PDAC,Mantém Inibida
+Cardiac muscle contraction,42.483757860976056,Ativada,11.532311446519202,Ativada,PDAC,Mantém Ativada
+Cell adhesion molecules cams,28.667289127865526,Ativada,1.5526613712214987,Ativada,PDAC,Mantém Ativada
+Cell cycle,-10.559931045981616,Inibida,-0.8715172861988989,Inibida,PDAC,Mantém Inibida
+Central carbon metabolism in cancer,34.224181866926436,Ativada,5.120549674621581,Ativada,PDAC,Mantém Ativada
+Cgmp pkg signaling,1.2419295362374834,Ativada,-1.60779747067865,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Chagas disease american trypanosomiasis,13.61304489686755,Ativada,-3.2470682711712486,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Chemical carcinogenesis,8.506403264577179,Ativada,-17.826470126762192,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Chemokine signaling,16.367227387645098,Ativada,0.9960176568059728,Ativada,PDAC,Mantém Ativada
+Choline metabolism in cancer,15.545752619454523,Ativada,1.7920672496560937,Ativada,PDAC,Mantém Ativada
+Cholinergic synapse,14.252184100254295,Ativada,0.1055459360516916,Ativada,PDAC,Mantém Ativada
+Chronic myeloid leukemia,21.055694815636425,Ativada,2.064668606821186,Ativada,PDAC,Mantém Ativada
+Circadian entrainment,3.9982932683697263,Ativada,-1.4067027169251851,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Circadian rhythm,-0.2650889105832543,Inibida,-1.0433167308235116,Inibida,PDAC,Mantém Inibida
+Citrate cycle tca cycle,15.136921575047529,Ativada,-17.273226948643234,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Cocaine addiction,0.6534739171630966,Ativada,-0.7780918873358545,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Collecting duct acid secretion,15.614953974502768,Ativada,4.201178325283309,Ativada,PDAC,Mantém Ativada
+Colorectal cancer,22.551459581864787,Ativada,3.561835701199427,Ativada,PDAC,Mantém Ativada
+Complement and coagulation cascades,-7.209659720991903,Inibida,5.503188091850066,Ativada,PDAC,Inverte (Inibida -> Ativada)
+Cyanoamino acid metabolism,2.897150124310423,Ativada,-30.502104711010432,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Cysteine and methionine metabolism,18.98751189099816,Ativada,-7.679261242070057,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Cytokine cytokine receptor interaction,-0.1514440935916111,Inibida,-8.82271411120854,Inibida,PDAC,Mantém Inibida
+Cytosolic dna sensing,24.16157469712461,Ativada,3.7762480852062903,Ativada,PDAC,Mantém Ativada
+D arginine and d ornithine metabolism,0.0,Inibida,0.0,Inibida,PDAC,Mantém Inibida
+D glutamine and d glutamate metabolism,10.43774155158436,Ativada,-32.58072456407266,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Dilated cardiomyopathy,23.36331443158321,Ativada,3.84094544408757,Ativada,PDAC,Mantém Ativada
+Dna replication,31.272553766140337,Ativada,-1.7379984862694553,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Dopaminergic synapse,6.3008658295651525,Ativada,-1.9025571244417845,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Dorso ventral axis formation,17.623517181216954,Ativada,-0.9691270019331756,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Drug metabolism cytochrome p450,10.526429260358734,Ativada,-28.010007029358384,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Drug metabolism other enzymes,16.564932099529326,Ativada,-10.995093199378472,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Ecm receptor interaction,49.54048825907715,Ativada,6.930805660058528,Ativada,PDAC,Mantém Ativada
+Endocrine and other factor regulated calcium reabsorption,-2.44946557919153,Inibida,-11.043409898464834,Inibida,PDAC,Mantém Inibida
+Endocytosis,27.249021263671754,Ativada,1.8212035811189395,Ativada,PDAC,Mantém Ativada
+Endometrial cancer,18.068067038501013,Ativada,3.102652217428602,Ativada,PDAC,Mantém Ativada
+Epithelial cell signaling in helicobacter pylori infection,24.07535700011117,Ativada,5.41537938007925,Ativada,PDAC,Mantém Ativada
+Epstein barr virus infection,21.85086741263138,Ativada,3.83037165940468,Ativada,PDAC,Mantém Ativada
+Erbb signaling,17.813366734742566,Ativada,0.9928463869120308,Ativada,PDAC,Mantém Ativada
+Estrogen signaling,14.001792877689155,Ativada,1.5421030479163782,Ativada,PDAC,Mantém Ativada
+Ether lipid metabolism,7.63896178010918,Ativada,-6.10789533346626,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Fanconi anemia,-3.1635609064003924,Inibida,-0.3109745264201456,Inibida,PDAC,Mantém Inibida
+Fat digestion and absorption,14.534540561564263,Ativada,-27.423153440366864,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Fatty acid biosynthesis,2.909145057650381,Ativada,-19.880205160502054,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Fatty acid degradation,10.826553542342596,Ativada,-9.4633729459435,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Fatty acid elongation,15.143446657070289,Ativada,-23.700557346258694,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Fc epsilon ri signaling,19.0991377181278,Ativada,1.844921049858209,Ativada,PDAC,Mantém Ativada
+Fc gamma r mediated phagocytosis,23.357837293872883,Ativada,2.427682726908058,Ativada,PDAC,Mantém Ativada
+Focal adhesion,26.802433086590423,Ativada,5.062637162859309,Ativada,PDAC,Mantém Ativada
+Folate biosynthesis,6.048875043472302,Ativada,-19.247964354601805,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Foxo signaling,-1.0979188996204885,Inibida,-0.5744873327071887,Inibida,PDAC,Mantém Inibida
+Fructose and mannose metabolism,36.5118094740784,Ativada,3.0347539572823616,Ativada,PDAC,Mantém Ativada
+Gabaergic synapse,8.0650986102707,Ativada,0.5970419261443686,Ativada,PDAC,Mantém Ativada
+Galactose metabolism,29.28532688320185,Ativada,-4.06601697159752,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Gap junction,-13.728810943319964,Inibida,-1.5596733920438934,Inibida,PDAC,Mantém Inibida
+Gastric acid secretion,7.07882518872823,Ativada,0.5492287703817309,Ativada,PDAC,Mantém Ativada
+Glioma,15.330859184940696,Ativada,1.824168752454912,Ativada,PDAC,Mantém Ativada
+Glucagon signaling,7.499433455327512,Ativada,-0.1702685400092118,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Glutamatergic synapse,1.0411784278241676,Ativada,-0.7294873176303358,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Glutathione metabolism,12.885017690269542,Ativada,-5.197499064803547,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Glycerolipid metabolism,1.5982757358149606,Ativada,-17.30525584028445,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Glycerophospholipid metabolism,12.99711485107986,Ativada,-5.351170264275618,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Glycine serine and threonine metabolism,-1.4280539568997854,Inibida,-23.53287829792834,Inibida,PDAC,Mantém Inibida
+Glycolysis gluconeogenesis,27.0022829457126,Ativada,-6.970459363137604,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,34.28481785743429,Ativada,12.729567936684337,Ativada,PDAC,Mantém Ativada
+Glycosaminoglycan biosynthesis heparan sulfate heparin,14.004232900491685,Ativada,-0.4294518849441994,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Glycosaminoglycan biosynthesis keratan sulfate,23.303905440305687,Ativada,3.300644164902707,Ativada,PDAC,Mantém Ativada
+Glycosaminoglycan degradation,19.782560798668342,Ativada,0.9312092310504176,Ativada,PDAC,Mantém Ativada
+Glycosphingolipid biosynthesis ganglio series,14.45070900654602,Ativada,4.945374230034575,Ativada,PDAC,Mantém Ativada
+Glycosphingolipid biosynthesis globo series,33.72702917669652,Ativada,0.3625733397743524,Ativada,PDAC,Mantém Ativada
+Glycosphingolipid biosynthesis lacto and neolacto series,28.115364929710797,Ativada,-0.5412514888937039,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Glycosylphosphatidylinositol gpi anchor biosynthesis,11.944446702908907,Ativada,-2.6683568395000568,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Glyoxylate and dicarboxylate metabolism,5.925066392605387,Ativada,-20.60585741328514,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Gnrh signaling,17.430113678692067,Ativada,0.2067449926405984,Ativada,PDAC,Mantém Ativada
+Graft versus host disease,7.16641130278344,Ativada,0.0,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Hedgehog signaling,-9.169300920595358,Inibida,-3.062828010460637,Inibida,PDAC,Mantém Inibida
+Hematopoietic cell lineage,14.531611739279215,Ativada,-5.612589481468418,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Hepatitis b,24.75613743299341,Ativada,3.3578401626988947,Ativada,PDAC,Mantém Ativada
+Hepatitis c,23.733048500380104,Ativada,2.130042177604404,Ativada,PDAC,Mantém Ativada
+Herpes simplex infection,-12.322029924069009,Inibida,-2.967150646215121,Inibida,PDAC,Mantém Inibida
+Hif 1 signaling,11.533235571145314,Ativada,0.1948200385557743,Ativada,PDAC,Mantém Ativada
+Hippo signaling,-2.2549311250048447,Inibida,-0.64034614319314,Inibida,PDAC,Mantém Inibida
+Histidine metabolism,14.069211995961869,Ativada,-13.649258767119427,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Homologous recombination,21.822673237307846,Ativada,1.8417985082896624,Ativada,PDAC,Mantém Ativada
+Htlv i infection,-2.3552403161390822,Inibida,-0.8564259444660877,Inibida,PDAC,Mantém Inibida
+Huntington s disease,15.057366840612865,Ativada,-4.779911791042189,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Hypertrophic cardiomyopathy hcm,23.36331443158321,Ativada,3.84094544408757,Ativada,PDAC,Mantém Ativada
+Inflammatory bowel disease ibd,21.578914058894767,Ativada,5.1299713713131645,Ativada,PDAC,Mantém Ativada
+Inflammatory mediator regulation of trp channels,12.50263126660028,Ativada,-1.559242418043268,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Influenza a,-16.397478421964166,Inibida,-2.614844288302791,Inibida,PDAC,Mantém Inibida
+Inositol phosphate metabolism,19.707313153389528,Ativada,-0.8506818317249291,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Insulin secretion,6.559247306546105,Ativada,-5.925173575385853,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Insulin signaling,13.75348443065572,Ativada,-0.0137605176428231,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Intestinal immune network for iga production,4.548355292542958,Ativada,-0.6044948965537688,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Jak stat signaling,5.318526336271576,Ativada,-0.20006239359282,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Legionellosis,33.136190529851206,Ativada,5.407344766095299,Ativada,PDAC,Mantém Ativada
+Leishmaniasis,22.300164620569134,Ativada,2.2272568018836627,Ativada,PDAC,Mantém Ativada
+Leukocyte transendothelial migration,26.420029748686364,Ativada,3.9836250760336216,Ativada,PDAC,Mantém Ativada
+Linoleic acid metabolism,-4.030137615946293,Inibida,-21.966485526445467,Inibida,PDAC,Mantém Inibida
+Lipoic acid metabolism,10.694226258652863,Ativada,-14.138521676727416,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Long term depression,13.43183788601398,Ativada,-3.1216280103010656,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Long term potentiation,18.489309345163413,Ativada,0.715614556142899,Ativada,PDAC,Mantém Ativada
+Lysine biosynthesis,4.5192030734134265,Ativada,-5.435515358758517,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Lysine degradation,6.9038165127108,Ativada,-19.375846614631257,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Lysosome,29.330441595269015,Ativada,7.565268429583266,Ativada,PDAC,Mantém Ativada
+Malaria,23.16807743457793,Ativada,8.899678137614245,Ativada,PDAC,Mantém Ativada
+Mapk signaling,10.085619321154674,Ativada,-0.7546689298664259,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Maturity onset diabetes of the young,0.0,Inibida,0.0,Inibida,PDAC,Mantém Inibida
+Measles,24.95916967197998,Ativada,6.635488946162353,Ativada,PDAC,Mantém Ativada
+Melanogenesis,31.773515283344416,Ativada,6.24988807411639,Ativada,PDAC,Mantém Ativada
+Melanoma,14.040457069091184,Ativada,3.032518713829856,Ativada,PDAC,Mantém Ativada
+Metabolism of xenobiotics by cytochrome p450,10.350945484878556,Ativada,-18.85488544202251,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Micrornas in cancer,-14.401150265306653,Inibida,-1.1305658747595526,Inibida,PDAC,Mantém Inibida
+Mineral absorption,64.63158808758465,Ativada,2.2311305646618087,Ativada,PDAC,Mantém Ativada
+Mismatch repair,26.227185153022113,Ativada,-3.6373980040378,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Morphine addiction,-0.6424356767936007,Inibida,-2.9527028271546545,Inibida,PDAC,Mantém Inibida
+Mrna surveillance,15.963252304208186,Ativada,-2.8691098553485306,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Mtor signaling,-4.470005897465777,Inibida,-3.0805968964051393,Inibida,PDAC,Mantém Inibida
+Mucin type o glycan biosynthesis,34.71629332849213,Ativada,8.940626694798,Ativada,PDAC,Mantém Ativada
+N glycan biosynthesis,20.259015237610072,Ativada,-3.675310340326985,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Natural killer cell mediated cytotoxicity,12.006031492737096,Ativada,1.4166631129825646,Ativada,PDAC,Mantém Ativada
+Neuroactive ligand receptor interaction,-2.036772824235427,Inibida,-1.58469988831994,Inibida,PDAC,Mantém Inibida
+Neurotrophin signaling,16.58235706001667,Ativada,-1.169644370608138,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Nf kappa b signaling,18.45429223422294,Ativada,0.563317952772881,Ativada,PDAC,Mantém Ativada
+Nicotinate and nicotinamide metabolism,18.78574199878588,Ativada,-0.7868006629937662,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Nicotine addiction,0.0,Inibida,0.0,Inibida,PDAC,Mantém Inibida
+Nitrogen metabolism,26.003596747414303,Ativada,-12.73390667778475,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Nod like receptor signaling,23.90372026551048,Ativada,2.196901089091782,Ativada,PDAC,Mantém Ativada
+Non alcoholic fatty liver disease nafld,20.791706642168208,Ativada,0.6877793542993653,Ativada,PDAC,Mantém Ativada
+Non homologous end joining,27.788323836230504,Ativada,-0.5634171294432638,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Non small cell lung cancer,17.542056194958725,Ativada,4.1710020522925655,Ativada,PDAC,Mantém Ativada
+Notch signaling,1.9482636346712832,Ativada,-3.87466450653997,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Nucleotide excision repair,25.76902285992329,Ativada,-1.527637039363933,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Olfactory transduction,0.0349678514277641,Ativada,-0.1720621056820965,Inibida,PDAC,Inverte (Ativada -> Inibida)
+One carbon pool by folate,16.273202628106567,Ativada,-16.961317794076457,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Oocyte meiosis,11.020786745626804,Ativada,2.7880025213561703,Ativada,PDAC,Mantém Ativada
+Osteoclast differentiation,17.32588383521733,Ativada,0.7603628161351815,Ativada,PDAC,Mantém Ativada
+Other glycan degradation,20.51746426583193,Ativada,0.337371701000882,Ativada,PDAC,Mantém Ativada
+Other types of o glycan biosynthesis,19.708215488006704,Ativada,7.793928859570136,Ativada,PDAC,Mantém Ativada
+Ovarian steroidogenesis,4.207693381062225,Ativada,0.5818174283034813,Ativada,PDAC,Mantém Ativada
+Oxidative phosphorylation,21.157595643509232,Ativada,-8.504065693814894,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Oxytocin signaling,0.7072768514094538,Ativada,-0.2366043384170392,Inibida,PDAC,Inverte (Ativada -> Inibida)
+P53 signaling,18.18864259632568,Ativada,3.2125556193873037,Ativada,PDAC,Mantém Ativada
+Pancreatic cancer,12.754415800882244,Ativada,1.4489888363839152,Ativada,PDAC,Mantém Ativada
+Pancreatic secretion,14.33422334760128,Ativada,-1.5434973805351102,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Pantothenate and coa biosynthesis,22.60815163422281,Ativada,-4.303047287218032,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Parkinson s disease,0.7404375679857459,Ativada,-4.766416338451723,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Pathogenic escherichia coli infection,24.327698255245707,Ativada,-1.1721199401809463,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Pathways in cancer,24.59131300163297,Ativada,5.078484259047736,Ativada,PDAC,Mantém Ativada
+Pentose and glucuronate interconversions,12.97572711434958,Ativada,-12.416750261265026,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Pentose phosphate,24.86020518351767,Ativada,-2.253806814239979,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Peroxisome,13.380596736738507,Ativada,-1.4940751396318377,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Pertussis,26.582996644965352,Ativada,0.5537428686818087,Ativada,PDAC,Mantém Ativada
+Phagosome,24.660942529909526,Ativada,-5.609338129202851,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Phenylalanine metabolism,20.354380530014385,Ativada,-7.089151658319774,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Phenylalanine tyrosine and tryptophan biosynthesis,19.88517909715811,Ativada,6.870423707075806,Ativada,PDAC,Mantém Ativada
+Phosphatidylinositol signaling system,19.772199485707233,Ativada,-0.6971595488832533,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Phototransduction,1.1045968724114654,Ativada,0.7897034931768875,Ativada,PDAC,Mantém Ativada
+Pi3k akt signaling,1.6578969312396588,Ativada,-1.7554075595985894,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Platelet activation,7.669217282764396,Ativada,-0.5904515677735876,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Porphyrin and chlorophyll metabolism,25.54308082438298,Ativada,-1.8463104340353864,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Ppar signaling,0.0287840993177375,Ativada,-5.274015102209571,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Primary bile acid biosynthesis,7.833550973130612,Ativada,0.8937221027486217,Ativada,PDAC,Mantém Ativada
+Primary immunodeficiency,13.92115775254262,Ativada,-1.5671266366017311,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Prion diseases,18.23122931416577,Ativada,-5.786484148978061,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Progesterone mediated oocyte maturation,24.72511074304176,Ativada,4.105296635023278,Ativada,PDAC,Mantém Ativada
+Prolactin signaling,17.021674624337145,Ativada,1.611894932411917,Ativada,PDAC,Mantém Ativada
+Propanoate metabolism,-0.8779076855600942,Inibida,-26.857414824968025,Inibida,PDAC,Mantém Inibida
+Prostate cancer,11.391584028160253,Ativada,2.0288371799480047,Ativada,PDAC,Mantém Ativada
+Proteasome,37.36848173869494,Ativada,2.92688246539576,Ativada,PDAC,Mantém Ativada
+Protein digestion and absorption,-29.62578744635122,Inibida,-10.006211919615646,Inibida,PDAC,Mantém Inibida
+Protein export,24.484529511795515,Ativada,-9.841091376918529,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Protein processing in endoplasmic reticulum,17.403350289941528,Ativada,3.3518759943793657,Ativada,PDAC,Mantém Ativada
+Proteoglycans in cancer,24.418119149992194,Ativada,4.992860226719243,Ativada,PDAC,Mantém Ativada
+Proximal tubule bicarbonate reclamation,10.43774155158436,Ativada,-32.58072456407266,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Purine metabolism,18.660115056806852,Ativada,-4.6289665765757135,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Pyrimidine metabolism,26.529715499041295,Ativada,-0.2864405723406561,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Pyruvate metabolism,12.180115534921669,Ativada,-15.96428615741104,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Rap1 signaling,17.305965190639444,Ativada,1.9021722793663591,Ativada,PDAC,Mantém Ativada
+Ras signaling,13.826393464972137,Ativada,1.8031841462908824,Ativada,PDAC,Mantém Ativada
+Regulation of actin cytoskeleton,-17.192394889097777,Inibida,-2.4233824887128135,Inibida,PDAC,Mantém Inibida
+Regulation of autophagy,22.22807413591345,Ativada,-6.840283764304045,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Regulation of lipolysis in adipocytes,-0.8821579554254343,Inibida,-3.736228463440404,Inibida,PDAC,Mantém Inibida
+Renal cell carcinoma,26.218131166999488,Ativada,1.7801733861996354,Ativada,PDAC,Mantém Ativada
+Renin angiotensin system,4.297204726045115,Ativada,-1.8823394256503905,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Retinol metabolism,12.537530358303686,Ativada,-17.690454559640678,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Retrograde endocannabinoid signaling,10.390746173027914,Ativada,-2.1041149956551575,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Rheumatoid arthritis,5.37480847708758,Ativada,0.0,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Riboflavin metabolism,35.45542225226456,Ativada,7.011095512002928,Ativada,PDAC,Mantém Ativada
+Ribosome,17.023582377556586,Ativada,-8.166426188349684,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Ribosome biogenesis in eukaryotes,26.24159065825594,Ativada,-1.7019371285368827,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Rig i like receptor signaling,21.008250864166737,Ativada,2.796244496253144,Ativada,PDAC,Mantém Ativada
+Rna degradation,23.17136634719166,Ativada,-1.457784573232994,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Rna polymerase,20.606849694238814,Ativada,-2.520144936901654,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Rna transport,26.79191719485677,Ativada,-1.436484388971929,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Salivary secretion,4.868154719609414,Ativada,-6.80602423571659,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Salmonella infection,29.016743702630276,Ativada,6.4341524464733135,Ativada,PDAC,Mantém Ativada
+Selenocompound metabolism,12.296034313679112,Ativada,-17.4081117783578,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Serotonergic synapse,11.836016928693825,Ativada,-1.379871223977545,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Shigellosis,39.03281823963639,Ativada,14.445318408599734,Ativada,PDAC,Mantém Ativada
+Signaling pathways regulating pluripotency of stem cells,0.0,Inibida,0.0,Inibida,PDAC,Mantém Inibida
+Small cell lung cancer,48.09534012161531,Ativada,10.107199978720375,Ativada,PDAC,Mantém Ativada
+Snare interactions in vesicular transport,16.810806226052573,Ativada,-0.463172633619479,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Sphingolipid metabolism,17.388804205844764,Ativada,-6.588270310864115,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Sphingolipid signaling,10.83281115692189,Ativada,1.1009157200605155,Ativada,PDAC,Mantém Ativada
+Spliceosome,28.52728258428566,Ativada,-2.5581354642011926,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Staphylococcus aureus infection,10.37621738923041,Ativada,6.815727157908892,Ativada,PDAC,Mantém Ativada
+Starch and sucrose metabolism,13.212552590656768,Ativada,-6.921127311229484,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Steroid biosynthesis,13.07854037279011,Ativada,5.182199403238409,Ativada,PDAC,Mantém Ativada
+Steroid hormone biosynthesis,16.115552550769902,Ativada,-13.321608179693706,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Sulfur metabolism,29.075942643283454,Ativada,-1.6207074192351412,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Sulfur relay system,17.234612243741076,Ativada,-10.278910213123842,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Synaptic vesicle cycle,12.62284780941125,Ativada,-9.84039879856162,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Synthesis and degradation of ketone bodies,16.12659911864039,Ativada,-10.41322146500594,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Systemic lupus erythematosus,29.786662712591426,Ativada,23.29628913273128,Ativada,PDAC,Mantém Ativada
+T cell receptor signaling,17.894610831145158,Ativada,-0.578730423745026,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Taste transduction,6.733195891765847,Ativada,-5.920683843727729,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Taurine and hypotaurine metabolism,3.1048841722425413,Ativada,-14.873915814713454,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Terpenoid backbone biosynthesis,26.247422969285605,Ativada,0.6206468776636861,Ativada,PDAC,Mantém Ativada
+Tgf beta signaling,5.165441529118383,Ativada,0.9870796074449976,Ativada,PDAC,Mantém Ativada
+Thiamine metabolism,14.613939684197822,Ativada,-6.872165166513956,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Thyroid cancer,30.8998642485312,Ativada,4.382683861051559,Ativada,PDAC,Mantém Ativada
+Thyroid hormone signaling,13.479201437050712,Ativada,-1.341946606898243,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Thyroid hormone synthesis,-0.3386056276939343,Inibida,-3.038866765910001,Inibida,PDAC,Mantém Inibida
+Tight junction,19.842297334959735,Ativada,-0.9028513809179785,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Tnf signaling,23.189506287353467,Ativada,2.4861364533020778,Ativada,PDAC,Mantém Ativada
+Toll like receptor signaling,11.4724181435786,Ativada,-0.8689473743918682,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Toxoplasmosis,24.05713583693918,Ativada,-0.6473716699076202,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Transcriptional misregulation in cancer,19.075841271431702,Ativada,1.95689653806516,Ativada,PDAC,Mantém Ativada
+Tryptophan metabolism,11.873182718685898,Ativada,-7.1042449904546885,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Tuberculosis,-11.149064760043828,Inibida,-3.1167710474137693,Inibida,PDAC,Mantém Inibida
+Type i diabetes mellitus,12.44952671506117,Ativada,-0.790472501969011,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Type ii diabetes mellitus,-5.105517080028407,Inibida,0.0,Inibida,PDAC,Mantém Inibida
+Tyrosine metabolism,15.12320682329103,Ativada,-8.092351727903266,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Ubiquinone and other terpenoid quinone biosynthesis,9.257279210618313,Ativada,-28.7371878856901,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Ubiquitin mediated proteolysis,22.80246880586291,Ativada,-1.5190513996923496,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Valine leucine and isoleucine biosynthesis,24.168111586589873,Ativada,-5.948670774090468,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Valine leucine and isoleucine degradation,5.821859522978576,Ativada,-20.089247357187368,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Vascular smooth muscle contraction,59.97971534982373,Ativada,16.358697082131712,Ativada,PDAC,Mantém Ativada
+Vasopressin regulated water reabsorption,11.322911443103289,Ativada,-6.191563468550662,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Vegf signaling,22.064061140763645,Ativada,2.3541615617287377,Ativada,PDAC,Mantém Ativada
+Vibrio cholerae infection,-2.8789982635686338,Inibida,-14.772020922859124,Inibida,PDAC,Mantém Inibida
+Viral carcinogenesis,21.48128022873161,Ativada,3.778915254731562,Ativada,PDAC,Mantém Ativada
+Viral myocarditis,21.995942458598822,Ativada,5.800594567502617,Ativada,PDAC,Mantém Ativada
+Vitamin b6 metabolism,-7.446429508177843,Inibida,-22.85014401535136,Inibida,PDAC,Mantém Inibida
+Vitamin digestion and absorption,-15.641395252493403,Inibida,-8.549001355417255,Inibida,PDAC,Mantém Inibida
+Wnt signaling,9.36616520336331,Ativada,-1.8454439354037984,Inibida,PDAC,Inverte (Ativada -> Inibida)
+Abc transporters,15.81962858423844,Ativada,5.242226031721279,Ativada,UCEC,Mantém Ativada
+Acute myeloid leukemia,16.79743380515186,Ativada,-18.101462725940817,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Adherens junction,2.9734181659258185,Ativada,10.964152186718412,Ativada,UCEC,Mantém Ativada
+Adipocytokine signaling,-6.322539819173629,Inibida,11.624870281205254,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Adrenergic signaling in cardiomyocytes,0.4065167406150117,Ativada,-9.200940887929807,Inibida,UCEC,Inverte (Ativada -> Inibida)
+African trypanosomiasis,38.41496904513033,Ativada,-3.425773712722798,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Alanine aspartate and glutamate metabolism,29.608977012612936,Ativada,3.426275945076542,Ativada,UCEC,Mantém Ativada
+Alcoholism,11.668617395524395,Ativada,-15.915549597423242,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Aldosterone regulated sodium reabsorption,4.098154535474764,Ativada,-10.290678757431763,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Allograft rejection,3.870910833143969,Ativada,25.269647716165434,Ativada,UCEC,Mantém Ativada
+Alpha linolenic acid metabolism,10.706284142042062,Ativada,-7.089551195386498,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Alzheimer s disease,50.46571337596271,Ativada,-38.451151666698735,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Amino sugar and nucleotide sugar metabolism,55.351989537556406,Ativada,12.21360472891785,Ativada,UCEC,Mantém Ativada
+Aminoacyl trna biosynthesis,23.020415329160834,Ativada,14.230359531417697,Ativada,UCEC,Mantém Ativada
+Amoebiasis,35.21085650834794,Ativada,10.774214137895278,Ativada,UCEC,Mantém Ativada
+Amphetamine addiction,10.94279948143119,Ativada,-12.24313689711823,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Ampk signaling,-2.51633135927497,Inibida,-0.5844985326863255,Inibida,UCEC,Mantém Inibida
+Amyotrophic lateral sclerosis als,-21.715786964761225,Inibida,24.441150404725278,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Antigen processing and presentation,14.254310546801467,Ativada,7.397412164617631,Ativada,UCEC,Mantém Ativada
+Apoptosis,31.96348281037649,Ativada,11.337954773836504,Ativada,UCEC,Mantém Ativada
+Arachidonic acid metabolism,11.198751461226129,Ativada,-10.809253329724866,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Arginine and proline metabolism,32.27272810048616,Ativada,2.956300762373779,Ativada,UCEC,Mantém Ativada
+Arrhythmogenic right ventricular cardiomyopathy arvc,49.776014012691796,Ativada,12.998865170527566,Ativada,UCEC,Mantém Ativada
+Ascorbate and aldarate metabolism,10.144485065461776,Ativada,2.405383254083455,Ativada,UCEC,Mantém Ativada
+Asthma,25.840233439056046,Ativada,13.451818198677788,Ativada,UCEC,Mantém Ativada
+Autoimmune thyroid disease,0.0,Inibida,0.0,Inibida,UCEC,Mantém Inibida
+Axon guidance,-11.16631926181359,Inibida,0.7047805250739714,Ativada,UCEC,Inverte (Inibida -> Ativada)
+B cell receptor signaling,28.195158650224695,Ativada,-7.3791461602469415,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Bacterial invasion of epithelial cells,21.385122001191192,Ativada,-20.33963830281699,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Basal cell carcinoma,-31.902577123238906,Inibida,-62.7273751442047,Inibida,UCEC,Mantém Inibida
+Basal transcription factors,30.834792001216385,Ativada,0.4729586009356975,Ativada,UCEC,Mantém Ativada
+Base excision repair,54.72030533002972,Ativada,7.998465146801738,Ativada,UCEC,Mantém Ativada
+Beta alanine metabolism,18.404504575980965,Ativada,-6.1165713131623445,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Bile secretion,8.466115112515746,Ativada,-19.618493178874196,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Biosynthesis of unsaturated fatty acids,47.53318602389621,Ativada,31.532715634479892,Ativada,UCEC,Mantém Ativada
+Biotin metabolism,23.272936695367527,Ativada,-19.834457211327113,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Bladder cancer,33.76963855402869,Ativada,-10.966677011173505,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Butanoate metabolism,33.8063139717758,Ativada,12.875683122070376,Ativada,UCEC,Mantém Ativada
+Butirosin and neomycin biosynthesis,75.92553715296839,Ativada,41.682439891388356,Ativada,UCEC,Mantém Ativada
+Caffeine metabolism,23.874919659470407,Ativada,13.375795556074646,Ativada,UCEC,Mantém Ativada
+Calcium signaling,7.6928646186244745,Ativada,-3.4878246010588967,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Camp signaling,8.93069204552906,Ativada,-1.5368186653838485,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Carbohydrate digestion and absorption,2.147130546081969,Ativada,-7.602431707024248,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Cardiac muscle contraction,-10.587943155168979,Inibida,-37.85746084059306,Inibida,UCEC,Mantém Inibida
+Cell adhesion molecules cams,17.22844834329419,Ativada,-1.5381941103222418,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Cell cycle,-18.46804699217417,Inibida,0.2994270958112438,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Central carbon metabolism in cancer,42.979373030801476,Ativada,2.170375972257644,Ativada,UCEC,Mantém Ativada
+Cgmp pkg signaling,-4.059557100023182,Inibida,-9.708916355030912,Inibida,UCEC,Mantém Inibida
+Chagas disease american trypanosomiasis,15.51577650612628,Ativada,-7.707668817719599,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Chemical carcinogenesis,1.7956266578546383,Ativada,-20.776742443204185,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Chemokine signaling,14.956927884921598,Ativada,-6.297834307791913,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Choline metabolism in cancer,10.460085354120029,Ativada,-13.817135050529213,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Cholinergic synapse,7.574723173881773,Ativada,-18.78100557847747,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Chronic myeloid leukemia,25.42003366004994,Ativada,-14.6792752588088,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Circadian entrainment,-3.1900687129417578,Inibida,-9.180829198757145,Inibida,UCEC,Mantém Inibida
+Circadian rhythm,18.18814047807154,Ativada,-9.796247754055095,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Citrate cycle tca cycle,51.537587311332146,Ativada,8.172404689419349,Ativada,UCEC,Mantém Ativada
+Cocaine addiction,4.987542673671287,Ativada,2.4191793362867964,Ativada,UCEC,Mantém Ativada
+Collecting duct acid secretion,33.634202032042964,Ativada,7.419496170403521,Ativada,UCEC,Mantém Ativada
+Colorectal cancer,16.021673801431085,Ativada,-15.799800886448672,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Complement and coagulation cascades,-10.703907721892477,Inibida,-35.70101353994163,Inibida,UCEC,Mantém Inibida
+Cyanoamino acid metabolism,44.89321219463769,Ativada,-0.8382002708099205,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Cysteine and methionine metabolism,46.792308537957524,Ativada,1.0806126375720084,Ativada,UCEC,Mantém Ativada
+Cytokine cytokine receptor interaction,-5.141999463983641,Inibida,-1.7425403755503455,Inibida,UCEC,Mantém Inibida
+Cytosolic dna sensing,41.1751637727483,Ativada,-4.261710077342239,Inibida,UCEC,Inverte (Ativada -> Inibida)
+D arginine and d ornithine metabolism,0.0,Inibida,0.0,Inibida,UCEC,Mantém Inibida
+D glutamine and d glutamate metabolism,4.820266424381758,Ativada,-2.7490095351269908,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Dilated cardiomyopathy,-7.780811555116212,Inibida,-25.289587316429383,Inibida,UCEC,Mantém Inibida
+Dna replication,57.578151279716955,Ativada,19.644476276328902,Ativada,UCEC,Mantém Ativada
+Dopaminergic synapse,6.335481483556681,Ativada,-7.366722830553733,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Dorso ventral axis formation,-9.559503833640264,Inibida,-26.812402116865506,Inibida,UCEC,Mantém Inibida
+Drug metabolism cytochrome p450,2.145643701209818,Ativada,-1.8826977696193756,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Drug metabolism other enzymes,16.237938514490867,Ativada,2.67307753018164,Ativada,UCEC,Mantém Ativada
+Ecm receptor interaction,10.055229192271636,Ativada,-19.11169013262799,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Endocrine and other factor regulated calcium reabsorption,13.103416837439154,Ativada,2.3744194018127827,Ativada,UCEC,Mantém Ativada
+Endocytosis,42.82435312167499,Ativada,-22.068275047530385,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Endometrial cancer,18.068780178490467,Ativada,-15.722133078597292,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Epithelial cell signaling in helicobacter pylori infection,29.685479226168248,Ativada,-15.805829156499023,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Epstein barr virus infection,29.84955556598993,Ativada,-10.897242856703945,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Erbb signaling,15.226801352836283,Ativada,-14.103204942092649,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Estrogen signaling,17.8470070423788,Ativada,-4.01215491198702,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Ether lipid metabolism,17.88897839913308,Ativada,1.1115025638670628,Ativada,UCEC,Mantém Ativada
+Fanconi anemia,-11.586026792284272,Inibida,-1.409200508197911,Inibida,UCEC,Mantém Inibida
+Fat digestion and absorption,26.938402373185298,Ativada,15.131365483352424,Ativada,UCEC,Mantém Ativada
+Fatty acid biosynthesis,59.20294529231394,Ativada,26.677782224678253,Ativada,UCEC,Mantém Ativada
+Fatty acid degradation,41.30394629102379,Ativada,15.186416776127821,Ativada,UCEC,Mantém Ativada
+Fatty acid elongation,50.57776693180686,Ativada,10.817036017256102,Ativada,UCEC,Mantém Ativada
+Fc epsilon ri signaling,28.82768602665549,Ativada,-7.8738667227393595,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Fc gamma r mediated phagocytosis,30.386461976498186,Ativada,-5.396190413514087,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Focal adhesion,1.9668903615034325,Ativada,-21.681581495488608,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Folate biosynthesis,41.78024112500317,Ativada,-9.43609834688632,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Foxo signaling,-6.068288556064291,Inibida,1.6995914437024882,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Fructose and mannose metabolism,62.430000230303946,Ativada,8.276199539620816,Ativada,UCEC,Mantém Ativada
+Gabaergic synapse,-1.8388934719930732,Inibida,-16.487811663283036,Inibida,UCEC,Mantém Inibida
+Galactose metabolism,53.48512016446305,Ativada,3.261672464298912,Ativada,UCEC,Mantém Ativada
+Gap junction,-9.833371966273493,Inibida,4.089051275040546,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Gastric acid secretion,13.13094168740267,Ativada,-4.832347267072689,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Glioma,9.496245444797406,Ativada,-17.723386711290054,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Glucagon signaling,16.37312152866898,Ativada,2.026824034903911,Ativada,UCEC,Mantém Ativada
+Glutamatergic synapse,8.694056552492086,Ativada,3.701959980632408,Ativada,UCEC,Mantém Ativada
+Glutathione metabolism,35.79373194335916,Ativada,-12.12839474034364,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Glycerolipid metabolism,26.492151458566525,Ativada,1.660158481709474,Ativada,UCEC,Mantém Ativada
+Glycerophospholipid metabolism,24.614271503849277,Ativada,4.411555923142147,Ativada,UCEC,Mantém Ativada
+Glycine serine and threonine metabolism,41.60824385158773,Ativada,3.205765966895143,Ativada,UCEC,Mantém Ativada
+Glycolysis gluconeogenesis,41.60171699624847,Ativada,-11.79477954768496,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,31.29370403842117,Ativada,20.94635549205051,Ativada,UCEC,Mantém Ativada
+Glycosaminoglycan biosynthesis heparan sulfate heparin,24.591267186336694,Ativada,10.11986198825205,Ativada,UCEC,Mantém Ativada
+Glycosaminoglycan biosynthesis keratan sulfate,48.337121109959895,Ativada,24.48587692411982,Ativada,UCEC,Mantém Ativada
+Glycosaminoglycan degradation,26.40852175136537,Ativada,0.9395536499613637,Ativada,UCEC,Mantém Ativada
+Glycosphingolipid biosynthesis ganglio series,24.758743500319728,Ativada,16.95053058570812,Ativada,UCEC,Mantém Ativada
+Glycosphingolipid biosynthesis globo series,46.56242116166975,Ativada,13.429465441851534,Ativada,UCEC,Mantém Ativada
+Glycosphingolipid biosynthesis lacto and neolacto series,35.596868832135954,Ativada,5.535145024269621,Ativada,UCEC,Mantém Ativada
+Glycosylphosphatidylinositol gpi anchor biosynthesis,27.04555016019392,Ativada,15.77216704098198,Ativada,UCEC,Mantém Ativada
+Glyoxylate and dicarboxylate metabolism,33.609310830471586,Ativada,8.250364943288798,Ativada,UCEC,Mantém Ativada
+Gnrh signaling,20.751407065278578,Ativada,-8.229377467459802,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Graft versus host disease,0.0,Inibida,0.0,Inibida,UCEC,Mantém Inibida
+Hedgehog signaling,-31.010331613512378,Inibida,-13.860749168071408,Inibida,UCEC,Mantém Inibida
+Hematopoietic cell lineage,13.79012121202576,Ativada,2.0480529065305855,Ativada,UCEC,Mantém Ativada
+Hepatitis b,21.35715834405513,Ativada,-13.713326492058105,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Hepatitis c,35.19240361753289,Ativada,-7.763846075226261,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Herpes simplex infection,-15.815279484001428,Inibida,11.048902195177227,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Hif 1 signaling,17.78687599667786,Ativada,-9.577565636520937,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Hippo signaling,-0.5874150528945021,Inibida,-1.718933029519199,Inibida,UCEC,Mantém Inibida
+Histidine metabolism,17.1431346930314,Ativada,-6.765641435600759,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Homologous recombination,33.507562144254834,Ativada,6.80618071983807,Ativada,UCEC,Mantém Ativada
+Htlv i infection,-1.0273304580328664,Inibida,1.7495821434498233,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Huntington s disease,24.732666730256753,Ativada,-0.9075527131465739,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Hypertrophic cardiomyopathy hcm,-7.780811555116212,Inibida,-25.289587316429383,Inibida,UCEC,Mantém Inibida
+Inflammatory bowel disease ibd,31.784796240220636,Ativada,3.9767153794925454,Ativada,UCEC,Mantém Ativada
+Inflammatory mediator regulation of trp channels,21.5960989711904,Ativada,-4.016044537240349,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Influenza a,-19.181175654536403,Inibida,6.266980246431654,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Inositol phosphate metabolism,24.9623891667309,Ativada,-11.383349321103829,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Insulin secretion,17.390899001605973,Ativada,-1.1989072224904667,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Insulin signaling,20.299587496734055,Ativada,-5.297287136050959,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Intestinal immune network for iga production,0.0,Inibida,0.0,Inibida,UCEC,Mantém Inibida
+Jak stat signaling,2.4354199439951203,Ativada,-3.3693649090814195,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Legionellosis,46.86736137375725,Ativada,6.242205770721512,Ativada,UCEC,Mantém Ativada
+Leishmaniasis,28.489981556393026,Ativada,-3.112108454138485,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Leukocyte transendothelial migration,17.26609922914198,Ativada,-5.002356677190521,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Linoleic acid metabolism,9.825425003701396,Ativada,-5.523039722370761,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Lipoic acid metabolism,13.716346857660684,Ativada,0.48742146525163654,Ativada,UCEC,Mantém Ativada
+Long term depression,7.945256335742325,Ativada,-12.853669011758,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Long term potentiation,20.52019666337169,Ativada,-11.42378824483204,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Lysine biosynthesis,41.687052038774176,Ativada,3.1475668166778505,Ativada,UCEC,Mantém Ativada
+Lysine degradation,31.1486270785662,Ativada,-9.021313828262855,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Lysosome,45.768854756712074,Ativada,18.720077328299283,Ativada,UCEC,Mantém Ativada
+Malaria,34.78825910722999,Ativada,8.531896987315022,Ativada,UCEC,Mantém Ativada
+Mapk signaling,6.845432943273936,Ativada,-8.727168093939387,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Maturity onset diabetes of the young,0.0,Inibida,0.0,Inibida,UCEC,Mantém Inibida
+Measles,40.048933574517434,Ativada,-0.9092146808330457,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Melanogenesis,15.050579343485058,Ativada,-22.417913377664128,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Melanoma,4.212176914527253,Ativada,-14.913094878184197,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Metabolism of xenobiotics by cytochrome p450,3.2212314627952345,Ativada,-17.46932540127211,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Micrornas in cancer,-11.772009343413828,Inibida,4.008815884879713,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Mineral absorption,79.72121560792719,Ativada,81.15744907800448,Ativada,UCEC,Mantém Ativada
+Mismatch repair,43.26252128601271,Ativada,6.837341596275666,Ativada,UCEC,Mantém Ativada
+Morphine addiction,5.805759983765583,Ativada,1.4456218944545611,Ativada,UCEC,Mantém Ativada
+Mrna surveillance,33.849583835440086,Ativada,-1.029568944735842,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Mtor signaling,-2.4570841249606525,Inibida,9.401376679557107,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Mucin type o glycan biosynthesis,50.13020258287035,Ativada,26.198674753544317,Ativada,UCEC,Mantém Ativada
+N glycan biosynthesis,47.188374012111574,Ativada,31.40476687401631,Ativada,UCEC,Mantém Ativada
+Natural killer cell mediated cytotoxicity,17.917672070853374,Ativada,-2.1435416266938443,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Neuroactive ligand receptor interaction,1.5008920271883217,Ativada,-0.7848762944510306,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Neurotrophin signaling,17.81000515354436,Ativada,-10.40545791036972,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Nf kappa b signaling,24.683279858053545,Ativada,-4.166797763449239,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Nicotinate and nicotinamide metabolism,26.665877365569063,Ativada,-1.846986842795737,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Nicotine addiction,-0.7097960979137761,Inibida,0.0960321745405079,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Nitrogen metabolism,13.638299766298399,Ativada,8.936022570124251,Ativada,UCEC,Mantém Ativada
+Nod like receptor signaling,23.2054033238981,Ativada,-12.956356321774756,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Non alcoholic fatty liver disease nafld,31.171383206080648,Ativada,1.50039653913489,Ativada,UCEC,Mantém Ativada
+Non homologous end joining,41.70075390811759,Ativada,7.4688725176230815,Ativada,UCEC,Mantém Ativada
+Non small cell lung cancer,18.06601909814164,Ativada,-12.111794942492338,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Notch signaling,9.662465211420596,Ativada,3.0230263518479004,Ativada,UCEC,Mantém Ativada
+Nucleotide excision repair,38.356210390208595,Ativada,1.8974295596228543,Ativada,UCEC,Mantém Ativada
+Olfactory transduction,-0.5804055941750863,Inibida,-0.4163359390061061,Inibida,UCEC,Mantém Inibida
+One carbon pool by folate,48.38934330805603,Ativada,14.116788002833744,Ativada,UCEC,Mantém Ativada
+Oocyte meiosis,9.183413838020925,Ativada,1.463805411814732,Ativada,UCEC,Mantém Ativada
+Osteoclast differentiation,18.185037800241112,Ativada,-7.501321126489826,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Other glycan degradation,50.34154772145034,Ativada,16.295660444416722,Ativada,UCEC,Mantém Ativada
+Other types of o glycan biosynthesis,26.844778144659458,Ativada,6.261932631557671,Ativada,UCEC,Mantém Ativada
+Ovarian steroidogenesis,9.756281616073128,Ativada,-4.411312461643547,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Oxidative phosphorylation,36.979328872681066,Ativada,15.081624760285456,Ativada,UCEC,Mantém Ativada
+Oxytocin signaling,8.123521301418393,Ativada,8.277897685292075,Ativada,UCEC,Mantém Ativada
+P53 signaling,34.60449123288086,Ativada,18.427222457419255,Ativada,UCEC,Mantém Ativada
+Pancreatic cancer,10.57250818051773,Ativada,-14.341557966774035,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Pancreatic secretion,13.142318397896315,Ativada,-5.685875452681357,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Pantothenate and coa biosynthesis,44.60327337413179,Ativada,-3.324798598739542,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Parkinson s disease,12.255914547034081,Ativada,-7.163105306525049,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Pathogenic escherichia coli infection,20.28957437003218,Ativada,-13.83661562699228,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Pathways in cancer,14.893017658524737,Ativada,-9.468648153673147,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Pentose and glucuronate interconversions,21.30624421859602,Ativada,2.3260153842423295,Ativada,UCEC,Mantém Ativada
+Pentose phosphate,48.15793549083939,Ativada,-9.03948827916704,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Peroxisome,37.83094370734902,Ativada,21.925469406567093,Ativada,UCEC,Mantém Ativada
+Pertussis,14.90123075085284,Ativada,-23.415938744749972,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Phagosome,20.019003955291865,Ativada,-13.172647897819248,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Phenylalanine metabolism,19.606540067471375,Ativada,-12.755633996494177,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Phenylalanine tyrosine and tryptophan biosynthesis,55.00032400586858,Ativada,12.120291881269917,Ativada,UCEC,Mantém Ativada
+Phosphatidylinositol signaling system,18.983189464170742,Ativada,-10.126197155161702,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Phototransduction,3.208759673910376,Ativada,-1.2277055407111068,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Pi3k akt signaling,7.097197246726565,Ativada,0.7403252647830008,Ativada,UCEC,Mantém Ativada
+Platelet activation,-0.5630488673833909,Inibida,1.718175597044263,Ativada,UCEC,Inverte (Inibida -> Ativada)
+Porphyrin and chlorophyll metabolism,41.58078153741694,Ativada,-1.4559614304031672,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Ppar signaling,15.871329977571339,Ativada,-17.60850120466604,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Primary bile acid biosynthesis,14.879686469201951,Ativada,10.421737319774687,Ativada,UCEC,Mantém Ativada
+Primary immunodeficiency,25.656978099681737,Ativada,7.149629315388364,Ativada,UCEC,Mantém Ativada
+Prion diseases,9.295653735548353,Ativada,-29.286310310991592,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Progesterone mediated oocyte maturation,39.31517764386443,Ativada,-3.425178486389828,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Prolactin signaling,12.799195210789037,Ativada,-12.448683662022628,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Propanoate metabolism,34.758516549260776,Ativada,1.1670896103246309,Ativada,UCEC,Mantém Ativada
+Prostate cancer,16.401942946887324,Ativada,-6.107516205350646,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Proteasome,53.023377057533025,Ativada,13.035244098588691,Ativada,UCEC,Mantém Ativada
+Protein digestion and absorption,1.9618401718707177,Ativada,-8.93091886022275,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Protein export,52.38660904889868,Ativada,41.631096046873125,Ativada,UCEC,Mantém Ativada
+Protein processing in endoplasmic reticulum,39.96797717990907,Ativada,1.2085063855592666,Ativada,UCEC,Mantém Ativada
+Proteoglycans in cancer,12.939714402372665,Ativada,-13.199338917618709,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Proximal tubule bicarbonate reclamation,4.820266424381758,Ativada,-2.7490095351269908,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Purine metabolism,29.95933624926483,Ativada,-0.8168745324267435,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Pyrimidine metabolism,42.97486619279967,Ativada,10.884336380410183,Ativada,UCEC,Mantém Ativada
+Pyruvate metabolism,36.78068158026018,Ativada,-2.380602328268031,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Rap1 signaling,16.122202844994888,Ativada,-7.101559799186525,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Ras signaling,10.230174767988146,Ativada,-11.118706362320887,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Regulation of actin cytoskeleton,-16.14834484743247,Inibida,-0.4783236090627191,Inibida,UCEC,Mantém Inibida
+Regulation of autophagy,19.938100387367136,Ativada,-5.81665831400826,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Regulation of lipolysis in adipocytes,-1.7718773035695818,Inibida,-3.219214625206437,Inibida,UCEC,Mantém Inibida
+Renal cell carcinoma,19.46060327007184,Ativada,-24.296760447568793,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Renin angiotensin system,15.7972170968783,Ativada,-20.305506197636735,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Retinol metabolism,2.4190028613261605,Ativada,-11.428316583461857,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Retrograde endocannabinoid signaling,-0.2859951840463048,Inibida,-19.756896776204556,Inibida,UCEC,Mantém Inibida
+Rheumatoid arthritis,0.0,Inibida,0.0,Inibida,UCEC,Mantém Inibida
+Riboflavin metabolism,48.50369607429445,Ativada,-1.6997819162088053,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Ribosome,21.865561889199512,Ativada,20.49821570562092,Ativada,UCEC,Mantém Ativada
+Ribosome biogenesis in eukaryotes,38.960347247573864,Ativada,8.385345626633933,Ativada,UCEC,Mantém Ativada
+Rig i like receptor signaling,26.41949550366764,Ativada,-6.3331476609053485,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Rna degradation,34.24878850215079,Ativada,-1.9210598355544444,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Rna polymerase,31.565792465633102,Ativada,-0.2987484102809237,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Rna transport,41.64186353303354,Ativada,3.3238477245263818,Ativada,UCEC,Mantém Ativada
+Salivary secretion,-21.606528788812554,Inibida,-20.855122353951835,Inibida,UCEC,Mantém Inibida
+Salmonella infection,17.677701663765752,Ativada,-18.933518157840858,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Selenocompound metabolism,30.352858962915395,Ativada,-5.172250419448984,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Serotonergic synapse,6.4152280292814625,Ativada,-10.46104874895857,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Shigellosis,41.13711042372715,Ativada,-15.947694647479121,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Signaling pathways regulating pluripotency of stem cells,0.0,Inibida,0.0,Inibida,UCEC,Mantém Inibida
+Small cell lung cancer,19.45867135517998,Ativada,-19.340606327925073,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Snare interactions in vesicular transport,41.613425948967716,Ativada,40.165403134472825,Ativada,UCEC,Mantém Ativada
+Sphingolipid metabolism,38.63581412896376,Ativada,19.70346886891783,Ativada,UCEC,Mantém Ativada
+Sphingolipid signaling,7.795278394050098,Ativada,-2.0932933027627825,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Spliceosome,39.93921264050577,Ativada,3.503575291842489,Ativada,UCEC,Mantém Ativada
+Staphylococcus aureus infection,4.4840264913746255,Ativada,-21.273098806116298,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Starch and sucrose metabolism,25.728176221084663,Ativada,-1.0182114793411519,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Steroid biosynthesis,66.68612479408554,Ativada,28.903107656672915,Ativada,UCEC,Mantém Ativada
+Steroid hormone biosynthesis,8.620248087395936,Ativada,0.7544660338608185,Ativada,UCEC,Mantém Ativada
+Sulfur metabolism,61.07529451723913,Ativada,25.44856131991685,Ativada,UCEC,Mantém Ativada
+Sulfur relay system,53.3877372969796,Ativada,-6.055967549709439,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Synaptic vesicle cycle,-6.589039357935546,Inibida,-21.374407691691076,Inibida,UCEC,Mantém Inibida
+Synthesis and degradation of ketone bodies,28.76065858612493,Ativada,8.090016603054822,Ativada,UCEC,Mantém Ativada
+Systemic lupus erythematosus,54.27819116646248,Ativada,-45.78202033256839,Inibida,UCEC,Inverte (Ativada -> Inibida)
+T cell receptor signaling,18.86561447328914,Ativada,-8.259218663125122,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Taste transduction,19.199973483670256,Ativada,-6.718168374011583,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Taurine and hypotaurine metabolism,13.439576967410371,Ativada,-18.277756866310206,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Terpenoid backbone biosynthesis,44.61073035922719,Ativada,16.280811956055018,Ativada,UCEC,Mantém Ativada
+Tgf beta signaling,9.410750138531894,Ativada,1.7128367443627552,Ativada,UCEC,Mantém Ativada
+Thiamine metabolism,27.727207645482856,Ativada,-30.830513519130488,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Thyroid cancer,36.51636099947186,Ativada,-10.742556434148124,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Thyroid hormone signaling,20.202746855694908,Ativada,-3.663065573661634,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Thyroid hormone synthesis,2.194761107618291,Ativada,4.97051651764108,Ativada,UCEC,Mantém Ativada
+Tight junction,20.62115306141392,Ativada,-8.123534273478352,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Tnf signaling,24.23168408286515,Ativada,-12.401638702188215,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Toll like receptor signaling,21.69565326922118,Ativada,-1.8041123522746525,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Toxoplasmosis,33.76743995601852,Ativada,-15.684850571574184,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Transcriptional misregulation in cancer,19.199630423577588,Ativada,-5.135622364327051,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Tryptophan metabolism,10.139909887787674,Ativada,-8.46227634158927,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Tuberculosis,13.574547240973004,Ativada,-1.597922102190514,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Type i diabetes mellitus,25.457144384169087,Ativada,6.862081770468959,Ativada,UCEC,Mantém Ativada
+Type ii diabetes mellitus,-55.76127094262145,Inibida,-82.00533959969376,Inibida,UCEC,Mantém Inibida
+Tyrosine metabolism,36.43832980961376,Ativada,-8.41599756004805,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Ubiquinone and other terpenoid quinone biosynthesis,31.98402377606987,Ativada,-9.369701664242745,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Ubiquitin mediated proteolysis,35.00781539045292,Ativada,-1.5755344117217482,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Valine leucine and isoleucine biosynthesis,84.61513504012666,Ativada,19.401629399574894,Ativada,UCEC,Mantém Ativada
+Valine leucine and isoleucine degradation,40.39310476419797,Ativada,8.606435507277308,Ativada,UCEC,Mantém Ativada
+Vascular smooth muscle contraction,-206.11177721233713,Inibida,-120.96277847298742,Inibida,UCEC,Mantém Inibida
+Vasopressin regulated water reabsorption,28.254773969003168,Ativada,-4.491945772881646,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Vegf signaling,15.443813011680515,Ativada,-14.11197001016907,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Vibrio cholerae infection,35.93380580117538,Ativada,3.64341097741548,Ativada,UCEC,Mantém Ativada
+Viral carcinogenesis,32.12660867492785,Ativada,-2.2660386654680473,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Viral myocarditis,37.1184057313794,Ativada,23.82448705821478,Ativada,UCEC,Mantém Ativada
+Vitamin b6 metabolism,30.88795389617755,Ativada,-36.15093781378225,Inibida,UCEC,Inverte (Ativada -> Inibida)
+Vitamin digestion and absorption,23.968887777779972,Ativada,3.5920421989523166,Ativada,UCEC,Mantém Ativada
+Wnt signaling,11.127267410285716,Ativada,1.4441634716417138,Ativada,UCEC,Mantém Ativada
