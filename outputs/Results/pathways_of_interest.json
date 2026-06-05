@@ -1,0 +1,49 @@
+{
+    "Signaling pathways regulating pluripotency of stem cells": [
+        "KLF4",
+        "NANOG",
+        "POU5F1",
+        "POU5F1B",
+        "SOX2"
+    ],
+    "Systemic lupus erythematosus": [
+        "C1QA",
+        "C1QB",
+        "C1QC",
+        "C1S",
+        "C1R",
+        "C2",
+        "C3",
+        "C4A",
+        "C4B"
+    ],
+    "Caffeine metabolism": [
+        "CYP1A2",
+        "CYP2A6",
+        "NAT1",
+        "NAT2",
+        "XDH"
+    ],
+    "Allograft rejection": [
+        "FAS",
+        "FASLG"
+    ],
+    "Phenylalanine tyrosine and tryptophan biosynthesis": [
+        "GOT1",
+        "GOT2",
+        "IL4I1",
+        "PAH",
+        "TAT"
+    ],
+    "Vascular smooth muscle contraction": [
+        "ACTA2",
+        "ACTG2",
+        "MYH11",
+        "MYL6",
+        "MYL6B",
+        "MYL9"
+    ],
+    "D arginine and d ornithine metabolism": [
+        "DAO"
+    ]
+}

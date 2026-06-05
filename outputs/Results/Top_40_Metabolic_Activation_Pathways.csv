@@ -1,44 +1,4 @@
 pathway,Cancer,Rank,Median_PAL
-Signaling pathways regulating pluripotency of stem cells,BRCA,1,141.4127182026429
-Circadian rhythm,BRCA,2,88.92481201654199
-Valine leucine and isoleucine biosynthesis,BRCA,3,88.07699407120724
-Caffeine metabolism,BRCA,4,84.12695454467692
-Intestinal immune network for iga production,BRCA,5,71.98477601987436
-Carbohydrate digestion and absorption,BRCA,6,62.72232752238176
-Thyroid hormone synthesis,BRCA,7,54.5396113827221
-Ribosome,BRCA,8,53.396701374004195
-Graft versus host disease,BRCA,9,51.77421958840777
-Autoimmune thyroid disease,BRCA,10,51.77421958840777
-Primary immunodeficiency,BRCA,11,49.97049705404523
-Biotin metabolism,BRCA,12,48.18787990293706
-Collecting duct acid secretion,BRCA,13,46.73849273119345
-Homologous recombination,BRCA,14,44.873137917609334
-Lipoic acid metabolism,BRCA,15,44.15041527363835
-Phototransduction,BRCA,16,43.344922666608745
-Riboflavin metabolism,BRCA,17,42.17599473711061
-Mismatch repair,BRCA,18,41.597182936053294
-Lysine biosynthesis,BRCA,19,40.069649487165435
-Dna replication,BRCA,20,39.15142198200114
-Small cell lung cancer,BRCA,21,-39.58166280597712
-Huntington s disease,BRCA,22,-40.9806210831881
-Renin angiotensin system,BRCA,23,-41.90778030324179
-Epithelial cell signaling in helicobacter pylori infection,BRCA,24,-42.33977589031191
-Fatty acid elongation,BRCA,25,-43.56565244155505
-Folate biosynthesis,BRCA,26,-44.93479154927126
-Amoebiasis,BRCA,27,-45.29432446227688
-Arrhythmogenic right ventricular cardiomyopathy arvc,BRCA,28,-47.11569600759711
-Phenylalanine metabolism,BRCA,29,-48.13345277762809
-Pertussis,BRCA,30,-51.040798864594336
-Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,BRCA,31,-53.13094806416272
-Cyanoamino acid metabolism,BRCA,32,-55.47891714890304
-Bile secretion,BRCA,33,-56.92630235333225
-Taurine and hypotaurine metabolism,BRCA,34,-60.58609315862763
-Fatty acid biosynthesis,BRCA,35,-61.53343913484871
-Fat digestion and absorption,BRCA,36,-65.35389074701635
-Vitamin b6 metabolism,BRCA,37,-69.92333299420793
-Ppar signaling,BRCA,38,-76.81977306491345
-Vascular smooth muscle contraction,BRCA,39,-115.20267588087268
-Type ii diabetes mellitus,BRCA,40,-238.63997705385125
 Systemic lupus erythematosus,CCRCC,1,125.49173534814037
 Staphylococcus aureus infection,CCRCC,2,80.2419995127089
 Type i diabetes mellitus,CCRCC,3,52.153077225837535
@@ -79,86 +39,6 @@ Propanoate metabolism,CCRCC,37,-103.22642614392956
 Lysine degradation,CCRCC,38,-108.15935850058341
 Mineral absorption,CCRCC,39,-133.0857409290577
 D arginine and d ornithine metabolism,CCRCC,40,-277.16986865841665
-Ribosome,COAD,1,84.9966686352418
-Lipoic acid metabolism,COAD,2,65.4187886653205
-Lysine biosynthesis,COAD,3,63.81441178045131
-Dna replication,COAD,4,60.098592263917666
-Biotin metabolism,COAD,5,54.691133527522226
-Malaria,COAD,6,51.24652260565811
-Riboflavin metabolism,COAD,7,47.118470902209964
-Asthma,COAD,8,46.152741873635165
-Allograft rejection,COAD,9,43.99363330259849
-P53 signaling,COAD,10,43.25598159870693
-Protein export,COAD,11,42.75936310936346
-Mismatch repair,COAD,12,41.0121806670584
-Steroid biosynthesis,COAD,13,40.83205770094745
-Legionellosis,COAD,14,38.71068342165213
-Non homologous end joining,COAD,15,36.06603633824808
-Basal transcription factors,COAD,16,33.66047624955738
-Type i diabetes mellitus,COAD,17,32.56208916840207
-Proteasome,COAD,18,32.44168656605066
-Salivary secretion,COAD,19,29.56113423140529
-Primary bile acid biosynthesis,COAD,20,28.31469573865499
-Taste transduction,COAD,21,-35.70927323838305
-Phosphatidylinositol signaling system,COAD,22,-35.95435636600835
-Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,COAD,23,-35.95722351591556
-Carbohydrate digestion and absorption,COAD,24,-36.61626340133071
-Complement and coagulation cascades,COAD,25,-36.68453275026161
-Ecm receptor interaction,COAD,26,-36.76827550546981
-Cytosolic dna sensing,COAD,27,-38.30932484444466
-Prion diseases,COAD,28,-42.55490334061254
-Epithelial cell signaling in helicobacter pylori infection,COAD,29,-46.27747486751844
-Inositol phosphate metabolism,COAD,30,-46.99397220202319
-Cyanoamino acid metabolism,COAD,31,-48.78109484508127
-Vitamin b6 metabolism,COAD,32,-51.7919429360489
-Mineral absorption,COAD,33,-63.32990620882141
-Fatty acid biosynthesis,COAD,34,-65.66024410250135
-Staphylococcus aureus infection,COAD,35,-67.1201840588943
-Bile secretion,COAD,36,-72.15170369858248
-Fat digestion and absorption,COAD,37,-85.44554902245767
-Ppar signaling,COAD,38,-91.73463986254345
-Vascular smooth muscle contraction,COAD,39,-162.12194064773405
-Type ii diabetes mellitus,COAD,40,-286.0184405265086
-D arginine and d ornithine metabolism,GBM,1,277.04128732951085
-Mineral absorption,GBM,2,195.46081811695217
-Systemic lupus erythematosus,GBM,3,187.63358721415062
-Amyotrophic lateral sclerosis als,GBM,4,138.90647151342876
-Legionellosis,GBM,5,94.35497051545019
-Allograft rejection,GBM,6,81.80601808586509
-Circadian rhythm,GBM,7,79.66969930102132
-Staphylococcus aureus infection,GBM,8,70.07654283991005
-Asthma,GBM,9,67.87140132366093
-Complement and coagulation cascades,GBM,10,67.41975970309812
-Amoebiasis,GBM,11,64.9597893971906
-P53 signaling,GBM,12,62.95012068034291
-Cell adhesion molecules cams,GBM,13,60.134607866095045
-Axon guidance,GBM,14,57.9899017516281
-Hedgehog signaling,GBM,15,55.01547321574413
-Ecm receptor interaction,GBM,16,50.29248907138662
-Hematopoietic cell lineage,GBM,17,49.98780512302832
-Adipocytokine signaling,GBM,18,49.52744510472856
-Biotin metabolism,GBM,19,46.905018887028845
-Caffeine metabolism,GBM,20,46.01469386727658
-Arginine and proline metabolism,GBM,21,-102.93492605592965
-Folate biosynthesis,GBM,22,-104.52124997683057
-Fat digestion and absorption,GBM,23,-106.19931782444186
-Lysine biosynthesis,GBM,24,-108.40144833929719
-Ubiquinone and other terpenoid quinone biosynthesis,GBM,25,-109.6462807637959
-African trypanosomiasis,GBM,26,-112.09393138382524
-Taste transduction,GBM,27,-112.80046615015837
-Parkinson s disease,GBM,28,-112.95901247262111
-Vitamin b6 metabolism,GBM,29,-116.2262422672015
-Citrate cycle tca cycle,GBM,30,-116.99238319344762
-Alanine aspartate and glutamate metabolism,GBM,31,-117.55531361765694
-Fatty acid biosynthesis,GBM,32,-121.00807721527198
-Oxidative phosphorylation,GBM,33,-128.00788464401168
-Nicotine addiction,GBM,34,-130.02761158356972
-D glutamine and d glutamate metabolism,GBM,35,-141.3526443617801
-Proximal tubule bicarbonate reclamation,GBM,36,-141.3526443617801
-Fatty acid elongation,GBM,37,-142.92441740367582
-Alzheimer s disease,GBM,38,-173.7453339632814
-Ppar signaling,GBM,39,-190.4335747413797
-Synaptic vesicle cycle,GBM,40,-241.7552455813718
 Ecm receptor interaction,HNSCC,1,58.955544070430435
 Small cell lung cancer,HNSCC,2,54.357188138540465
 Dna replication,HNSCC,3,45.83919089294196
@@ -279,46 +159,6 @@ Dorso ventral axis formation,LUAD,37,-32.456610973029385
 Inflammatory bowel disease ibd,LUAD,38,-34.169901247863905
 Cardiac muscle contraction,LUAD,39,-37.353178868798985
 Vascular smooth muscle contraction,LUAD,40,-60.22820157767489
-Mineral absorption,OV,1,166.02359287898796
-Thyroid hormone synthesis,OV,2,144.05746160166234
-Caffeine metabolism,OV,3,129.18426082671397
-Signaling pathways regulating pluripotency of stem cells,OV,4,91.27054446178923
-Asthma,OV,5,88.61599038256801
-Valine leucine and isoleucine biosynthesis,OV,6,70.09641820282181
-Salivary secretion,OV,7,66.19079678614573
-Type i diabetes mellitus,OV,8,61.929355621573094
-Butirosin and neomycin biosynthesis,OV,9,59.19150048194965
-Hematopoietic cell lineage,OV,10,52.09316150911957
-Primary immunodeficiency,OV,11,47.5824899984204
-Phenylalanine tyrosine and tryptophan biosynthesis,OV,12,46.25496417253585
-Herpes simplex infection,OV,13,44.57402277205454
-Cell adhesion molecules cams,OV,14,38.46255994453966
-Cardiac muscle contraction,OV,15,38.419292432835455
-Amyotrophic lateral sclerosis als,OV,16,37.72240253298454
-Hypertrophic cardiomyopathy hcm,OV,17,36.547643903598264
-Dilated cardiomyopathy,OV,18,36.547643903598264
-Mucin type o glycan biosynthesis,OV,19,36.482440064508225
-Cytokine cytokine receptor interaction,OV,20,35.98843380090207
-Sulfur relay system,OV,21,-48.25320849354914
-Fatty acid degradation,OV,22,-48.588737208249356
-Synaptic vesicle cycle,OV,23,-49.304702213033636
-Glycosaminoglycan degradation,OV,24,-49.97591682272024
-Mrna surveillance,OV,25,-51.859864631369476
-Melanogenesis,OV,26,-51.86878202754265
-Choline metabolism in cancer,OV,27,-53.93563250562109
-Hepatitis b,OV,28,-54.33483078593109
-Prion diseases,OV,29,-56.87459080380019
-Other glycan degradation,OV,30,-58.961617451700334
-Pertussis,OV,31,-62.64600546282158
-Basal cell carcinoma,OV,32,-68.62872822760994
-Vascular smooth muscle contraction,OV,33,-75.83253814277792
-Epithelial cell signaling in helicobacter pylori infection,OV,34,-79.38136512987305
-Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,OV,35,-81.30720244755221
-Vitamin b6 metabolism,OV,36,-82.90374994172839
-Fatty acid biosynthesis,OV,37,-91.71002810502206
-Bile secretion,OV,38,-105.39743720168516
-Ppar signaling,OV,39,-118.23948613099677
-Type ii diabetes mellitus,OV,40,-127.20485073749931
 Mineral absorption,PDAC,1,64.63158808758465
 Vascular smooth muscle contraction,PDAC,2,59.97971534982373
 Butirosin and neomycin biosynthesis,PDAC,3,55.3384961513664
