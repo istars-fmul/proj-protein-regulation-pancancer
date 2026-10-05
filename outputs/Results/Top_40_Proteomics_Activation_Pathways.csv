@@ -1,83 +1,83 @@
 pathway,Cancer,Rank,Median_PAL
-Butirosin and neomycin biosynthesis,CCRCC,1,32.46450849663117
-Asthma,CCRCC,2,30.50654044746291
-Type i diabetes mellitus,CCRCC,3,29.214003644782892
-Dna replication,CCRCC,4,28.47962554285956
-Primary immunodeficiency,CCRCC,5,26.277391339164723
-Systemic lupus erythematosus,CCRCC,6,25.24996066987581
-Allograft rejection,CCRCC,7,24.613887337012898
-Antigen processing and presentation,CCRCC,8,22.99426590808168
-Arrhythmogenic right ventricular cardiomyopathy arvc,CCRCC,9,21.25216942866075
-Cell adhesion molecules cams,CCRCC,10,20.411773583121718
-Osteoclast differentiation,CCRCC,11,20.368194802887928
-Inflammatory bowel disease ibd,CCRCC,12,20.009082795881106
-Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,CCRCC,13,19.877699325402343
-Malaria,CCRCC,14,18.358247736530796
-Carbohydrate digestion and absorption,CCRCC,15,18.050957556029914
-Leukocyte transendothelial migration,CCRCC,16,17.767352433694988
-Leishmaniasis,CCRCC,17,17.654624687738465
-P53 signaling,CCRCC,18,17.16390946184395
-Viral myocarditis,CCRCC,19,16.874195881185738
-Legionellosis,CCRCC,20,16.83249855115654
-Arginine and proline metabolism,CCRCC,21,-42.54035048645648
-Proximal tubule bicarbonate reclamation,CCRCC,22,-44.63102087303062
-D glutamine and d glutamate metabolism,CCRCC,23,-44.63102087303062
-Peroxisome,CCRCC,24,-45.45872928319615
-Nitrogen metabolism,CCRCC,25,-47.349328085762124
-Collecting duct acid secretion,CCRCC,26,-49.684738415219485
-Fatty acid degradation,CCRCC,27,-55.11320247516007
-Oxidative phosphorylation,CCRCC,28,-64.83823136967057
-Synthesis and degradation of ketone bodies,CCRCC,29,-68.12298620999331
-Glycine serine and threonine metabolism,CCRCC,30,-69.69775506641466
-Glyoxylate and dicarboxylate metabolism,CCRCC,31,-72.97486450415781
-Fatty acid elongation,CCRCC,32,-73.59679226428337
-Ubiquinone and other terpenoid quinone biosynthesis,CCRCC,33,-75.39490527122106
-Citrate cycle tca cycle,CCRCC,34,-77.28268509322734
-Valine leucine and isoleucine degradation,CCRCC,35,-78.2600141345595
-Lysine degradation,CCRCC,36,-78.90473826585185
-Butanoate metabolism,CCRCC,37,-79.4121338932703
-Propanoate metabolism,CCRCC,38,-85.99891922317714
-Lysine biosynthesis,CCRCC,39,-96.57192219298653
-D arginine and d ornithine metabolism,CCRCC,40,-165.48714454825932
+Asthma,CCRCC,1,30.50654044746291
+Type i diabetes mellitus,CCRCC,2,29.214003644782892
+Dna replication,CCRCC,3,28.47962554285956
+Primary immunodeficiency,CCRCC,4,26.277391339164723
+Antigen processing and presentation,CCRCC,5,22.99426590808168
+Cell adhesion molecules cams,CCRCC,6,20.411773583121718
+Osteoclast differentiation,CCRCC,7,20.368194802887928
+Inflammatory bowel disease ibd,CCRCC,8,20.009082795881106
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,CCRCC,9,19.877699325402343
+Leukocyte transendothelial migration,CCRCC,10,17.767352433694988
+Leishmaniasis,CCRCC,11,17.654624687738465
+P53 signaling,CCRCC,12,17.16390946184395
+Legionellosis,CCRCC,13,16.83249855115654
+Nod like receptor signaling,CCRCC,14,16.161771225643175
+T cell receptor signaling,CCRCC,15,15.561217501994228
+Hepatitis c,CCRCC,16,15.355663978767794
+Measles,CCRCC,17,15.20923580702624
+Huntington s disease,CCRCC,18,14.687357438379781
+Pertussis,CCRCC,19,14.429390212628945
+Rig i like receptor signaling,CCRCC,20,14.092824156419972
+Renin angiotensin system,CCRCC,21,-36.08956598410875
+Thyroid hormone synthesis,CCRCC,22,-36.8809483148156
+Beta alanine metabolism,CCRCC,23,-37.09228944397941
+Phenylalanine metabolism,CCRCC,24,-37.64501240333947
+Tryptophan metabolism,CCRCC,25,-40.29125031482357
+Histidine metabolism,CCRCC,26,-41.88655369299843
+Pyruvate metabolism,CCRCC,27,-42.38669851478742
+Arginine and proline metabolism,CCRCC,28,-42.54035048645648
+Peroxisome,CCRCC,29,-45.45872928319615
+Collecting duct acid secretion,CCRCC,30,-48.56579613882663
+Fatty acid degradation,CCRCC,31,-55.11320247516007
+Oxidative phosphorylation,CCRCC,32,-64.76358006098447
+Synthesis and degradation of ketone bodies,CCRCC,33,-68.12298620999331
+Glycine serine and threonine metabolism,CCRCC,34,-69.69775506641466
+Glyoxylate and dicarboxylate metabolism,CCRCC,35,-72.97486450415781
+Butanoate metabolism,CCRCC,36,-73.48485548704807
+Citrate cycle tca cycle,CCRCC,37,-77.28268509322734
+Valine leucine and isoleucine degradation,CCRCC,38,-78.2600141345595
+Lysine degradation,CCRCC,39,-78.90473826585185
+Propanoate metabolism,CCRCC,40,-85.99891922317714
 Amyotrophic lateral sclerosis als,HNSCC,1,36.37228922865748
 Dna replication,HNSCC,2,19.089837413630576
 Asthma,HNSCC,3,17.068381577812588
-Malaria,HNSCC,4,15.789487247234252
-Ribosome biogenesis in eukaryotes,HNSCC,5,15.713512668041663
-Amoebiasis,HNSCC,6,14.8831346747635
-Antigen processing and presentation,HNSCC,7,14.784909698936865
-Mismatch repair,HNSCC,8,14.278844719853321
-P53 signaling,HNSCC,9,13.136852303087817
-Protein export,HNSCC,10,13.096499265780537
-Mineral absorption,HNSCC,11,12.591443545600743
-Measles,HNSCC,12,12.548427538651275
-Rna transport,HNSCC,13,12.006902999696159
-Spliceosome,HNSCC,14,11.98552925145692
-Base excision repair,HNSCC,15,11.877053924546196
-Basal transcription factors,HNSCC,16,11.61130669139193
-Butirosin and neomycin biosynthesis,HNSCC,17,11.174869327462796
-Carbohydrate digestion and absorption,HNSCC,18,11.092928467386411
-Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,HNSCC,19,11.048828086790643
-Glycosphingolipid biosynthesis ganglio series,HNSCC,20,10.361480079821318
-Metabolism of xenobiotics by cytochrome p450,HNSCC,21,-33.348951003393026
-Chemical carcinogenesis,HNSCC,22,-34.50473281146023
-Pyruvate metabolism,HNSCC,23,-34.54744153942057
-Histidine metabolism,HNSCC,24,-36.19244514842986
-Butanoate metabolism,HNSCC,25,-38.56423431614306
-Vitamin b6 metabolism,HNSCC,26,-39.81746777239573
-Lysine degradation,HNSCC,27,-43.28095328693285
-Fatty acid elongation,HNSCC,28,-43.30798765359131
-Cardiac muscle contraction,HNSCC,29,-43.90073990077545
-Valine leucine and isoleucine degradation,HNSCC,30,-45.385233019304785
-Propanoate metabolism,HNSCC,31,-48.12261419018468
-Lysine biosynthesis,HNSCC,32,-48.568306535533964
-Systemic lupus erythematosus,HNSCC,33,-49.628259647611046
-Synthesis and degradation of ketone bodies,HNSCC,34,-50.859104083318186
-Ubiquinone and other terpenoid quinone biosynthesis,HNSCC,35,-51.49517567525112
-Biotin metabolism,HNSCC,36,-56.890497564473094
-Hypertrophic cardiomyopathy hcm,HNSCC,37,-63.882047495950495
-Dilated cardiomyopathy,HNSCC,38,-63.882047495950495
-Vascular smooth muscle contraction,HNSCC,39,-71.7003771065792
+Ribosome biogenesis in eukaryotes,HNSCC,4,15.713512668041663
+Antigen processing and presentation,HNSCC,5,14.784909698936865
+Mismatch repair,HNSCC,6,14.278844719853321
+P53 signaling,HNSCC,7,13.136852303087817
+Protein export,HNSCC,8,13.096499265780537
+Measles,HNSCC,9,12.548427538651275
+Rna transport,HNSCC,10,12.006902999696159
+Spliceosome,HNSCC,11,11.98552925145692
+Base excision repair,HNSCC,12,11.877053924546196
+Basal transcription factors,HNSCC,13,11.61130669139193
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,HNSCC,14,11.048828086790643
+Glycosphingolipid biosynthesis ganglio series,HNSCC,15,10.361480079821318
+Melanogenesis,HNSCC,16,10.046044587534652
+Type i diabetes mellitus,HNSCC,17,9.867783596156436
+Adherens junction,HNSCC,18,9.767686704911222
+Legionellosis,HNSCC,19,9.56575701159257
+Rna polymerase,HNSCC,20,9.496396922049854
+Pentose phosphate,HNSCC,21,-24.798745629745405
+Tyrosine metabolism,HNSCC,22,-25.248425879883875
+Thyroid hormone synthesis,HNSCC,23,-26.27884166061733
+Phenylalanine metabolism,HNSCC,24,-28.405312804203668
+Beta alanine metabolism,HNSCC,25,-29.264450366058682
+Citrate cycle tca cycle,HNSCC,26,-31.850249418616812
+Glycolysis gluconeogenesis,HNSCC,27,-32.853748995066695
+Fatty acid degradation,HNSCC,28,-33.33395340088454
+Metabolism of xenobiotics by cytochrome p450,HNSCC,29,-33.348951003393026
+Chemical carcinogenesis,HNSCC,30,-34.50473281146023
+Pyruvate metabolism,HNSCC,31,-34.54744153942057
+Histidine metabolism,HNSCC,32,-36.19244514842986
+Butanoate metabolism,HNSCC,33,-38.56423431614306
+Lysine degradation,HNSCC,34,-43.28095328693285
+Valine leucine and isoleucine degradation,HNSCC,35,-45.385233019304785
+Propanoate metabolism,HNSCC,36,-48.12261419018468
+Synthesis and degradation of ketone bodies,HNSCC,37,-50.859104083318186
+Hypertrophic cardiomyopathy hcm,HNSCC,38,-63.882047495950495
+Dilated cardiomyopathy,HNSCC,39,-63.882047495950495
 Type ii diabetes mellitus,HNSCC,40,-122.20330530767258
 Dna replication,LSCC,1,46.39963375923216
 Protein export,LSCC,2,34.856046594838766
@@ -86,156 +86,156 @@ Mismatch repair,LSCC,4,31.205528379316817
 Ribosome,LSCC,5,29.704202463841323
 Ribosome biogenesis in eukaryotes,LSCC,6,29.41932459852683
 Base excision repair,LSCC,7,25.911245943726215
-Phenylalanine tyrosine and tryptophan biosynthesis,LSCC,8,24.231831715328767
-Spliceosome,LSCC,9,23.550832524621622
-Nucleotide excision repair,LSCC,10,21.900664113465332
-Rna polymerase,LSCC,11,21.541424485947815
-Rna transport,LSCC,12,21.272824557031868
-Mineral absorption,LSCC,13,20.637206629004133
-Homologous recombination,LSCC,14,19.908232067022283
-One carbon pool by folate,LSCC,15,19.89972541837283
-Pyrimidine metabolism,LSCC,16,17.985294886949752
-Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,LSCC,17,17.746111307381934
-Signaling pathways regulating pluripotency of stem cells,LSCC,18,17.66410529488199
-Non homologous end joining,LSCC,19,17.009181457156703
-Basal transcription factors,LSCC,20,16.05375645739737
-Synaptic vesicle cycle,LSCC,21,-26.48602631871445
-D glutamine and d glutamate metabolism,LSCC,22,-26.686962994540146
-Proximal tubule bicarbonate reclamation,LSCC,23,-26.686962994540146
-Thiamine metabolism,LSCC,24,-28.71632479888831
-Vitamin digestion and absorption,LSCC,25,-29.1228891936564
-Staphylococcus aureus infection,LSCC,26,-29.528911201973408
-African trypanosomiasis,LSCC,27,-30.344399834868664
-Renin angiotensin system,LSCC,28,-30.501128093877583
-Lysine biosynthesis,LSCC,29,-32.534495310483855
-Endocytosis,LSCC,30,-32.547371000654536
-Vitamin b6 metabolism,LSCC,31,-33.00142467082136
-Huntington s disease,LSCC,32,-36.49404024759145
-Cardiac muscle contraction,LSCC,33,-42.87907231650309
-Biotin metabolism,LSCC,34,-44.17919869953956
-Hypertrophic cardiomyopathy hcm,LSCC,35,-44.221091790928895
-Dilated cardiomyopathy,LSCC,36,-44.221091790928895
-Type ii diabetes mellitus,LSCC,37,-44.98785069869402
-Thyroid hormone synthesis,LSCC,38,-46.89918516758746
-Systemic lupus erythematosus,LSCC,39,-48.0637527607387
-Vascular smooth muscle contraction,LSCC,40,-73.71436792258832
+Spliceosome,LSCC,8,23.550832524621622
+Nucleotide excision repair,LSCC,9,21.900664113465332
+Rna transport,LSCC,10,21.272824557031868
+Rna polymerase,LSCC,11,20.851787757792728
+Homologous recombination,LSCC,12,19.908232067022283
+One carbon pool by folate,LSCC,13,19.89972541837283
+Pyrimidine metabolism,LSCC,14,17.792301630308838
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,LSCC,15,17.746111307381934
+Non homologous end joining,LSCC,16,17.009181457156703
+Basal transcription factors,LSCC,17,16.05375645739737
+Cysteine and methionine metabolism,LSCC,18,12.51083211859974
+N glycan biosynthesis,LSCC,19,11.844522842298993
+Proteasome,LSCC,20,11.484626118434218
+Tryptophan metabolism,LSCC,21,-19.552562074209725
+Hematopoietic cell lineage,LSCC,22,-20.100836461206544
+Pancreatic secretion,LSCC,23,-20.236523395953785
+Asthma,LSCC,24,-20.430001667761974
+Propanoate metabolism,LSCC,25,-21.285838407887887
+Alpha linolenic acid metabolism,LSCC,26,-21.35482626394042
+Complement and coagulation cascades,LSCC,27,-22.14538417274064
+Glycosaminoglycan degradation,LSCC,28,-22.344883508973
+Cell adhesion molecules cams,LSCC,29,-25.478594222330113
+Tight junction,LSCC,30,-26.083954318817348
+Histidine metabolism,LSCC,31,-26.1458594800937
+Vitamin digestion and absorption,LSCC,32,-29.1228891936564
+Staphylococcus aureus infection,LSCC,33,-29.528911201973408
+Renin angiotensin system,LSCC,34,-30.501128093877583
+Endocytosis,LSCC,35,-32.547371000654536
+Huntington s disease,LSCC,36,-36.49404024759145
+Hypertrophic cardiomyopathy hcm,LSCC,37,-44.07038604613432
+Dilated cardiomyopathy,LSCC,38,-44.07038604613432
+Type ii diabetes mellitus,LSCC,39,-44.98785069869402
+Thyroid hormone synthesis,LSCC,40,-46.89918516758746
 Protein export,LUAD,1,31.66302796707974
-Snare interactions in vesicular transport,LUAD,2,24.131792174440772
-Ribosome,LUAD,3,23.027034163135145
-Mineral absorption,LUAD,4,20.925203189457413
-Mismatch repair,LUAD,5,20.218901783310084
-Spliceosome,LUAD,6,19.529043036424305
-Dna replication,LUAD,7,19.10093467747399
-Valine leucine and isoleucine biosynthesis,LUAD,8,17.674580446875176
-Ribosome biogenesis in eukaryotes,LUAD,9,16.86104289726398
-Rna transport,LUAD,10,16.830406550883303
-Non homologous end joining,LUAD,11,15.150281363278594
-Rna polymerase,LUAD,12,14.841599444591806
-P53 signaling,LUAD,13,14.77271748947121
-Viral myocarditis,LUAD,14,13.970693768195824
-Phenylalanine tyrosine and tryptophan biosynthesis,LUAD,15,13.91661396497273
-Base excision repair,LUAD,16,13.794181125229432
-One carbon pool by folate,LUAD,17,12.366476513372108
-Citrate cycle tca cycle,LUAD,18,12.299618134167938
-Amino sugar and nucleotide sugar metabolism,LUAD,19,12.239440516746267
-Intestinal immune network for iga production,LUAD,20,11.685715086338885
-Tight junction,LUAD,21,-22.726928398097836
-Leukocyte transendothelial migration,LUAD,22,-22.854117458327536
-Small cell lung cancer,LUAD,23,-22.857483877707946
-Salivary secretion,LUAD,24,-22.984500691646577
-Ubiquinone and other terpenoid quinone biosynthesis,LUAD,25,-23.044830927728142
-Vitamin digestion and absorption,LUAD,26,-23.777381641993525
-Cell adhesion molecules cams,LUAD,27,-25.50047184611855
-Synaptic vesicle cycle,LUAD,28,-25.996716115580725
-Staphylococcus aureus infection,LUAD,29,-26.93526649112644
-Biotin metabolism,LUAD,30,-28.70347502701821
-Thyroid hormone synthesis,LUAD,31,-29.01405758961418
-Signaling pathways regulating pluripotency of stem cells,LUAD,32,-29.089829925038252
-Type ii diabetes mellitus,LUAD,33,-29.800622013887946
-Huntington s disease,LUAD,34,-31.10863547411702
-Cardiac muscle contraction,LUAD,35,-33.27333527338953
-African trypanosomiasis,LUAD,36,-35.494210247828285
-Dilated cardiomyopathy,LUAD,37,-35.609103956873994
-Hypertrophic cardiomyopathy hcm,LUAD,38,-35.609103956873994
-Systemic lupus erythematosus,LUAD,39,-40.36657667260968
-Vascular smooth muscle contraction,LUAD,40,-54.13867436304454
-Butirosin and neomycin biosynthesis,PDAC,1,31.702545566951223
-Systemic lupus erythematosus,PDAC,2,23.29628913273128
-Vascular smooth muscle contraction,PDAC,3,22.709580145643564
-Shigellosis,PDAC,4,14.267868529992588
-Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,PDAC,5,12.51635602572631
-Alzheimer s disease,PDAC,6,11.80105285236574
-Cardiac muscle contraction,PDAC,7,11.532311446519202
-Small cell lung cancer,PDAC,8,10.096626297447314
-P53 signaling,PDAC,9,9.852909632020184
-Malaria,PDAC,10,9.692275606353832
-Amino sugar and nucleotide sugar metabolism,PDAC,11,9.578781645126009
-Bacterial invasion of epithelial cells,PDAC,12,9.40754345414682
-Mucin type o glycan biosynthesis,PDAC,13,9.162920691160751
-Mineral absorption,PDAC,14,8.420259947158042
-Ecm receptor interaction,PDAC,15,7.639530666594785
-Staphylococcus aureus infection,PDAC,16,7.586169034746088
-Other types of o glycan biosynthesis,PDAC,17,7.56940205394169
-Viral myocarditis,PDAC,18,7.086044991757934
-Lysosome,PDAC,19,6.98646949734619
-Apoptosis,PDAC,20,6.968407627088083
-Metabolism of xenobiotics by cytochrome p450,PDAC,21,-17.29330075249984
-Selenocompound metabolism,PDAC,22,-17.4081117783578
-Basal cell carcinoma,PDAC,23,-17.437945227869697
-Fatty acid biosynthesis,PDAC,24,-18.252732690100157
-Folate biosynthesis,PDAC,25,-18.751048202355545
-Valine leucine and isoleucine degradation,PDAC,26,-20.089247357187368
-Lysine degradation,PDAC,27,-20.39162815467817
-Glyoxylate and dicarboxylate metabolism,PDAC,28,-20.89782457949407
-Fat digestion and absorption,PDAC,29,-22.500219156874863
-Biotin metabolism,PDAC,30,-22.60966191308316
-Vitamin b6 metabolism,PDAC,31,-22.85014401535136
-Glycine serine and threonine metabolism,PDAC,32,-23.162242032116097
-Fatty acid elongation,PDAC,33,-23.700557346258694
-Linoleic acid metabolism,PDAC,34,-24.39674509898521
-Propanoate metabolism,PDAC,35,-26.57437613446335
-Drug metabolism cytochrome p450,PDAC,36,-27.804966033669213
-Ubiquinone and other terpenoid quinone biosynthesis,PDAC,37,-28.7371878856901
-Cyanoamino acid metabolism,PDAC,38,-29.247047934879095
-D glutamine and d glutamate metabolism,PDAC,39,-33.17030753842686
-Proximal tubule bicarbonate reclamation,PDAC,40,-33.17030753842686
-Mineral absorption,UCEC,1,103.20391421058405
-Butirosin and neomycin biosynthesis,UCEC,2,41.682439891388356
-Protein export,UCEC,3,41.3545868082757
-Snare interactions in vesicular transport,UCEC,4,40.165403134472825
-Biosynthesis of unsaturated fatty acids,UCEC,5,31.665073556154674
-N glycan biosynthesis,UCEC,6,31.576431487017075
-Steroid biosynthesis,UCEC,7,28.752766297286147
-Fatty acid biosynthesis,UCEC,8,26.677782224678253
-Mucin type o glycan biosynthesis,UCEC,9,25.671685109951024
-Sulfur metabolism,UCEC,10,25.44856131991685
-Allograft rejection,UCEC,11,25.269647716165434
-Amyotrophic lateral sclerosis als,UCEC,12,24.396561844469595
-Viral myocarditis,UCEC,13,23.82448705821478
-Glycosaminoglycan biosynthesis keratan sulfate,UCEC,14,23.74034037689875
-Peroxisome,UCEC,15,21.82375130584401
-Ribosome,UCEC,16,20.67940137369957
-Dna replication,UCEC,17,19.41844925013381
-Sphingolipid metabolism,UCEC,18,19.33402188331167
-Lysosome,UCEC,19,18.530057720373605
-Valine leucine and isoleucine biosynthesis,UCEC,20,18.41452524075649
-Taurine and hypotaurine metabolism,UCEC,21,-21.65919238792933
-Focal adhesion,UCEC,22,-21.72686221127248
-Endocytosis,UCEC,23,-22.253922812223735
-Chemical carcinogenesis,UCEC,24,-22.295463256413594
-Melanogenesis,UCEC,25,-22.473606166296506
-Pertussis,UCEC,26,-23.28027155066293
-Renal cell carcinoma,UCEC,27,-24.458789400635382
-Hypertrophic cardiomyopathy hcm,UCEC,28,-26.09840635719512
-Dilated cardiomyopathy,UCEC,29,-26.09840635719512
-Dorso ventral axis formation,UCEC,30,-26.4489134746742
-Prion diseases,UCEC,31,-30.009751651314943
-Thiamine metabolism,UCEC,32,-31.29156094817152
-Complement and coagulation cascades,UCEC,33,-35.27412566835565
-Vitamin b6 metabolism,UCEC,34,-36.52454195177903
-Alzheimer s disease,UCEC,35,-38.067455565560266
-Cardiac muscle contraction,UCEC,36,-39.35955334487229
-Systemic lupus erythematosus,UCEC,37,-45.78202033256839
-Basal cell carcinoma,UCEC,38,-66.92121933244925
-Type ii diabetes mellitus,UCEC,39,-77.37409974682448
-Vascular smooth muscle contraction,UCEC,40,-120.96277847298742
+Ribosome,LUAD,2,23.027034163135145
+Mismatch repair,LUAD,3,20.218901783310084
+Spliceosome,LUAD,4,19.529043036424305
+Dna replication,LUAD,5,19.10093467747399
+Ribosome biogenesis in eukaryotes,LUAD,6,16.86104289726398
+Rna transport,LUAD,7,16.830406550883303
+Non homologous end joining,LUAD,8,15.150281363278594
+P53 signaling,LUAD,9,14.77271748947121
+Rna polymerase,LUAD,10,14.677330213359689
+Base excision repair,LUAD,11,13.794181125229432
+One carbon pool by folate,LUAD,12,12.366476513372108
+Citrate cycle tca cycle,LUAD,13,12.299618134167938
+Amino sugar and nucleotide sugar metabolism,LUAD,14,12.239440516746267
+Pyrimidine metabolism,LUAD,15,11.376410912677256
+Amyotrophic lateral sclerosis als,LUAD,16,9.968639847862864
+Glycosaminoglycan biosynthesis keratan sulfate,LUAD,17,9.562606457162412
+Basal transcription factors,LUAD,18,9.402950000718752
+Mucin type o glycan biosynthesis,LUAD,19,8.927032067315395
+Nucleotide excision repair,LUAD,20,8.767109616934473
+Hematopoietic cell lineage,LUAD,21,-16.653260351801
+Focal adhesion,LUAD,22,-16.952382534517096
+Metabolism of xenobiotics by cytochrome p450,LUAD,23,-19.308119152425533
+Complement and coagulation cascades,LUAD,24,-19.581733553986876
+Ecm receptor interaction,LUAD,25,-20.529212719194433
+Chemical carcinogenesis,LUAD,26,-20.958380573954795
+Endocytosis,LUAD,27,-21.35795383485437
+Renin angiotensin system,LUAD,28,-22.102388216751823
+Tight junction,LUAD,29,-22.44661807275021
+Leukocyte transendothelial migration,LUAD,30,-22.854117458327536
+Small cell lung cancer,LUAD,31,-22.857483877707946
+Salivary secretion,LUAD,32,-22.984500691646577
+Vitamin digestion and absorption,LUAD,33,-23.777381641993525
+Staphylococcus aureus infection,LUAD,34,-24.071813835097515
+Cell adhesion molecules cams,LUAD,35,-25.50047184611855
+Thyroid hormone synthesis,LUAD,36,-29.01405758961418
+Type ii diabetes mellitus,LUAD,37,-29.800622013887946
+Huntington s disease,LUAD,38,-31.10863547411702
+Hypertrophic cardiomyopathy hcm,LUAD,39,-33.6456346797218
+Dilated cardiomyopathy,LUAD,40,-33.6456346797218
+Shigellosis,PDAC,1,14.267868529992588
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,PDAC,2,12.51635602572631
+Small cell lung cancer,PDAC,3,10.096626297447314
+P53 signaling,PDAC,4,9.852909632020184
+Amino sugar and nucleotide sugar metabolism,PDAC,5,9.578781645126009
+Bacterial invasion of epithelial cells,PDAC,6,9.40754345414682
+Mucin type o glycan biosynthesis,PDAC,7,9.162920691160751
+Ecm receptor interaction,PDAC,8,7.639530666594785
+Staphylococcus aureus infection,PDAC,9,7.586169034746088
+Other types of o glycan biosynthesis,PDAC,10,7.56940205394169
+Lysosome,PDAC,11,6.98646949734619
+Apoptosis,PDAC,12,6.968407627088083
+Salmonella infection,PDAC,13,6.77620822759423
+Progesterone mediated oocyte maturation,PDAC,14,6.723626159719428
+Amyotrophic lateral sclerosis als,PDAC,15,6.574701659567666
+Measles,PDAC,16,6.459758002896712
+Legionellosis,PDAC,17,6.236281368829397
+Complement and coagulation cascades,PDAC,18,6.101183550106474
+Melanogenesis,PDAC,19,5.950073750487139
+Central carbon metabolism in cancer,PDAC,20,5.607710007378278
+Vibrio cholerae infection,PDAC,21,-12.78412909179703
+One carbon pool by folate,PDAC,22,-13.775190862161432
+Glycerolipid metabolism,PDAC,23,-14.155402675971157
+Ascorbate and aldarate metabolism,PDAC,24,-14.28912201838207
+Taurine and hypotaurine metabolism,PDAC,25,-14.85240883161911
+Pyruvate metabolism,PDAC,26,-15.69889042731963
+Chemical carcinogenesis,PDAC,27,-15.80922195259152
+Retinol metabolism,PDAC,28,-16.272254523156985
+Citrate cycle tca cycle,PDAC,29,-16.85375710816398
+Metabolism of xenobiotics by cytochrome p450,PDAC,30,-17.29330075249984
+Selenocompound metabolism,PDAC,31,-17.4081117783578
+Basal cell carcinoma,PDAC,32,-17.437945227869697
+Folate biosynthesis,PDAC,33,-18.751048202355545
+Valine leucine and isoleucine degradation,PDAC,34,-20.089247357187368
+Lysine degradation,PDAC,35,-20.39162815467817
+Glyoxylate and dicarboxylate metabolism,PDAC,36,-20.89782457949407
+Glycine serine and threonine metabolism,PDAC,37,-23.162242032116097
+Linoleic acid metabolism,PDAC,38,-24.39674509898521
+Propanoate metabolism,PDAC,39,-26.57437613446335
+Drug metabolism cytochrome p450,PDAC,40,-27.804966033669213
+Protein export,UCEC,1,41.3545868082757
+Biosynthesis of unsaturated fatty acids,UCEC,2,31.665073556154674
+N glycan biosynthesis,UCEC,3,31.576431487017075
+Steroid biosynthesis,UCEC,4,28.752766297286147
+Mucin type o glycan biosynthesis,UCEC,5,25.671685109951024
+Amyotrophic lateral sclerosis als,UCEC,6,24.396561844469595
+Glycosaminoglycan biosynthesis keratan sulfate,UCEC,7,23.74034037689875
+Peroxisome,UCEC,8,21.82375130584401
+Ribosome,UCEC,9,20.468613079177324
+Dna replication,UCEC,10,19.41844925013381
+Sphingolipid metabolism,UCEC,11,19.33402188331167
+Lysosome,UCEC,12,18.530057720373605
+P53 signaling,UCEC,13,18.05091654145154
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,UCEC,14,17.032075977912573
+Glycosphingolipid biosynthesis ganglio series,UCEC,15,16.885680120542034
+Terpenoid backbone biosynthesis,UCEC,16,16.57161662929188
+Glycosylphosphatidylinositol gpi anchor biosynthesis,UCEC,17,15.360025568530117
+Other glycan degradation,UCEC,18,15.295959359203437
+Oxidative phosphorylation,UCEC,19,15.279624740049996
+Fatty acid degradation,UCEC,20,15.169068218625227
+Salmonella infection,UCEC,21,-18.903785275365927
+Salivary secretion,UCEC,22,-19.340939007042333
+Metabolism of xenobiotics by cytochrome p450,UCEC,23,-19.365589870120566
+Small cell lung cancer,UCEC,24,-19.40815786529127
+Retrograde endocannabinoid signaling,UCEC,25,-19.540538394846827
+Bacterial invasion of epithelial cells,UCEC,26,-20.513107143867938
+Renin angiotensin system,UCEC,27,-20.810466794751115
+Taurine and hypotaurine metabolism,UCEC,28,-21.65919238792933
+Focal adhesion,UCEC,29,-21.72686221127248
+Endocytosis,UCEC,30,-22.253922812223735
+Chemical carcinogenesis,UCEC,31,-22.295463256413594
+Melanogenesis,UCEC,32,-22.473606166296506
+Pertussis,UCEC,33,-23.28027155066293
+Renal cell carcinoma,UCEC,34,-24.458789400635382
+Hypertrophic cardiomyopathy hcm,UCEC,35,-26.09840635719512
+Dilated cardiomyopathy,UCEC,36,-26.09840635719512
+Prion diseases,UCEC,37,-30.009751651314943
+Complement and coagulation cascades,UCEC,38,-31.911965071796168
+Basal cell carcinoma,UCEC,39,-66.92121933244925
+Type ii diabetes mellitus,UCEC,40,-77.37409974682448
