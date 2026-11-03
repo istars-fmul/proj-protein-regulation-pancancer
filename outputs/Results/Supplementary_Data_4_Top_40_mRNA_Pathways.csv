@@ -12,7 +12,7 @@ Inflammatory bowel disease ibd,CCRCC,10,20.905423186492047
 Leukocyte transendothelial migration,CCRCC,11,20.69850380275687
 Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,CCRCC,12,16.414125418388117
 Osteoclast differentiation,CCRCC,13,15.57540046196295
-Hematopoietic cell lineage,CCRCC,14,14.694345869422309
+Hematopoietic cell lineage,CCRCC,14,14.739427148908838
 Dna replication,CCRCC,15,13.421045322620973
 Cytosolic dna sensing,CCRCC,16,10.534115348142555
 Adherens junction,CCRCC,17,10.151578752387017
@@ -62,7 +62,7 @@ Shigellosis,HNSCC,20,23.82673148924653
 Glycosphingolipid biosynthesis lacto and neolacto series,HNSCC,21,-15.599078580760704
 Influenza a,HNSCC,22,-15.71389706577451
 Fatty acid degradation,HNSCC,23,-15.996930473635182
-Cell cycle,HNSCC,24,-16.230196712624835
+Cell cycle,HNSCC,24,-16.187784774463594
 Beta alanine metabolism,HNSCC,25,-17.295810729304215
 Butanoate metabolism,HNSCC,26,-18.971732044652082
 Valine leucine and isoleucine degradation,HNSCC,27,-20.614551433476553
@@ -159,83 +159,83 @@ Huntington s disease,LUAD,37,-27.538664784818735
 Legionellosis,LUAD,38,-29.41070279596708
 Staphylococcus aureus infection,LUAD,39,-31.88943796157387
 Inflammatory bowel disease ibd,LUAD,40,-34.169901247863905
-Ecm receptor interaction,PDAC,1,49.54048825907715
-Small cell lung cancer,PDAC,2,48.2715687469341
-Shigellosis,PDAC,3,39.03281823963639
-Proteasome,PDAC,4,37.36848173869494
-Fructose and mannose metabolism,PDAC,5,36.5118094740784
-Bacterial invasion of epithelial cells,PDAC,6,34.38648117744991
-Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,PDAC,7,34.28481785743429
-Mucin type o glycan biosynthesis,PDAC,8,33.90560162436017
-Amino sugar and nucleotide sugar metabolism,PDAC,9,33.81831595945301
-Central carbon metabolism in cancer,PDAC,10,33.710097419855295
-Melanogenesis,PDAC,11,31.773515283344416
-Glycosphingolipid biosynthesis globo series,PDAC,12,31.708560838453497
-Dna replication,PDAC,13,31.272553766140337
-Thyroid cancer,PDAC,14,30.8998642485312
-Legionellosis,PDAC,15,30.16375848747027
-Galactose metabolism,PDAC,16,29.28532688320185
-Cell adhesion molecules cams,PDAC,17,28.667289127865526
-Lysosome,PDAC,18,28.297064640039483
-Spliceosome,PDAC,19,28.200673432255215
-Glycosphingolipid biosynthesis lacto and neolacto series,PDAC,20,28.115364929710797
-Vibrio cholerae infection,PDAC,21,-3.573704300509893
-Aldosterone regulated sodium reabsorption,PDAC,22,-3.7613596591877423
-Linoleic acid metabolism,PDAC,23,-4.030137615946293
-Mtor signaling,PDAC,24,-4.515614592432975
-Complement and coagulation cascades,PDAC,25,-7.209659720991903
-Axon guidance,PDAC,26,-9.973439673931866
-Hedgehog signaling,PDAC,27,-10.069819564180982
-Alpha linolenic acid metabolism,PDAC,28,-10.151689005426604
-Cell cycle,PDAC,29,-10.776860835476947
-Tuberculosis,PDAC,30,-11.149064760043828
-Herpes simplex infection,PDAC,31,-12.322029924069009
-Gap junction,PDAC,32,-13.810242341089223
-Amyotrophic lateral sclerosis als,PDAC,33,-14.09509373776802
-Micrornas in cancer,PDAC,34,-14.384712084396842
-Influenza a,PDAC,35,-15.511255297967397
-Vitamin digestion and absorption,PDAC,36,-15.641395252493403
-Adipocytokine signaling,PDAC,37,-16.36775343293563
-Adherens junction,PDAC,38,-16.75400060799301
-Regulation of actin cytoskeleton,PDAC,39,-17.040925942948952
-Protein digestion and absorption,PDAC,40,-23.337810220261563
-Fructose and mannose metabolism,UCEC,1,62.2880472023641
-Steroid biosynthesis,UCEC,2,61.35162222613809
-Dna replication,UCEC,3,57.578151279716955
-Amino sugar and nucleotide sugar metabolism,UCEC,4,55.351989537556406
-Base excision repair,UCEC,5,54.72030533002972
-Galactose metabolism,UCEC,6,53.48512016446305
-Proteasome,UCEC,7,53.023377057533025
-Protein export,UCEC,8,52.38660904889868
-Citrate cycle tca cycle,UCEC,9,51.537587311332146
-Mucin type o glycan biosynthesis,UCEC,10,51.13396977838799
-Other glycan degradation,UCEC,11,50.34154772145034
-One carbon pool by folate,UCEC,12,48.38934330805603
-Glycosaminoglycan biosynthesis keratan sulfate,UCEC,13,48.337121109959895
-Pentose phosphate,UCEC,14,48.13984398019727
-N glycan biosynthesis,UCEC,15,47.188374012111574
-Legionellosis,UCEC,16,46.86736137375725
-Cysteine and methionine metabolism,UCEC,17,46.835459839862196
-Biosynthesis of unsaturated fatty acids,UCEC,18,46.5551851594856
-Lysosome,UCEC,19,45.560483555368556
-Pantothenate and coa biosynthesis,UCEC,20,44.60327337413179
-Cgmp pkg signaling,UCEC,21,-2.6037236075018324
-Cytokine cytokine receptor interaction,UCEC,22,-5.141999463983641
-Foxo signaling,UCEC,23,-5.75454607728137
-Adipocytokine signaling,UCEC,24,-5.85048990664412
-Hypertrophic cardiomyopathy hcm,UCEC,25,-7.780811555116212
-Dilated cardiomyopathy,UCEC,26,-7.780811555116212
-Gap junction,UCEC,27,-9.734745822733554
-Complement and coagulation cascades,UCEC,28,-10.703907721892477
-Micrornas in cancer,UCEC,29,-11.057913987758553
-Axon guidance,UCEC,30,-11.932555704007886
-Fanconi anemia,UCEC,31,-13.37869417321477
-Herpes simplex infection,UCEC,32,-14.770165090696349
-Regulation of actin cytoskeleton,UCEC,33,-16.249732469889306
-Cell cycle,UCEC,34,-17.756939106047717
-Influenza a,UCEC,35,-17.917043611648516
-Salivary secretion,UCEC,36,-21.606528788812554
-Amyotrophic lateral sclerosis als,UCEC,37,-22.997514848135012
-Hedgehog signaling,UCEC,38,-31.010331613512378
-Basal cell carcinoma,UCEC,39,-31.902577123238906
-Type ii diabetes mellitus,UCEC,40,-55.76127094262145
+Ecm receptor interaction,PDAC,1,47.88562167984716
+Small cell lung cancer,PDAC,2,46.48004819200898
+Shigellosis,PDAC,3,36.4620265032471
+Fructose and mannose metabolism,PDAC,4,34.602292787223384
+Proteasome,PDAC,5,34.39240781486565
+Bacterial invasion of epithelial cells,PDAC,6,33.46453543406524
+Mucin type o glycan biosynthesis,PDAC,7,32.993553235269516
+Central carbon metabolism in cancer,PDAC,8,32.551248839594315
+Legionellosis,PDAC,9,32.436982216219526
+Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,PDAC,10,32.01215707336432
+Amino sugar and nucleotide sugar metabolism,PDAC,11,31.65384881736204
+Melanogenesis,PDAC,12,30.514717358628022
+Glycosphingolipid biosynthesis globo series,PDAC,13,30.232479682376976
+Dna replication,PDAC,14,29.412798434089133
+Thyroid cancer,PDAC,15,28.775064251024645
+Galactose metabolism,PDAC,16,28.549690793505068
+Lysosome,PDAC,17,27.96582928180899
+Spliceosome,PDAC,18,27.672482153499438
+Salmonella infection,PDAC,19,27.47570040960868
+Cell adhesion molecules cams,PDAC,20,27.416824033301765
+Vibrio cholerae infection,PDAC,21,-4.048103374198072
+Mtor signaling,PDAC,22,-4.240289448778771
+Aldosterone regulated sodium reabsorption,PDAC,23,-4.621064221562429
+Linoleic acid metabolism,PDAC,24,-5.448793741549402
+Hedgehog signaling,PDAC,25,-8.318842939177667
+Complement and coagulation cascades,PDAC,26,-8.663029074032538
+Axon guidance,PDAC,27,-9.476572804852248
+Tuberculosis,PDAC,28,-9.900277739346388
+Cell cycle,PDAC,29,-10.338776089090537
+Herpes simplex infection,PDAC,30,-11.436010418747717
+Alpha linolenic acid metabolism,PDAC,31,-12.347613136054242
+Micrornas in cancer,PDAC,32,-12.404435176922963
+Gap junction,PDAC,33,-12.644297591723316
+Amyotrophic lateral sclerosis als,PDAC,34,-14.072916659779363
+Influenza a,PDAC,35,-15.447760939158455
+Adipocytokine signaling,PDAC,36,-16.048203979373824
+Adherens junction,PDAC,37,-16.160429936629328
+Regulation of actin cytoskeleton,PDAC,38,-16.730783299258636
+Vitamin digestion and absorption,PDAC,39,-17.77772703728872
+Protein digestion and absorption,PDAC,40,-28.869939354377554
+Steroid biosynthesis,UCEC,1,61.08389010015236
+Fructose and mannose metabolism,UCEC,2,60.66656949674931
+Dna replication,UCEC,3,57.23320979129781
+Amino sugar and nucleotide sugar metabolism,UCEC,4,54.75400189636716
+Base excision repair,UCEC,5,54.15790768209956
+Galactose metabolism,UCEC,6,52.99885765329175
+Proteasome,UCEC,7,52.89996254330155
+Protein export,UCEC,8,51.938244915318535
+Citrate cycle tca cycle,UCEC,9,50.95647020039924
+Mucin type o glycan biosynthesis,UCEC,10,50.90267992385904
+Other glycan degradation,UCEC,11,49.77631345914408
+One carbon pool by folate,UCEC,12,48.205585428931904
+Glycosaminoglycan biosynthesis keratan sulfate,UCEC,13,47.32324408202457
+Pentose phosphate,UCEC,14,47.25245041699823
+N glycan biosynthesis,UCEC,15,47.01598475765335
+Legionellosis,UCEC,16,46.61689358028562
+Cysteine and methionine metabolism,UCEC,17,46.46992584197691
+Biosynthesis of unsaturated fatty acids,UCEC,18,46.01997211050116
+Lysosome,UCEC,19,45.377368370680585
+Glycosphingolipid biosynthesis globo series,UCEC,20,45.19011395684805
+Ampk signaling,UCEC,21,-2.398690937235578
+Cytokine cytokine receptor interaction,UCEC,22,-5.266607273756634
+Foxo signaling,UCEC,23,-5.587748977222133
+Adipocytokine signaling,UCEC,24,-5.737757861905289
+Hypertrophic cardiomyopathy hcm,UCEC,25,-8.187839732042432
+Dilated cardiomyopathy,UCEC,26,-8.187839732042432
+Gap junction,UCEC,27,-9.686097817236384
+Axon guidance,UCEC,28,-11.03001035283609
+Complement and coagulation cascades,UCEC,29,-11.084792284160352
+Micrornas in cancer,UCEC,30,-11.384973907929924
+Fanconi anemia,UCEC,31,-11.395541376108552
+Herpes simplex infection,UCEC,32,-15.353354226757824
+Regulation of actin cytoskeleton,UCEC,33,-15.652062345226549
+Cell cycle,UCEC,34,-17.422934544449603
+Influenza a,UCEC,35,-18.867187740878386
+Salivary secretion,UCEC,36,-21.883177740937004
+Amyotrophic lateral sclerosis als,UCEC,37,-22.93513324451727
+Hedgehog signaling,UCEC,38,-30.86328367343138
+Basal cell carcinoma,UCEC,39,-32.12769669355985
+Type ii diabetes mellitus,UCEC,40,-56.2307579601134
