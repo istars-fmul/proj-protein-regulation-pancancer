@@ -1,0 +1,7 @@
+Cancer,Total_Shared_Pathways,Global_Concordance_Rate (%),Global_Discordance_Rate (%),Keep_Enabled_Count,Keep_Enabled (%),Keep_Disabled_Count,Keep_Disabled (%),Toggle_Enabled_to_Disabled_Count,Toggle_Enabled_to_Disabled (%),Toggle_Disabled_to_Enabled_Count,Toggle_Disabled_to_Enabled (%),Chi2_Statistic,P-Value (Chi-Square),P-Value_Formatted (Chi-Square),Significant (Chi-Square),McNemar_Statistic,P-Value (McNemar),P-Value_Formatted (McNemar),Significant (McNemar),Dominant_Discordance_Bias
+CCRCC,244,62.7,37.3,55,22.54,98,40.16,11,4.51,80,32.79,27.1768,1.8567016032672445e-07,p<0.001 ***,Yes,50.8132,1.0158888796646922e-12,p<0.001 ***,Yes,Inhibited in mRNA -> Activated in Protein
+HNSCC,244,75.0,25.0,118,48.36,65,26.64,52,21.31,9,3.69,65.4314,6.017291347193888e-16,p<0.001 ***,Yes,28.918,7.550668536093492e-08,p<0.001 ***,Yes,Activated in mRNA -> Inhibited in Protein
+LSCC,244,75.82,24.18,64,26.23,121,49.59,37,15.16,22,9.02,57.6257,3.170609891166522e-14,p<0.001 ***,Yes,3.322,0.06835721272565042,p=0.068,No,None (Symmetric)
+LUAD,244,80.33,19.67,68,27.87,128,52.46,19,7.79,29,11.89,80.8018,2.495289538288997e-19,p<0.001 ***,Yes,1.6875,0.19393085228240695,p=0.194,No,None (Symmetric)
+PDAC,244,73.77,26.23,154,63.11,26,10.66,54,22.13,10,4.1,27.7398,1.3877925847532883e-07,p<0.001 ***,Yes,28.8906,7.658268212248855e-08,p<0.001 ***,Yes,Activated in mRNA -> Inhibited in Protein
+UCEC,244,47.95,52.05,96,39.34,21,8.61,117,47.95,10,4.1,1.3242,0.24984668959589948,p=0.250,No,88.4724,5.154806141989913e-21,p<0.001 ***,Yes,Activated in mRNA -> Inhibited in Protein

@@ -5,6 +5,7 @@ from scipy.stats import kruskal
 from scipy import stats
 import numpy as np
 import pandas as pd
+import re
 
 #wilcoxon rank-sum test
 
@@ -72,3 +73,22 @@ def format_p(p):
     elif p < 0.01:return f"p={p:.3f} **"
     elif p < 0.05:return f"p={p:.3f} *"
     else:return f"p={p:.3f}"
+
+#Função para formatar o nome das vias
+def clean_pathway_name(name):
+    name = str(name)
+    # Remove database prefixes
+    name = re.sub(r'^(KEGG_)', '', name, flags=re.IGNORECASE)
+    
+    # Remove useless suffixes
+    name = re.sub(r'_Main_Pathway$', '', name, flags=re.IGNORECASE)
+    name = re.sub(r'_Pathway$', '', name, flags=re.IGNORECASE) 
+    
+    # Replace underscores with spaces
+    name = name.replace('_', ' ').strip()
+    
+    # Capitalize only the first letter
+    if len(name) > 0:
+        name = name[0].upper() + name[1:].lower()
+
+    return name

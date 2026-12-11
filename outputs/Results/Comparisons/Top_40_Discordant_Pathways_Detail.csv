@@ -1,0 +1,2 @@
+Cancer,Pathway,Rank_mRNA,PAL_mRNA,Status_mRNA,Rank_Prot,PAL_Prot,Status_Prot,Concordance,Delta_Rank (Prot - mRNA)
+UCEC,Amyotrophic lateral sclerosis als,37,-22.93513324451727,Inhibited,7,11.17463005939397,Activated,Discordant (mRNA: Inhibited | Protein: Activated),-30
