@@ -1,6 +1,11 @@
 Cancer,Sample_ID,Tissue_Status,PCA_Omics,PCA_mRNA_PC1,PCA_mRNA_PC2,PCA_Protein_PC1,PCA_Protein_PC2,SampleWise_Pearson_r,SampleWise_Spearman_rho
-CCRCC,C3L-01607.N,Normal,Proteomics,,,-16.11,32.54,,0.2461
-HNSCC,C3N-03013,Tumor,Transcriptomics,-108.99,-66.02,,,0.2125,0.1674
-LSCC,C3N-02300.N,Normal,Proteomics & Transcriptomics,58.05,-5.78,-41.38,13.67,0.4244,0.4536
-LUAD,C3L-02508,Tumor,Proteomics,,,11.73,2.08,,0.2735
-LUAD,C3N-01016.N,Normal,Proteomics,,,30.34,-7.9,,0.3926
+CCRCC,C3L-01607.N,Normal,Proteomics,,,-16.0,36.98,0.5507,0.5632
+CCRCC,C3N-01524.N,Normal,Proteomics,,,-17.18,29.84,0.6366,0.6344
+HNSCC,C3N-01337.N,Normal,Transcriptomics,-190.4,-40.69,,,0.0167,0.0013
+LSCC,C3L-02964.N,Normal,Proteomics,,,32.78,17.79,0.4713,
+LSCC,C3N-02300.N,Normal,Proteomics & Transcriptomics,58.05,-5.78,-41.0,13.36,0.6461,0.6548
+PDAC,C3N-02295,Tumor,Transcriptomics,-314.1,-6.82,,,,-0.0558
+PDAC,C3N-02585,Tumor,Transcriptomics,-314.1,-6.82,,,,-0.0781
+UCEC,C3L-00084,Tumor,Transcriptomics,-368.01,-69.21,,,0.1429,0.111
+UCEC,C3L-01284,Tumor,Transcriptomics,-368.01,-69.21,,,0.1831,
+UCEC,C3N-01001,Tumor,Transcriptomics,-368.01,-69.21,,,-0.0211,-0.0299

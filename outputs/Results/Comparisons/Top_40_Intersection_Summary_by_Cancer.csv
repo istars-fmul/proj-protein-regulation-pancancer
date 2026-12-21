@@ -1,7 +1,7 @@
 Cancer,Total_Common_Pathways,Top40_Overlap (%),Concordant_Count,Concordance_Rate (%),Activated_Both,Inhibited_Both,Discordant_Count
-CCRCC,30,75.0,30,100.0,12,18,0
+CCRCC,32,80.0,32,100.0,13,19,0
 HNSCC,22,55.0,22,100.0,9,13,0
-LSCC,25,62.5,25,100.0,13,12,0
-LUAD,26,65.0,26,100.0,13,13,0
-PDAC,15,37.5,15,100.0,10,5,0
-UCEC,13,32.5,12,92.31,8,4,1
+LSCC,27,67.5,27,100.0,13,14,0
+LUAD,24,60.0,24,100.0,13,11,0
+PDAC,14,35.0,13,92.86,11,2,1
+UCEC,14,35.0,13,92.86,9,4,1

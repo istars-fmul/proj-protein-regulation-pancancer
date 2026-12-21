@@ -1,2 +1,3 @@
 Cancer,Pathway,Rank_mRNA,PAL_mRNA,Status_mRNA,Rank_Prot,PAL_Prot,Status_Prot,Concordance,Delta_Rank (Prot - mRNA)
-UCEC,Amyotrophic lateral sclerosis als,37,-22.93513324451727,Inhibited,7,11.17463005939397,Activated,Discordant (mRNA: Inhibited | Protein: Activated),-30
+PDAC,Complement and coagulation cascades,26,-8.663029074032538,Inhibited,17,6.037041713026012,Activated,Discordant (mRNA: Inhibited | Protein: Activated),-9
+UCEC,Amyotrophic lateral sclerosis als,37,-22.93513324451727,Inhibited,10,18.98173656030446,Activated,Discordant (mRNA: Inhibited | Protein: Activated),-27

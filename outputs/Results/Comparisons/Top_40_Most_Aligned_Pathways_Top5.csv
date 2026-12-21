@@ -1,31 +1,31 @@
 Cancer,Pathway,Rank_mRNA,PAL_mRNA,Status_mRNA,Rank_Prot,PAL_Prot,Status_Prot,Concordance,Delta_Rank (Prot - mRNA),Abs_Delta_Rank
-CCRCC,Asthma,3,51.69085026050912,Activated,2,12.272310359030891,Activated,Concordant (Activated),-1,1
-CCRCC,Pyruvate metabolism,28,-69.81614372044453,Inhibited,29,-19.647445963244007,Inhibited,Concordant (Inhibited),1,1
-CCRCC,Glyoxylate and dicarboxylate metabolism,33,-84.1349675897333,Inhibited,33,-28.826469097677577,Inhibited,Concordant (Inhibited),0,0
-CCRCC,Citrate cycle tca cycle,38,-99.37631946288336,Inhibited,37,-34.3783759646022,Inhibited,Concordant (Inhibited),-1,1
-CCRCC,Propanoate metabolism,39,-103.22642614392956,Inhibited,40,-39.41828337396239,Inhibited,Concordant (Inhibited),1,1
-HNSCC,Dna replication,3,45.83919089294196,Activated,4,8.405659767341245,Activated,Concordant (Activated),1,1
-HNSCC,Glycosaminoglycan biosynthesis chondroitin sulfate dermatan sulfate,5,33.91084572564398,Activated,7,7.468314823858657,Activated,Concordant (Activated),2,2
-HNSCC,Legionellosis,6,33.62583308190625,Activated,3,8.574724131816609,Activated,Concordant (Activated),-3,3
-HNSCC,Phenylalanine metabolism,31,-26.973496561001816,Inhibited,29,-12.49066381869422,Inhibited,Concordant (Inhibited),-2,2
-HNSCC,Dilated cardiomyopathy,39,-66.41212554847483,Inhibited,38,-23.244377800680333,Inhibited,Concordant (Inhibited),-1,1
-LSCC,Dna replication,1,61.10986113312388,Activated,1,21.449835588412483,Activated,Concordant (Activated),0,0
-LSCC,Base excision repair,5,32.62099826500902,Activated,6,14.89691074931029,Activated,Concordant (Activated),1,1
-LSCC,Ribosome biogenesis in eukaryotes,6,32.00529083170402,Activated,5,14.89949635726597,Activated,Concordant (Activated),-1,1
-LSCC,Nucleotide excision repair,13,24.807750311625025,Activated,12,9.838560526323644,Activated,Concordant (Activated),-1,1
-LSCC,Non homologous end joining,15,23.17898405020807,Activated,16,7.740005912268427,Activated,Concordant (Activated),1,1
-LUAD,Protein export,2,22.96997048292073,Activated,1,15.467687035108668,Activated,Concordant (Activated),-1,1
-LUAD,Homologous recombination,16,14.584524513148263,Activated,16,6.305957580780014,Activated,Concordant (Activated),0,0
-LUAD,Citrate cycle tca cycle,20,12.061033807948553,Activated,20,5.771197283358445,Activated,Concordant (Activated),0,0
-LUAD,Small cell lung cancer,32,-22.352183146962673,Inhibited,33,-11.36238348625257,Inhibited,Concordant (Inhibited),1,1
-LUAD,Salivary secretion,33,-23.074461719906168,Inhibited,34,-11.752427038427328,Inhibited,Concordant (Inhibited),1,1
-PDAC,Ecm receptor interaction,1,47.88562167984716,Activated,6,7.560522056918666,Activated,Concordant (Activated),5,5
-PDAC,Shigellosis,3,36.4620265032471,Activated,3,8.397261347776537,Activated,Concordant (Activated),0,0
-PDAC,Bacterial invasion of epithelial cells,6,33.46453543406524,Activated,4,8.274652349183132,Activated,Concordant (Activated),-2,2
-PDAC,Mucin type o glycan biosynthesis,7,32.993553235269516,Activated,5,7.762420750624483,Activated,Concordant (Activated),-2,2
-PDAC,Herpes simplex infection,30,-11.436010418747715,Inhibited,32,-4.806834493956616,Inhibited,Concordant (Inhibited),2,2
-UCEC,Steroid biosynthesis,1,61.08389010015236,Activated,4,13.419938416791622,Activated,Concordant (Activated),3,3
-UCEC,Mucin type o glycan biosynthesis,10,50.90267992385904,Activated,12,9.507502998843377,Activated,Concordant (Activated),2,2
-UCEC,Other glycan degradation,11,49.77631345914408,Activated,14,9.17019862677815,Activated,Concordant (Activated),3,3
-UCEC,Lysosome,19,45.377368370680585,Activated,15,9.137770008239569,Activated,Concordant (Activated),-4,4
-UCEC,Type ii diabetes mellitus,40,-56.2307579601134,Inhibited,40,-36.13907204712507,Inhibited,Concordant (Inhibited),0,0
+CCRCC,Asthma,3,51.69085026050912,Activated,2,24.76472729351387,Activated,Concordant (Activated),-1,1
+CCRCC,Antigen processing and presentation,4,33.05125209580436,Activated,5,20.151636888957903,Activated,Concordant (Activated),1,1
+CCRCC,Legionellosis,7,30.68983914455776,Activated,7,18.213653906203763,Activated,Concordant (Activated),0,0
+CCRCC,Leishmaniasis,9,27.22427069732713,Activated,9,17.655533654831792,Activated,Concordant (Activated),0,0
+CCRCC,Pyruvate metabolism,28,-69.81614372044453,Inhibited,28,-43.27215534740947,Inhibited,Concordant (Inhibited),0,0
+HNSCC,Dna replication,3,45.83919089294196,Activated,2,19.290230241182226,Activated,Concordant (Activated),-1,1
+HNSCC,Mismatch repair,4,36.423540008969326,Activated,6,14.08166941091898,Activated,Concordant (Activated),2,2
+HNSCC,Measles,15,25.37536190909016,Activated,14,11.248124208591436,Activated,Concordant (Activated),-1,1
+HNSCC,Beta alanine metabolism,25,-17.295810729304215,Inhibited,26,-28.299498546604376,Inhibited,Concordant (Inhibited),1,1
+HNSCC,Dilated cardiomyopathy,39,-66.41212554847483,Inhibited,39,-61.30711441425424,Inhibited,Concordant (Inhibited),0,0
+LSCC,Dna replication,1,61.10986113312388,Activated,1,46.31187016362851,Activated,Concordant (Activated),0,0
+LSCC,Mismatch repair,2,45.830679085274326,Activated,4,30.857349385235626,Activated,Concordant (Activated),2,2
+LSCC,Base excision repair,5,32.62099826500902,Activated,7,26.16703501009518,Activated,Concordant (Activated),2,2
+LSCC,Ribosome biogenesis in eukaryotes,6,32.00529083170402,Activated,5,29.71817382238878,Activated,Concordant (Activated),-1,1
+LSCC,Hematopoietic cell lineage,25,-21.15416931657662,Inhibited,25,-18.543839562312712,Inhibited,Concordant (Inhibited),0,0
+LUAD,Protein export,2,22.96997048292073,Activated,1,31.057480907256043,Activated,Concordant (Activated),-1,1
+LUAD,Non homologous end joining,9,16.256946680621347,Activated,9,14.182241982477176,Activated,Concordant (Activated),0,0
+LUAD,Amino sugar and nucleotide sugar metabolism,15,14.59838949151794,Activated,14,11.46545381802328,Activated,Concordant (Activated),-1,1
+LUAD,Salivary secretion,33,-23.074461719906168,Inhibited,34,-22.971984116332887,Inhibited,Concordant (Inhibited),1,1
+LUAD,Cell adhesion molecules cams,36,-25.113368521183343,Inhibited,37,-24.461139052515936,Inhibited,Concordant (Inhibited),1,1
+PDAC,Ecm receptor interaction,1,47.88562167984716,Activated,2,11.424849547063989,Activated,Concordant (Activated),1,1
+PDAC,Small cell lung cancer,2,46.48004819200898,Activated,4,9.355054782846707,Activated,Concordant (Activated),2,2
+PDAC,Shigellosis,3,36.4620265032471,Activated,1,13.071874866113603,Activated,Concordant (Activated),-2,2
+PDAC,Bacterial invasion of epithelial cells,6,33.46453543406524,Activated,8,8.001032197116546,Activated,Concordant (Activated),2,2
+PDAC,Vibrio cholerae infection,21,-4.048103374198072,Inhibited,24,-9.61126303525261,Inhibited,Concordant (Inhibited),3,3
+UCEC,Steroid biosynthesis,1,61.08389010015236,Activated,4,28.390465190516757,Activated,Concordant (Activated),3,3
+UCEC,Dna replication,3,57.23320979129781,Activated,8,19.13396036803512,Activated,Concordant (Activated),5,5
+UCEC,Mucin type o glycan biosynthesis,10,50.90267992385904,Activated,5,22.87603206208935,Activated,Concordant (Activated),-5,5
+UCEC,Other glycan degradation,11,49.77631345914408,Activated,16,15.089031934259678,Activated,Concordant (Activated),5,5
+UCEC,Glycosaminoglycan biosynthesis keratan sulfate,13,47.32324408202457,Activated,13,15.71598601429206,Activated,Concordant (Activated),0,0

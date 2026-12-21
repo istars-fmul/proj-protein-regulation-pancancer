@@ -1,2 +1,2 @@
 Cancer,Patient_ID,Tumor_Pearson_r,Tumor_Spearman_rho,Normal_Pearson_r,Normal_Spearman_rho
-LUAD,C3L-02508,,0.2735,0.1961,0.1451
+LUAD,C3L-01330,-0.224,-0.2272,,-0.086
